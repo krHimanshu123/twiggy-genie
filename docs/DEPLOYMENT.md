@@ -1,11 +1,13 @@
 # Release runbook
 
-No public URL has been verified. Substitute the actual assigned hosts in the commands. Keep secrets in the respective platform's private configuration. Do not copy the development environment to the cloud.
+[GitHub publication](https://github.com/krHimanshu123/twiggy-genie) is complete. For this repository skip sections 1 and 2 and [start with Neon](#a-neon-postgresql). The [Render Blueprint launch link](https://render.com/deploy?repo=https%3A%2F%2Fgithub.com%2FkrHimanshu123%2Ftwiggy-genie) selects the published repository. Review the plan and settings before applying. [Import the same repository in Vercel](https://vercel.com/new) after Render assigns the API domain.
+
+No public application URL has been verified. Substitute the actual assigned hosts in the commands. Keep secrets in the respective platform's private configuration. Do not copy the development environment to the cloud.
 
 ## 1. Check the source before authorizing publication
 
 1. Confirm the official brief has unlocked. Confirm permission to redistribute the supplied dataset and include all required files. Review the historical credential note in `docs/ENGINEERING_AUDIT.md`. If a previously exposed key remains active, rotate it in the provider console and update private configuration. Never paste credentials into Git, reports or chat.
-2. From PowerShell, prepare a local commit. The verified branch is `main`, with no prior commits or remote. Check the author identity privately and use your real Git identity or GitHub-provided no-reply address. Review reports, screenshot content and staged file names before committing. Stop on unexpected files or credential flags.
+2. From PowerShell, prepare a local commit. The following initial publication instructions apply only to a fresh repository with an unborn `main` branch and no remote. Check the author identity privately and use your real Git identity or GitHub-provided no-reply address. Review reports, screenshot content and staged file names before committing. Stop on unexpected files or credential flags.
 
 ```powershell
 Set-Location -LiteralPath 'D:\Projects_new\twiggy-genie'

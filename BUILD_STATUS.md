@@ -1,15 +1,16 @@
 # Twiggy Genie release evidence
 
-26 December 2026 · **PARTIAL** · Local integration is verified. Public submission remains open. The owner selected [krHimanshu123/twiggy-genie](https://github.com/krHimanshu123/twiggy-genie) for publication. No public application deployment has been verified. All URLs in the evidence below are loopback test origins. Previous journal and audit entries describe older snapshots.
+26 December 2026 · **PARTIAL** · Local integration is verified. Public submission remains open. [krHimanshu123/twiggy-genie](https://github.com/krHimanshu123/twiggy-genie) is public. The application checks below used loopback origins. Hosted services have yet to be verified. Previous journal and audit entries describe older snapshots.
 
 ## Publication checkpoints · 26 December 2026
 
-1. **PASS — local Git preparation.** `git status --short --branch` reported an unborn main branch. Zero commits across refs, zero tracked files and no remote. `git add --dry-run -- .` listed 202 files. `scripts/check_public_files.py` flagged none. Git ignores the private environment, caches and artifacts. The example contains blank or placeholder credentials. Local Gemini configuration was detected without exposing it. No commit or publication was made.
+1. **PASS — local Git preparation.** `git status --short --branch` reported an unborn main branch. Zero commits across refs, zero tracked files and no remote. `git add --dry-run -- .` listed 202 files. `scripts/check_public_files.py` flagged none. Git ignores the private environment, caches and artifacts. The example contains blank or placeholder credentials. Local Gemini configuration was detected without exposing it. This check preceded the initial commit.
 
 2. **PASS — safety decision review.** Both saved runs returned `no_match` on #20 and #34. Independent inspection of the official JSON and the ₹40 fee in `services.py` left ₹110. Among open restaurants, even before filtering by dessert, Mumbai had 205 vegetarian entries without the listed tree-nut allergen starting at ₹114 and Hyderabad had 194 starting at ₹184. Zero fit either cap. These were correct constraint-preserving responses and unfulfilled recommendations. The original 38/40 scores, guardrails and official data stand.
 
 3. **PASS — deployment preparation.** The Blueprint now selects Free explicitly. Official Render schema validation passed again. The prior HTTPS build points to the sample Render origin and the client chunk scan found zero loopback URLs with ports. This is a build check only. Fixed the no-port HTTPS report path in `scripts/conversation.py` and separated hosted Playwright evidence by host. Python compilation, HTTP and HTTPS filename checks, both Node syntax checks and the public-file rescan passed.
-4. **NOT VERIFIED — public runtime.** The owner authorized the GitHub upload and deployment. Neon provisioning, Render and Vercel deployments and the assigned HTTPS origins are outstanding. Use [the platform settings and verification sequence](docs/DEPLOYMENT.md#3-create-the-hosted-services). Free instances may cold-start. Keep WSL troubleshooting separate from hosted deployment.
+4. **PASS — GitHub publication.** GitHub reported public visibility, creation time 2026-12-25 20:39:34 UTC (26 December 02:09:34 IST) and default branch `main`. An anonymous clone returned all 202 files at [0ca76f4](https://github.com/krHimanshu123/twiggy-genie/commit/0ca76f49fa7e22c28ee6b25de2e85ea19ea432fd). The frontend and backend jobs both passed [GitHub Actions](https://github.com/krHimanshu123/twiggy-genie/actions/runs/51845332119). Compare the creation time against the official unlock in the portal.
+5. **NOT VERIFIED — public runtime.** The owner authorized the GitHub upload and deployment. Neon provisioning, Render and Vercel deployments and the assigned HTTPS origins are outstanding. Use [the platform settings and verification sequence](docs/DEPLOYMENT.md#3-create-the-hosted-services). Free instances may cold-start. Keep WSL troubleshooting separate from hosted deployment.
 
 ## Requirement matrix
 
@@ -33,7 +34,7 @@ The supplied [dataset instructions](twiggy_genie_v1/README.md) explicitly identi
 | Gate | Docker engine startup on this Windows host | FAIL | Docker Desktop unable to start the Linux engine. Compose syntax passed |
 | Gate | Container start, networking, volume and restart | NOT VERIFIED | Engine unavailable. No volume removed |
 | Gate | Vercel, Render, Neon, public MCP, hosted streaming and remote browser | NOT VERIFIED | No approved public URLs. Follow [deployment](docs/DEPLOYMENT.md) |
-| Gate | Publication after official unlock | PARTIAL | Working tree scanned. The specified remote returned no refs before upload. Verify its creation time against the official unlock. |
+| Gate | Publication after official unlock | PARTIAL | Public clone and CI passed. The portal unlock timestamp is still unverified. |
 | Gate | Full-score official sample tasks | FAIL | Intents 20 and 34 remained unmet in both modes |
 | Gate | Unknown hidden cases and exact rubric crosswalk | NOT VERIFIED | No hidden suite or complete official rubric supplied |
 
@@ -112,7 +113,7 @@ docker compose config --quiet
 Deadline supplied by the owner is **27 December 2026, 11:59 PM IST**. Verify portal fields and the actual unlock timestamp before acting.
 
 - [ ] Match the portal's exact M/G text, repository creation rule, submission fields and permitted evidence against this report.
-- [ ] Confirm historical credential rotation, private settings, candidate scan and owner authorization. Create a new public repository after unlock and verify anonymous cloning, clean install and CI at the submitted commit.
+- [ ] Confirm historical credential rotation and private settings. Compare the public repository creation time against the official unlock and verify CI at the exact submitted commit.
 - [ ] Complete the [deployment runbook](docs/DEPLOYMENT.md). Confirm the public frontend, API, token route and exact MCP URL from an unauthenticated network. Keep the service available for the evaluation period.
 - [ ] Repeat SDK, Gemini, browser, SSE, CORS, restart and isolation checks on the actual hosts. Save sanitized, timestamped reports and update the gate statuses.
 - [ ] Submit the required repository and hosted links, evaluator instructions and requested demo/evaluation evidence through the portal. Never submit a reusable token or secret. Verify the receipt before the deadline.
