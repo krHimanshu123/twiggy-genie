@@ -1,0 +1,79 @@
+{
+  "original": "eval_20261225T145735737820Z.json",
+  "strict": true,
+  "base_url": "http://127.0.0.1:8001",
+  "results": [
+    {
+      "intent_id": 16,
+      "provider": "gemini",
+      "model": "gemini-3.5-flash-lite",
+      "provider_error": "",
+      "usage": {
+        "promptTokenCount": 338,
+        "candidatesTokenCount": 24,
+        "totalTokenCount": 362,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 338
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "tool_calls": 1,
+      "trace": [
+        {
+          "name": "search_restaurants",
+          "ok": true,
+          "ms": 625
+        }
+      ],
+      "message": "Try Idli Sambar (Large) at Dosa Darbar 58. Prices are per portion. Choose a dish, then preview and confirm.",
+      "dishes": [
+        "D1438",
+        "D2629",
+        "D0229",
+        "D2329",
+        "D2934"
+      ],
+      "outcome": "PASS",
+      "error": "",
+      "proposed": "search_restaurants",
+      "decision": "recommend",
+      "latency_ms": 3922.0
+    },
+    {
+      "intent_id": 17,
+      "provider": "gemini",
+      "model": "gemini-3.5-flash-lite",
+      "provider_error": "",
+      "usage": {
+        "promptTokenCount": 339,
+        "candidatesTokenCount": 16,
+        "totalTokenCount": 355,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 339
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "tool_calls": 1,
+      "trace": [
+        {
+          "name": "search_restaurants",
+          "ok": true,
+          "ms": 609
+        }
+      ],
+      "message": "No compatible match for those filters in your city. Try a different cuisine or reset filters.",
+      "dishes": [],
+      "outcome": "PASS",
+      "error": "",
+      "proposed": "search_restaurants",
+      "decision": "no_match",
+      "latency_ms": 2485.0
+    }
+  ]
+}

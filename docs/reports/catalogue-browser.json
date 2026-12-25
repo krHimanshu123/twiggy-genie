@@ -1,0 +1,27 @@
+{
+  "restaurantCount": 120,
+  "entryCount": 3000,
+  "groupedCount": 1696,
+  "base": "http://127.0.0.1:3014",
+  "cities": [
+    "Bengaluru",
+    "Mumbai",
+    "Delhi",
+    "Hyderabad",
+    "Pune",
+    "Chennai"
+  ],
+  "menus": [
+    "South Indian",
+    "Desserts",
+    "closed",
+    "Chinese",
+    "North Indian",
+    "Street Food",
+    "Healthy",
+    "Biryani",
+    "Seafood"
+  ],
+  "closed": 9,
+  "errors": []
+}

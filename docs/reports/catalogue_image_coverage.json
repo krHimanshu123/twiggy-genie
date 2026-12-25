@@ -1,0 +1,794 @@
+{
+  "inventory": {
+    "aloo paratha": {
+      "records": 45,
+      "names": [
+        "Aloo Paratha",
+        "Aloo Paratha (Combo)",
+        "Aloo Paratha (Large)",
+        "Aloo Paratha (Regular)",
+        "Aloo Paratha (Special)"
+      ]
+    },
+    "bhel puri": {
+      "records": 64,
+      "names": [
+        "Bhel Puri",
+        "Bhel Puri (Combo)",
+        "Bhel Puri (Large)",
+        "Bhel Puri (Regular)",
+        "Bhel Puri (Special)"
+      ]
+    },
+    "butter chicken": {
+      "records": 44,
+      "names": [
+        "Butter Chicken",
+        "Butter Chicken (Combo)",
+        "Butter Chicken (Large)",
+        "Butter Chicken (Regular)",
+        "Butter Chicken (Special)"
+      ]
+    },
+    "chettinad chicken": {
+      "records": 62,
+      "names": [
+        "Chettinad Chicken",
+        "Chettinad Chicken (Combo)",
+        "Chettinad Chicken (Large)",
+        "Chettinad Chicken (Regular)",
+        "Chettinad Chicken (Special)"
+      ]
+    },
+    "chicken kathi roll": {
+      "records": 62,
+      "names": [
+        "Chicken Kathi Roll",
+        "Chicken Kathi Roll (Combo)",
+        "Chicken Kathi Roll (Large)",
+        "Chicken Kathi Roll (Regular)",
+        "Chicken Kathi Roll (Special)"
+      ]
+    },
+    "chilli paneer": {
+      "records": 63,
+      "names": [
+        "Chilli Paneer",
+        "Chilli Paneer (Combo)",
+        "Chilli Paneer (Large)",
+        "Chilli Paneer (Regular)",
+        "Chilli Paneer (Special)"
+      ]
+    },
+    "chocolate brownie": {
+      "records": 63,
+      "names": [
+        "Chocolate Brownie",
+        "Chocolate Brownie (Combo)",
+        "Chocolate Brownie (Large)",
+        "Chocolate Brownie (Regular)",
+        "Chocolate Brownie (Special)"
+      ]
+    },
+    "chole bhature": {
+      "records": 47,
+      "names": [
+        "Chole Bhature",
+        "Chole Bhature (Combo)",
+        "Chole Bhature (Large)",
+        "Chole Bhature (Regular)",
+        "Chole Bhature (Special)"
+      ]
+    },
+    "crab masala": {
+      "records": 99,
+      "names": [
+        "Crab Masala",
+        "Crab Masala (Combo)",
+        "Crab Masala (Large)",
+        "Crab Masala (Regular)",
+        "Crab Masala (Special)"
+      ]
+    },
+    "dabeli": {
+      "records": 62,
+      "names": [
+        "Dabeli",
+        "Dabeli (Combo)",
+        "Dabeli (Large)",
+        "Dabeli (Regular)",
+        "Dabeli (Special)"
+      ]
+    },
+    "dal makhani": {
+      "records": 49,
+      "names": [
+        "Dal Makhani",
+        "Dal Makhani (Combo)",
+        "Dal Makhani (Large)",
+        "Dal Makhani (Regular)",
+        "Dal Makhani (Special)"
+      ]
+    },
+    "egg biryani": {
+      "records": 69,
+      "names": [
+        "Egg Biryani",
+        "Egg Biryani (Combo)",
+        "Egg Biryani (Large)",
+        "Egg Biryani (Regular)",
+        "Egg Biryani (Special)"
+      ]
+    },
+    "egg fried rice": {
+      "records": 61,
+      "names": [
+        "Egg Fried Rice",
+        "Egg Fried Rice (Combo)",
+        "Egg Fried Rice (Large)",
+        "Egg Fried Rice (Regular)",
+        "Egg Fried Rice (Special)"
+      ]
+    },
+    "fish fry": {
+      "records": 93,
+      "names": [
+        "Fish Fry",
+        "Fish Fry (Combo)",
+        "Fish Fry (Large)",
+        "Fish Fry (Regular)",
+        "Fish Fry (Special)"
+      ]
+    },
+    "fruit custard": {
+      "records": 63,
+      "names": [
+        "Fruit Custard",
+        "Fruit Custard (Combo)",
+        "Fruit Custard (Large)",
+        "Fruit Custard (Regular)",
+        "Fruit Custard (Special)"
+      ]
+    },
+    "grilled chicken bowl": {
+      "records": 78,
+      "names": [
+        "Grilled Chicken Bowl",
+        "Grilled Chicken Bowl (Combo)",
+        "Grilled Chicken Bowl (Large)",
+        "Grilled Chicken Bowl (Regular)",
+        "Grilled Chicken Bowl (Special)"
+      ]
+    },
+    "gulab jamun": {
+      "records": 71,
+      "names": [
+        "Gulab Jamun",
+        "Gulab Jamun (Combo)",
+        "Gulab Jamun (Large)",
+        "Gulab Jamun (Regular)",
+        "Gulab Jamun (Special)"
+      ]
+    },
+    "hyderabadi chicken biryani": {
+      "records": 73,
+      "names": [
+        "Hyderabadi Chicken Biryani",
+        "Hyderabadi Chicken Biryani (Combo)",
+        "Hyderabadi Chicken Biryani (Large)",
+        "Hyderabadi Chicken Biryani (Regular)",
+        "Hyderabadi Chicken Biryani (Special)"
+      ]
+    },
+    "idli sambar": {
+      "records": 62,
+      "names": [
+        "Idli Sambar",
+        "Idli Sambar (Combo)",
+        "Idli Sambar (Large)",
+        "Idli Sambar (Regular)",
+        "Idli Sambar (Special)"
+      ]
+    },
+    "jeera rice": {
+      "records": 50,
+      "names": [
+        "Jeera Rice",
+        "Jeera Rice (Combo)",
+        "Jeera Rice (Large)",
+        "Jeera Rice (Regular)",
+        "Jeera Rice (Special)"
+      ]
+    },
+    "kadai paneer": {
+      "records": 48,
+      "names": [
+        "Kadai Paneer",
+        "Kadai Paneer (Combo)",
+        "Kadai Paneer (Large)",
+        "Kadai Paneer (Regular)",
+        "Kadai Paneer (Special)"
+      ]
+    },
+    "kung pao chicken": {
+      "records": 61,
+      "names": [
+        "Kung Pao Chicken",
+        "Kung Pao Chicken (Combo)",
+        "Kung Pao Chicken (Large)",
+        "Kung Pao Chicken (Regular)",
+        "Kung Pao Chicken (Special)"
+      ]
+    },
+    "lemon rice": {
+      "records": 63,
+      "names": [
+        "Lemon Rice",
+        "Lemon Rice (Combo)",
+        "Lemon Rice (Large)",
+        "Lemon Rice (Regular)",
+        "Lemon Rice (Special)"
+      ]
+    },
+    "masala dosa": {
+      "records": 66,
+      "names": [
+        "Masala Dosa",
+        "Masala Dosa (Combo)",
+        "Masala Dosa (Large)",
+        "Masala Dosa (Regular)",
+        "Masala Dosa (Special)"
+      ]
+    },
+    "medu vada": {
+      "records": 63,
+      "names": [
+        "Medu Vada",
+        "Medu Vada (Combo)",
+        "Medu Vada (Large)",
+        "Medu Vada (Regular)",
+        "Medu Vada (Special)"
+      ]
+    },
+    "millet khichdi": {
+      "records": 76,
+      "names": [
+        "Millet Khichdi",
+        "Millet Khichdi (Combo)",
+        "Millet Khichdi (Large)",
+        "Millet Khichdi (Regular)",
+        "Millet Khichdi (Special)"
+      ]
+    },
+    "mutton biryani": {
+      "records": 68,
+      "names": [
+        "Mutton Biryani",
+        "Mutton Biryani (Combo)",
+        "Mutton Biryani (Large)",
+        "Mutton Biryani (Regular)",
+        "Mutton Biryani (Special)"
+      ]
+    },
+    "mysore masala dosa": {
+      "records": 67,
+      "names": [
+        "Mysore Masala Dosa",
+        "Mysore Masala Dosa (Combo)",
+        "Mysore Masala Dosa (Large)",
+        "Mysore Masala Dosa (Regular)",
+        "Mysore Masala Dosa (Special)"
+      ]
+    },
+    "paneer biryani": {
+      "records": 68,
+      "names": [
+        "Paneer Biryani",
+        "Paneer Biryani (Combo)",
+        "Paneer Biryani (Large)",
+        "Paneer Biryani (Regular)",
+        "Paneer Biryani (Special)"
+      ]
+    },
+    "paneer butter masala": {
+      "records": 49,
+      "names": [
+        "Paneer Butter Masala",
+        "Paneer Butter Masala (Combo)",
+        "Paneer Butter Masala (Large)",
+        "Paneer Butter Masala (Regular)",
+        "Paneer Butter Masala (Special)"
+      ]
+    },
+    "paneer tikka salad": {
+      "records": 74,
+      "names": [
+        "Paneer Tikka Salad",
+        "Paneer Tikka Salad (Combo)",
+        "Paneer Tikka Salad (Large)",
+        "Paneer Tikka Salad (Regular)",
+        "Paneer Tikka Salad (Special)"
+      ]
+    },
+    "pani puri": {
+      "records": 61,
+      "names": [
+        "Pani Puri",
+        "Pani Puri (Combo)",
+        "Pani Puri (Large)",
+        "Pani Puri (Regular)",
+        "Pani Puri (Special)"
+      ]
+    },
+    "pav bhaji": {
+      "records": 64,
+      "names": [
+        "Pav Bhaji",
+        "Pav Bhaji (Combo)",
+        "Pav Bhaji (Large)",
+        "Pav Bhaji (Regular)",
+        "Pav Bhaji (Special)"
+      ]
+    },
+    "peanut chikki": {
+      "records": 60,
+      "names": [
+        "Peanut Chikki",
+        "Peanut Chikki (Combo)",
+        "Peanut Chikki (Large)",
+        "Peanut Chikki (Regular)",
+        "Peanut Chikki (Special)"
+      ]
+    },
+    "prawn curry": {
+      "records": 92,
+      "names": [
+        "Prawn Curry",
+        "Prawn Curry (Combo)",
+        "Prawn Curry (Large)",
+        "Prawn Curry (Regular)",
+        "Prawn Curry (Special)"
+      ]
+    },
+    "quinoa salad": {
+      "records": 73,
+      "names": [
+        "Quinoa Salad",
+        "Quinoa Salad (Combo)",
+        "Quinoa Salad (Large)",
+        "Quinoa Salad (Regular)",
+        "Quinoa Salad (Special)"
+      ]
+    },
+    "rasmalai": {
+      "records": 68,
+      "names": [
+        "Rasmalai",
+        "Rasmalai (Combo)",
+        "Rasmalai (Large)",
+        "Rasmalai (Regular)",
+        "Rasmalai (Special)"
+      ]
+    },
+    "rava upma": {
+      "records": 67,
+      "names": [
+        "Rava Upma",
+        "Rava Upma (Combo)",
+        "Rava Upma (Large)",
+        "Rava Upma (Regular)",
+        "Rava Upma (Special)"
+      ]
+    },
+    "rogan josh": {
+      "records": 43,
+      "names": [
+        "Rogan Josh",
+        "Rogan Josh (Combo)",
+        "Rogan Josh (Large)",
+        "Rogan Josh (Regular)",
+        "Rogan Josh (Special)"
+      ]
+    },
+    "schezwan fried rice": {
+      "records": 62,
+      "names": [
+        "Schezwan Fried Rice",
+        "Schezwan Fried Rice (Combo)",
+        "Schezwan Fried Rice (Large)",
+        "Schezwan Fried Rice (Regular)",
+        "Schezwan Fried Rice (Special)"
+      ]
+    },
+    "sprouts chaat": {
+      "records": 74,
+      "names": [
+        "Sprouts Chaat",
+        "Sprouts Chaat (Combo)",
+        "Sprouts Chaat (Large)",
+        "Sprouts Chaat (Regular)",
+        "Sprouts Chaat (Special)"
+      ]
+    },
+    "vada pav": {
+      "records": 62,
+      "names": [
+        "Vada Pav",
+        "Vada Pav (Combo)",
+        "Vada Pav (Large)",
+        "Vada Pav (Regular)",
+        "Vada Pav (Special)"
+      ]
+    },
+    "veg dum biryani": {
+      "records": 72,
+      "names": [
+        "Veg Dum Biryani",
+        "Veg Dum Biryani (Combo)",
+        "Veg Dum Biryani (Large)",
+        "Veg Dum Biryani (Regular)",
+        "Veg Dum Biryani (Special)"
+      ]
+    },
+    "veg hakka noodles": {
+      "records": 63,
+      "names": [
+        "Veg Hakka Noodles",
+        "Veg Hakka Noodles (Combo)",
+        "Veg Hakka Noodles (Large)",
+        "Veg Hakka Noodles (Regular)",
+        "Veg Hakka Noodles (Special)"
+      ]
+    },
+    "veg manchurian": {
+      "records": 65,
+      "names": [
+        "Veg Manchurian",
+        "Veg Manchurian (Combo)",
+        "Veg Manchurian (Large)",
+        "Veg Manchurian (Regular)",
+        "Veg Manchurian (Special)"
+      ]
+    },
+    "veg thali coastal": {
+      "records": 91,
+      "names": [
+        "Veg Thali (Coastal)",
+        "Veg Thali (Coastal) (Combo)",
+        "Veg Thali (Coastal) (Large)",
+        "Veg Thali (Coastal) (Regular)",
+        "Veg Thali (Coastal) (Special)"
+      ]
+    }
+  },
+  "original_names": 230,
+  "exact_images": 46,
+  "duplicate_files": 0,
+  "alias_mappings": 0,
+  "text_only": 0,
+  "exact_percent": 100.0,
+  "records_resolved": 3000,
+  "generated_at": "2026-12-24T11:02:36Z",
+  "dataset": {
+    "dishes": 3000,
+    "restaurants": 120,
+    "normalized_dish_families": 46,
+    "variant_families": 46,
+    "cities": [
+      "Bengaluru",
+      "Chennai",
+      "Delhi",
+      "Hyderabad",
+      "Mumbai",
+      "Pune"
+    ],
+    "cuisine_distribution": {
+      "South Indian": 18,
+      "Chinese": 15,
+      "Biryani": 14,
+      "Street Food": 15,
+      "Healthy": 15,
+      "Desserts": 13,
+      "North Indian": 15,
+      "Seafood": 15
+    }
+  },
+  "image_coverage": {
+    "mapped_normalized_families": 46,
+    "total_normalized_families": 46,
+    "coverage_percent": 100.0,
+    "dish_specific_families": 46,
+    "representative_families": 0,
+    "unresolved_families": []
+  },
+  "validation": [
+    {
+      "normalized_dish_name": "masala dosa",
+      "path": "/images/food/masala-dosa.webp",
+      "valid": true,
+      "reason": "WEBP 900x675"
+    },
+    {
+      "normalized_dish_name": "idli sambar",
+      "path": "/images/food/idli-sambar.webp",
+      "valid": true,
+      "reason": "WEBP 900x675"
+    },
+    {
+      "normalized_dish_name": "medu vada",
+      "path": "/images/food/medu-vada.webp",
+      "valid": true,
+      "reason": "WEBP 900x675"
+    },
+    {
+      "normalized_dish_name": "rasmalai",
+      "path": "/images/food/rasmalai.webp",
+      "valid": true,
+      "reason": "WEBP 900x675"
+    },
+    {
+      "normalized_dish_name": "gulab jamun",
+      "path": "/images/food/gulab-jamun.webp",
+      "valid": true,
+      "reason": "WEBP 900x675"
+    },
+    {
+      "normalized_dish_name": "veg biryani",
+      "path": "/images/food/veg-biryani.webp",
+      "valid": true,
+      "reason": "WEBP 900x675"
+    },
+    {
+      "normalized_dish_name": "dabeli",
+      "path": "/images/food/dabeli.webp",
+      "valid": true,
+      "reason": "WEBP 900x675"
+    },
+    {
+      "normalized_dish_name": "fruit custard",
+      "path": "/images/food/fruit-custard.webp",
+      "valid": true,
+      "reason": "WEBP 900x675"
+    },
+    {
+      "normalized_dish_name": "paneer butter masala",
+      "path": "/images/food/paneer-butter-masala.webp",
+      "valid": true,
+      "reason": "WEBP 900x675"
+    },
+    {
+      "normalized_dish_name": "pav bhaji",
+      "path": "/images/food/pav-bhaji.webp",
+      "valid": true,
+      "reason": "WEBP 900x675"
+    },
+    {
+      "normalized_dish_name": "pani puri",
+      "path": "/images/food/pani-puri.webp",
+      "valid": true,
+      "reason": "WEBP 900x675"
+    },
+    {
+      "normalized_dish_name": "rava upma",
+      "path": "/images/food/rava-upma.webp",
+      "valid": true,
+      "reason": "WEBP 900x675"
+    },
+    {
+      "normalized_dish_name": "jeera rice",
+      "path": "/images/food/jeera-rice.webp",
+      "valid": true,
+      "reason": "WEBP 900x675"
+    },
+    {
+      "normalized_dish_name": "schezwan fried rice",
+      "path": "/images/food/schezwan-fried-rice.webp",
+      "valid": true,
+      "reason": "WEBP 900x675"
+    },
+    {
+      "normalized_dish_name": "aloo paratha",
+      "path": "/images/food/aloo-paratha.webp",
+      "valid": true,
+      "reason": "WEBP 303x303"
+    },
+    {
+      "normalized_dish_name": "bhel puri",
+      "path": "/images/food/bhel-puri.webp",
+      "valid": true,
+      "reason": "WEBP 303x303"
+    },
+    {
+      "normalized_dish_name": "butter chicken",
+      "path": "/images/food/butter-chicken.webp",
+      "valid": true,
+      "reason": "WEBP 303x303"
+    },
+    {
+      "normalized_dish_name": "chettinad chicken",
+      "path": "/images/food/chettinad-chicken.webp",
+      "valid": true,
+      "reason": "WEBP 303x303"
+    },
+    {
+      "normalized_dish_name": "chicken kathi roll",
+      "path": "/images/food/chicken-kathi-roll.webp",
+      "valid": true,
+      "reason": "WEBP 303x303"
+    },
+    {
+      "normalized_dish_name": "chilli paneer",
+      "path": "/images/food/chilli-paneer.webp",
+      "valid": true,
+      "reason": "WEBP 303x303"
+    },
+    {
+      "normalized_dish_name": "chocolate brownie",
+      "path": "/images/food/chocolate-brownie.webp",
+      "valid": true,
+      "reason": "WEBP 303x303"
+    },
+    {
+      "normalized_dish_name": "chole bhature",
+      "path": "/images/food/chole-bhature.webp",
+      "valid": true,
+      "reason": "WEBP 303x303"
+    },
+    {
+      "normalized_dish_name": "crab masala",
+      "path": "/images/food/crab-masala.webp",
+      "valid": true,
+      "reason": "WEBP 303x303"
+    },
+    {
+      "normalized_dish_name": "dal makhani",
+      "path": "/images/food/dal-makhani.webp",
+      "valid": true,
+      "reason": "WEBP 303x303"
+    },
+    {
+      "normalized_dish_name": "egg biryani",
+      "path": "/images/food/egg-biryani.webp",
+      "valid": true,
+      "reason": "WEBP 303x303"
+    },
+    {
+      "normalized_dish_name": "egg fried rice",
+      "path": "/images/food/egg-fried-rice.webp",
+      "valid": true,
+      "reason": "WEBP 303x303"
+    },
+    {
+      "normalized_dish_name": "fish fry",
+      "path": "/images/food/fish-fry.webp",
+      "valid": true,
+      "reason": "WEBP 303x303"
+    },
+    {
+      "normalized_dish_name": "grilled chicken bowl",
+      "path": "/images/food/grilled-chicken-bowl.webp",
+      "valid": true,
+      "reason": "WEBP 303x303"
+    },
+    {
+      "normalized_dish_name": "hyderabadi chicken biryani",
+      "path": "/images/food/hyderabadi-chicken-biryani.webp",
+      "valid": true,
+      "reason": "WEBP 303x303"
+    },
+    {
+      "normalized_dish_name": "kadai paneer",
+      "path": "/images/food/kadai-paneer.webp",
+      "valid": true,
+      "reason": "WEBP 303x303"
+    },
+    {
+      "normalized_dish_name": "kung pao chicken",
+      "path": "/images/food/kung-pao-chicken.webp",
+      "valid": true,
+      "reason": "WEBP 303x303"
+    },
+    {
+      "normalized_dish_name": "lemon rice",
+      "path": "/images/food/lemon-rice.webp",
+      "valid": true,
+      "reason": "WEBP 303x303"
+    },
+    {
+      "normalized_dish_name": "millet khichdi",
+      "path": "/images/food/millet-khichdi.webp",
+      "valid": true,
+      "reason": "WEBP 303x303"
+    },
+    {
+      "normalized_dish_name": "mutton biryani",
+      "path": "/images/food/mutton-biryani.webp",
+      "valid": true,
+      "reason": "WEBP 303x303"
+    },
+    {
+      "normalized_dish_name": "paneer biryani",
+      "path": "/images/food/paneer-biryani.webp",
+      "valid": true,
+      "reason": "WEBP 303x303"
+    },
+    {
+      "normalized_dish_name": "paneer tikka salad",
+      "path": "/images/food/paneer-tikka-salad.webp",
+      "valid": true,
+      "reason": "WEBP 303x303"
+    },
+    {
+      "normalized_dish_name": "peanut chikki",
+      "path": "/images/food/peanut-chikki.webp",
+      "valid": true,
+      "reason": "WEBP 303x303"
+    },
+    {
+      "normalized_dish_name": "prawn curry",
+      "path": "/images/food/prawn-curry.webp",
+      "valid": true,
+      "reason": "WEBP 303x303"
+    },
+    {
+      "normalized_dish_name": "quinoa salad",
+      "path": "/images/food/quinoa-salad.webp",
+      "valid": true,
+      "reason": "WEBP 303x303"
+    },
+    {
+      "normalized_dish_name": "rogan josh",
+      "path": "/images/food/rogan-josh.webp",
+      "valid": true,
+      "reason": "WEBP 303x303"
+    },
+    {
+      "normalized_dish_name": "sprouts chaat",
+      "path": "/images/food/sprouts-chaat.webp",
+      "valid": true,
+      "reason": "WEBP 303x303"
+    },
+    {
+      "normalized_dish_name": "vada pav",
+      "path": "/images/food/vada-pav.webp",
+      "valid": true,
+      "reason": "WEBP 303x303"
+    },
+    {
+      "normalized_dish_name": "veg hakka noodles",
+      "path": "/images/food/veg-hakka-noodles.webp",
+      "valid": true,
+      "reason": "WEBP 303x303"
+    },
+    {
+      "normalized_dish_name": "veg manchurian",
+      "path": "/images/food/veg-manchurian.webp",
+      "valid": true,
+      "reason": "WEBP 303x303"
+    },
+    {
+      "normalized_dish_name": "veg thali coastal",
+      "path": "/images/food/veg-thali-coastal.webp",
+      "valid": true,
+      "reason": "WEBP 303x303"
+    },
+    {
+      "normalized_dish_name": "mysore masala dosa",
+      "path": "/images/food/mysore-masala-dosa.webp",
+      "valid": true,
+      "reason": "WEBP 303x303"
+    },
+    {
+      "normalized_dish_name": "veg dum biryani",
+      "path": "/images/food/veg-dum-biryani.webp",
+      "valid": true,
+      "reason": "WEBP 800x800"
+    }
+  ],
+  "sync_attempts": [],
+  "notes": [
+    "The official CSV files were read-only inputs.",
+    "Coverage is reported separately for dish-specific and representative images.",
+    "Unresolved families render compact text."
+  ]
+}

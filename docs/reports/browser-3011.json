@@ -1,0 +1,328 @@
+{
+  "base": "http://127.0.0.1:3011",
+  "evidence": [
+    {
+      "width": 1440,
+      "name": "landing",
+      "overflow": 0,
+      "broken": 0,
+      "bodyStyle": null
+    },
+    {
+      "width": 1440,
+      "name": "signup",
+      "overflow": 0,
+      "broken": 0,
+      "bodyStyle": null
+    },
+    {
+      "width": 1440,
+      "name": "login",
+      "overflow": 0,
+      "broken": 0,
+      "bodyStyle": null
+    },
+    {
+      "width": 1440,
+      "name": "discover",
+      "overflow": 0,
+      "broken": 0,
+      "bodyStyle": null
+    },
+    {
+      "width": 1440,
+      "name": "preferences",
+      "overflow": 0,
+      "broken": 0,
+      "bodyStyle": null
+    },
+    {
+      "width": 1440,
+      "name": "ask",
+      "overflow": 0,
+      "broken": 0,
+      "bodyStyle": null
+    },
+    {
+      "width": 1440,
+      "name": "checkout",
+      "overflow": 0,
+      "broken": 0,
+      "bodyStyle": null
+    },
+    {
+      "width": 1440,
+      "name": "orders",
+      "overflow": 0,
+      "broken": 0,
+      "bodyStyle": null
+    },
+    {
+      "width": 1440,
+      "name": "tracking",
+      "overflow": 0,
+      "broken": 0,
+      "bodyStyle": null
+    },
+    {
+      "width": 1440,
+      "name": "restaurants",
+      "overflow": 0,
+      "broken": 0,
+      "bodyStyle": null
+    },
+    {
+      "width": 1440,
+      "name": "menu",
+      "overflow": 0,
+      "broken": 0,
+      "bodyStyle": null
+    },
+    {
+      "width": 1440,
+      "name": "mcp",
+      "overflow": 0,
+      "broken": 0,
+      "bodyStyle": null
+    },
+    {
+      "width": 1440,
+      "name": "trust",
+      "overflow": 0,
+      "broken": 0,
+      "bodyStyle": null
+    },
+    {
+      "width": 1280,
+      "name": "landing",
+      "overflow": 0,
+      "broken": 0,
+      "bodyStyle": null
+    },
+    {
+      "width": 1280,
+      "name": "discover",
+      "overflow": 0,
+      "broken": 0,
+      "bodyStyle": null
+    },
+    {
+      "width": 1280,
+      "name": "preferences",
+      "overflow": 0,
+      "broken": 0,
+      "bodyStyle": null
+    },
+    {
+      "width": 1280,
+      "name": "ask",
+      "overflow": 0,
+      "broken": 0,
+      "bodyStyle": null
+    },
+    {
+      "width": 1280,
+      "name": "checkout",
+      "overflow": 0,
+      "broken": 0,
+      "bodyStyle": null
+    },
+    {
+      "width": 1280,
+      "name": "orders",
+      "overflow": 0,
+      "broken": 0,
+      "bodyStyle": null
+    },
+    {
+      "width": 1280,
+      "name": "tracking",
+      "overflow": 0,
+      "broken": 0,
+      "bodyStyle": null
+    },
+    {
+      "width": 1280,
+      "name": "restaurants",
+      "overflow": 0,
+      "broken": 0,
+      "bodyStyle": null
+    },
+    {
+      "width": 1280,
+      "name": "menu",
+      "overflow": 0,
+      "broken": 0,
+      "bodyStyle": null
+    },
+    {
+      "width": 1280,
+      "name": "mcp",
+      "overflow": 0,
+      "broken": 0,
+      "bodyStyle": null
+    },
+    {
+      "width": 1280,
+      "name": "trust",
+      "overflow": 0,
+      "broken": 0,
+      "bodyStyle": null
+    },
+    {
+      "width": 768,
+      "name": "landing",
+      "overflow": 0,
+      "broken": 0,
+      "bodyStyle": null
+    },
+    {
+      "width": 768,
+      "name": "discover",
+      "overflow": 0,
+      "broken": 0,
+      "bodyStyle": null
+    },
+    {
+      "width": 768,
+      "name": "preferences",
+      "overflow": 0,
+      "broken": 0,
+      "bodyStyle": null
+    },
+    {
+      "width": 768,
+      "name": "ask",
+      "overflow": 0,
+      "broken": 0,
+      "bodyStyle": null
+    },
+    {
+      "width": 768,
+      "name": "checkout",
+      "overflow": 0,
+      "broken": 0,
+      "bodyStyle": null
+    },
+    {
+      "width": 768,
+      "name": "orders",
+      "overflow": 0,
+      "broken": 0,
+      "bodyStyle": null
+    },
+    {
+      "width": 768,
+      "name": "tracking",
+      "overflow": 0,
+      "broken": 0,
+      "bodyStyle": null
+    },
+    {
+      "width": 768,
+      "name": "restaurants",
+      "overflow": 0,
+      "broken": 0,
+      "bodyStyle": null
+    },
+    {
+      "width": 768,
+      "name": "menu",
+      "overflow": 0,
+      "broken": 0,
+      "bodyStyle": null
+    },
+    {
+      "width": 768,
+      "name": "mcp",
+      "overflow": 0,
+      "broken": 0,
+      "bodyStyle": null
+    },
+    {
+      "width": 768,
+      "name": "trust",
+      "overflow": 0,
+      "broken": 0,
+      "bodyStyle": null
+    },
+    {
+      "width": 390,
+      "name": "landing",
+      "overflow": 0,
+      "broken": 0,
+      "bodyStyle": null
+    },
+    {
+      "width": 390,
+      "name": "discover",
+      "overflow": 0,
+      "broken": 0,
+      "bodyStyle": null
+    },
+    {
+      "width": 390,
+      "name": "preferences",
+      "overflow": 0,
+      "broken": 0,
+      "bodyStyle": null
+    },
+    {
+      "width": 390,
+      "name": "ask",
+      "overflow": 0,
+      "broken": 0,
+      "bodyStyle": null
+    },
+    {
+      "width": 390,
+      "name": "checkout",
+      "overflow": 0,
+      "broken": 0,
+      "bodyStyle": null
+    },
+    {
+      "width": 390,
+      "name": "orders",
+      "overflow": 0,
+      "broken": 0,
+      "bodyStyle": null
+    },
+    {
+      "width": 390,
+      "name": "tracking",
+      "overflow": 0,
+      "broken": 0,
+      "bodyStyle": null
+    },
+    {
+      "width": 390,
+      "name": "restaurants",
+      "overflow": 0,
+      "broken": 0,
+      "bodyStyle": null
+    },
+    {
+      "width": 390,
+      "name": "menu",
+      "overflow": 0,
+      "broken": 0,
+      "bodyStyle": null
+    },
+    {
+      "width": 390,
+      "name": "mcp",
+      "overflow": 0,
+      "broken": 0,
+      "bodyStyle": null
+    },
+    {
+      "width": 390,
+      "name": "trust",
+      "overflow": 0,
+      "broken": 0,
+      "bodyStyle": null
+    }
+  ],
+  "errors": []
+}

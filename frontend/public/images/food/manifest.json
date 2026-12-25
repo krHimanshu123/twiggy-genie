@@ -1,0 +1,474 @@
+[
+  {
+    "normalized_dish_name": "masala dosa",
+    "aliases": [],
+    "local_image_path": "/images/food/masala-dosa.webp",
+    "original_source": "OpenAI built-in image generation",
+    "license_or_provenance": "AI-generated for Twiggy Genie; no external stock license claimed",
+    "representative": false,
+    "image_kind": "dish-specific",
+    "validated": true
+  },
+  {
+    "normalized_dish_name": "idli sambar",
+    "aliases": [],
+    "local_image_path": "/images/food/idli-sambar.webp",
+    "original_source": "OpenAI built-in image generation",
+    "license_or_provenance": "AI-generated for Twiggy Genie; no external stock license claimed",
+    "representative": false,
+    "image_kind": "dish-specific",
+    "validated": true
+  },
+  {
+    "normalized_dish_name": "medu vada",
+    "aliases": [],
+    "local_image_path": "/images/food/medu-vada.webp",
+    "original_source": "OpenAI built-in image generation",
+    "license_or_provenance": "AI-generated for Twiggy Genie; no external stock license claimed",
+    "representative": false,
+    "image_kind": "dish-specific",
+    "validated": true
+  },
+  {
+    "normalized_dish_name": "rasmalai",
+    "aliases": [],
+    "local_image_path": "/images/food/rasmalai.webp",
+    "original_source": "OpenAI built-in image generation",
+    "license_or_provenance": "AI-generated for Twiggy Genie; no external stock license claimed",
+    "representative": false,
+    "image_kind": "dish-specific",
+    "validated": true
+  },
+  {
+    "normalized_dish_name": "gulab jamun",
+    "aliases": [],
+    "local_image_path": "/images/food/gulab-jamun.webp",
+    "original_source": "OpenAI built-in image generation",
+    "license_or_provenance": "AI-generated for Twiggy Genie; no external stock license claimed",
+    "representative": false,
+    "image_kind": "dish-specific",
+    "validated": true
+  },
+  {
+    "normalized_dish_name": "veg biryani",
+    "aliases": [
+      "vegetable biryani"
+    ],
+    "local_image_path": "/images/food/veg-biryani.webp",
+    "original_source": "OpenAI built-in image generation",
+    "license_or_provenance": "AI-generated for Twiggy Genie; no external stock license claimed",
+    "representative": false,
+    "image_kind": "dish-specific",
+    "validated": true
+  },
+  {
+    "normalized_dish_name": "dabeli",
+    "aliases": [],
+    "local_image_path": "/images/food/dabeli.webp",
+    "original_source": "OpenAI built-in image generation",
+    "license_or_provenance": "AI-generated for Twiggy Genie; no external stock license claimed",
+    "representative": false,
+    "image_kind": "dish-specific",
+    "validated": true
+  },
+  {
+    "normalized_dish_name": "fruit custard",
+    "aliases": [],
+    "local_image_path": "/images/food/fruit-custard.webp",
+    "original_source": "OpenAI built-in image generation",
+    "license_or_provenance": "AI-generated for Twiggy Genie; no external stock license claimed",
+    "representative": false,
+    "image_kind": "dish-specific",
+    "validated": true
+  },
+  {
+    "normalized_dish_name": "paneer butter masala",
+    "aliases": [],
+    "local_image_path": "/images/food/paneer-butter-masala.webp",
+    "original_source": "OpenAI built-in image generation",
+    "license_or_provenance": "AI-generated for Twiggy Genie; no external stock license claimed",
+    "representative": false,
+    "image_kind": "dish-specific",
+    "validated": true
+  },
+  {
+    "normalized_dish_name": "pav bhaji",
+    "aliases": [],
+    "local_image_path": "/images/food/pav-bhaji.webp",
+    "original_source": "OpenAI built-in image generation",
+    "license_or_provenance": "AI-generated for Twiggy Genie; no external stock license claimed",
+    "representative": false,
+    "image_kind": "dish-specific",
+    "validated": true
+  },
+  {
+    "normalized_dish_name": "pani puri",
+    "aliases": [],
+    "local_image_path": "/images/food/pani-puri.webp",
+    "original_source": "OpenAI built-in image generation",
+    "license_or_provenance": "AI-generated for Twiggy Genie; no external stock license claimed",
+    "representative": false,
+    "image_kind": "dish-specific",
+    "validated": true
+  },
+  {
+    "normalized_dish_name": "rava upma",
+    "aliases": [],
+    "local_image_path": "/images/food/rava-upma.webp",
+    "original_source": "OpenAI built-in image generation",
+    "license_or_provenance": "AI-generated for Twiggy Genie; no external stock license claimed",
+    "representative": false,
+    "image_kind": "dish-specific",
+    "validated": true
+  },
+  {
+    "normalized_dish_name": "jeera rice",
+    "aliases": [],
+    "local_image_path": "/images/food/jeera-rice.webp",
+    "original_source": "OpenAI built-in image generation",
+    "license_or_provenance": "AI-generated for Twiggy Genie; no external stock license claimed",
+    "representative": false,
+    "image_kind": "dish-specific",
+    "validated": true
+  },
+  {
+    "normalized_dish_name": "schezwan fried rice",
+    "aliases": [],
+    "local_image_path": "/images/food/schezwan-fried-rice.webp",
+    "original_source": "OpenAI built-in image generation",
+    "license_or_provenance": "AI-generated for Twiggy Genie; no external stock license claimed",
+    "representative": false,
+    "image_kind": "dish-specific",
+    "validated": true
+  },
+  {
+    "normalized_dish_name": "aloo paratha",
+    "aliases": [],
+    "local_image_path": "/images/food/aloo-paratha.webp",
+    "original_source": "OpenAI built-in image generation",
+    "license_or_provenance": "Generated for Twiggy Genie, sheet 1, cell 1",
+    "representative": false,
+    "image_kind": "dish-specific",
+    "validated": true
+  },
+  {
+    "normalized_dish_name": "bhel puri",
+    "aliases": [],
+    "local_image_path": "/images/food/bhel-puri.webp",
+    "original_source": "OpenAI built-in image generation",
+    "license_or_provenance": "Generated for Twiggy Genie, sheet 1, cell 2",
+    "representative": false,
+    "image_kind": "dish-specific",
+    "validated": true
+  },
+  {
+    "normalized_dish_name": "butter chicken",
+    "aliases": [],
+    "local_image_path": "/images/food/butter-chicken.webp",
+    "original_source": "OpenAI built-in image generation",
+    "license_or_provenance": "Generated for Twiggy Genie, sheet 1, cell 3",
+    "representative": false,
+    "image_kind": "dish-specific",
+    "validated": true
+  },
+  {
+    "normalized_dish_name": "chettinad chicken",
+    "aliases": [],
+    "local_image_path": "/images/food/chettinad-chicken.webp",
+    "original_source": "OpenAI built-in image generation",
+    "license_or_provenance": "Generated for Twiggy Genie, sheet 1, cell 4",
+    "representative": false,
+    "image_kind": "dish-specific",
+    "validated": true
+  },
+  {
+    "normalized_dish_name": "chicken kathi roll",
+    "aliases": [],
+    "local_image_path": "/images/food/chicken-kathi-roll.webp",
+    "original_source": "OpenAI built-in image generation",
+    "license_or_provenance": "Generated for Twiggy Genie, sheet 1, cell 5",
+    "representative": false,
+    "image_kind": "dish-specific",
+    "validated": true
+  },
+  {
+    "normalized_dish_name": "chilli paneer",
+    "aliases": [],
+    "local_image_path": "/images/food/chilli-paneer.webp",
+    "original_source": "OpenAI built-in image generation",
+    "license_or_provenance": "Generated for Twiggy Genie, sheet 1, cell 6",
+    "representative": false,
+    "image_kind": "dish-specific",
+    "validated": true
+  },
+  {
+    "normalized_dish_name": "chocolate brownie",
+    "aliases": [],
+    "local_image_path": "/images/food/chocolate-brownie.webp",
+    "original_source": "OpenAI built-in image generation",
+    "license_or_provenance": "Generated for Twiggy Genie, sheet 1, cell 7",
+    "representative": false,
+    "image_kind": "dish-specific",
+    "validated": true
+  },
+  {
+    "normalized_dish_name": "chole bhature",
+    "aliases": [],
+    "local_image_path": "/images/food/chole-bhature.webp",
+    "original_source": "OpenAI built-in image generation",
+    "license_or_provenance": "Generated for Twiggy Genie, sheet 1, cell 8",
+    "representative": false,
+    "image_kind": "dish-specific",
+    "validated": true
+  },
+  {
+    "normalized_dish_name": "crab masala",
+    "aliases": [],
+    "local_image_path": "/images/food/crab-masala.webp",
+    "original_source": "OpenAI built-in image generation",
+    "license_or_provenance": "Generated for Twiggy Genie, sheet 1, cell 9",
+    "representative": false,
+    "image_kind": "dish-specific",
+    "validated": true
+  },
+  {
+    "normalized_dish_name": "dal makhani",
+    "aliases": [],
+    "local_image_path": "/images/food/dal-makhani.webp",
+    "original_source": "OpenAI built-in image generation",
+    "license_or_provenance": "Generated for Twiggy Genie, sheet 1, cell 10",
+    "representative": false,
+    "image_kind": "dish-specific",
+    "validated": true
+  },
+  {
+    "normalized_dish_name": "egg biryani",
+    "aliases": [],
+    "local_image_path": "/images/food/egg-biryani.webp",
+    "original_source": "OpenAI built-in image generation",
+    "license_or_provenance": "Generated for Twiggy Genie, sheet 1, cell 11",
+    "representative": false,
+    "image_kind": "dish-specific",
+    "validated": true
+  },
+  {
+    "normalized_dish_name": "egg fried rice",
+    "aliases": [],
+    "local_image_path": "/images/food/egg-fried-rice.webp",
+    "original_source": "OpenAI built-in image generation",
+    "license_or_provenance": "Generated for Twiggy Genie, sheet 1, cell 12",
+    "representative": false,
+    "image_kind": "dish-specific",
+    "validated": true
+  },
+  {
+    "normalized_dish_name": "fish fry",
+    "aliases": [],
+    "local_image_path": "/images/food/fish-fry.webp",
+    "original_source": "OpenAI built-in image generation",
+    "license_or_provenance": "Generated for Twiggy Genie, sheet 1, cell 13",
+    "representative": false,
+    "image_kind": "dish-specific",
+    "validated": true
+  },
+  {
+    "normalized_dish_name": "grilled chicken bowl",
+    "aliases": [],
+    "local_image_path": "/images/food/grilled-chicken-bowl.webp",
+    "original_source": "OpenAI built-in image generation",
+    "license_or_provenance": "Generated for Twiggy Genie, sheet 1, cell 14",
+    "representative": false,
+    "image_kind": "dish-specific",
+    "validated": true
+  },
+  {
+    "normalized_dish_name": "hyderabadi chicken biryani",
+    "aliases": [],
+    "local_image_path": "/images/food/hyderabadi-chicken-biryani.webp",
+    "original_source": "OpenAI built-in image generation",
+    "license_or_provenance": "Generated for Twiggy Genie, sheet 1, cell 15",
+    "representative": false,
+    "image_kind": "dish-specific",
+    "validated": true
+  },
+  {
+    "normalized_dish_name": "kadai paneer",
+    "aliases": [],
+    "local_image_path": "/images/food/kadai-paneer.webp",
+    "original_source": "OpenAI built-in image generation",
+    "license_or_provenance": "Generated for Twiggy Genie, sheet 1, cell 16",
+    "representative": false,
+    "image_kind": "dish-specific",
+    "validated": true
+  },
+  {
+    "normalized_dish_name": "kung pao chicken",
+    "aliases": [],
+    "local_image_path": "/images/food/kung-pao-chicken.webp",
+    "original_source": "OpenAI built-in image generation",
+    "license_or_provenance": "Generated for Twiggy Genie, sheet 2, cell 1",
+    "representative": false,
+    "image_kind": "dish-specific",
+    "validated": true
+  },
+  {
+    "normalized_dish_name": "lemon rice",
+    "aliases": [],
+    "local_image_path": "/images/food/lemon-rice.webp",
+    "original_source": "OpenAI built-in image generation",
+    "license_or_provenance": "Generated for Twiggy Genie, sheet 2, cell 2",
+    "representative": false,
+    "image_kind": "dish-specific",
+    "validated": true
+  },
+  {
+    "normalized_dish_name": "millet khichdi",
+    "aliases": [],
+    "local_image_path": "/images/food/millet-khichdi.webp",
+    "original_source": "OpenAI built-in image generation",
+    "license_or_provenance": "Generated for Twiggy Genie, sheet 2, cell 3",
+    "representative": false,
+    "image_kind": "dish-specific",
+    "validated": true
+  },
+  {
+    "normalized_dish_name": "mutton biryani",
+    "aliases": [],
+    "local_image_path": "/images/food/mutton-biryani.webp",
+    "original_source": "OpenAI built-in image generation",
+    "license_or_provenance": "Generated for Twiggy Genie, sheet 2, cell 4",
+    "representative": false,
+    "image_kind": "dish-specific",
+    "validated": true
+  },
+  {
+    "normalized_dish_name": "paneer biryani",
+    "aliases": [],
+    "local_image_path": "/images/food/paneer-biryani.webp",
+    "original_source": "OpenAI built-in image generation",
+    "license_or_provenance": "Generated for Twiggy Genie, sheet 2, cell 5",
+    "representative": false,
+    "image_kind": "dish-specific",
+    "validated": true
+  },
+  {
+    "normalized_dish_name": "paneer tikka salad",
+    "aliases": [],
+    "local_image_path": "/images/food/paneer-tikka-salad.webp",
+    "original_source": "OpenAI built-in image generation",
+    "license_or_provenance": "Generated for Twiggy Genie, sheet 2, cell 6",
+    "representative": false,
+    "image_kind": "dish-specific",
+    "validated": true
+  },
+  {
+    "normalized_dish_name": "peanut chikki",
+    "aliases": [],
+    "local_image_path": "/images/food/peanut-chikki.webp",
+    "original_source": "OpenAI built-in image generation",
+    "license_or_provenance": "Generated for Twiggy Genie, sheet 2, cell 7",
+    "representative": false,
+    "image_kind": "dish-specific",
+    "validated": true
+  },
+  {
+    "normalized_dish_name": "prawn curry",
+    "aliases": [],
+    "local_image_path": "/images/food/prawn-curry.webp",
+    "original_source": "OpenAI built-in image generation",
+    "license_or_provenance": "Generated for Twiggy Genie, sheet 2, cell 8",
+    "representative": false,
+    "image_kind": "dish-specific",
+    "validated": true
+  },
+  {
+    "normalized_dish_name": "quinoa salad",
+    "aliases": [],
+    "local_image_path": "/images/food/quinoa-salad.webp",
+    "original_source": "OpenAI built-in image generation",
+    "license_or_provenance": "Generated for Twiggy Genie, sheet 2, cell 9",
+    "representative": false,
+    "image_kind": "dish-specific",
+    "validated": true
+  },
+  {
+    "normalized_dish_name": "rogan josh",
+    "aliases": [],
+    "local_image_path": "/images/food/rogan-josh.webp",
+    "original_source": "OpenAI built-in image generation",
+    "license_or_provenance": "Generated for Twiggy Genie, sheet 2, cell 10",
+    "representative": false,
+    "image_kind": "dish-specific",
+    "validated": true
+  },
+  {
+    "normalized_dish_name": "sprouts chaat",
+    "aliases": [],
+    "local_image_path": "/images/food/sprouts-chaat.webp",
+    "original_source": "OpenAI built-in image generation",
+    "license_or_provenance": "Generated for Twiggy Genie, sheet 2, cell 11",
+    "representative": false,
+    "image_kind": "dish-specific",
+    "validated": true
+  },
+  {
+    "normalized_dish_name": "vada pav",
+    "aliases": [],
+    "local_image_path": "/images/food/vada-pav.webp",
+    "original_source": "OpenAI built-in image generation",
+    "license_or_provenance": "Generated for Twiggy Genie, sheet 2, cell 12",
+    "representative": false,
+    "image_kind": "dish-specific",
+    "validated": true
+  },
+  {
+    "normalized_dish_name": "veg hakka noodles",
+    "aliases": [],
+    "local_image_path": "/images/food/veg-hakka-noodles.webp",
+    "original_source": "OpenAI built-in image generation",
+    "license_or_provenance": "Generated for Twiggy Genie, sheet 2, cell 13",
+    "representative": false,
+    "image_kind": "dish-specific",
+    "validated": true
+  },
+  {
+    "normalized_dish_name": "veg manchurian",
+    "aliases": [],
+    "local_image_path": "/images/food/veg-manchurian.webp",
+    "original_source": "OpenAI built-in image generation",
+    "license_or_provenance": "Generated for Twiggy Genie, sheet 2, cell 14",
+    "representative": false,
+    "image_kind": "dish-specific",
+    "validated": true
+  },
+  {
+    "normalized_dish_name": "veg thali coastal",
+    "aliases": [],
+    "local_image_path": "/images/food/veg-thali-coastal.webp",
+    "original_source": "OpenAI built-in image generation",
+    "license_or_provenance": "Generated for Twiggy Genie, sheet 2, cell 15",
+    "representative": false,
+    "image_kind": "dish-specific",
+    "validated": true
+  },
+  {
+    "normalized_dish_name": "mysore masala dosa",
+    "aliases": [],
+    "local_image_path": "/images/food/mysore-masala-dosa.webp",
+    "original_source": "OpenAI built-in image generation",
+    "license_or_provenance": "Generated for Twiggy Genie, sheet 2, cell 16",
+    "representative": false,
+    "image_kind": "dish-specific",
+    "validated": true
+  },
+  {
+    "normalized_dish_name": "veg dum biryani",
+    "aliases": [],
+    "local_image_path": "/images/food/veg-dum-biryani.webp",
+    "original_source": "OpenAI built-in image generation",
+    "license_or_provenance": "AI-generated for Twiggy Genie; no external stock license claimed",
+    "representative": false,
+    "image_kind": "dish-specific",
+    "validated": true
+  }
+]

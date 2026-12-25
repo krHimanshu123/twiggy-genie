@@ -1,0 +1,69 @@
+:root{--orange:#f56b28;--bg:#faf8f5;--ink:#202820}
+:focus-visible{outline:3px solid #a64011;outline-offset:3px}
+button:disabled{cursor:not-allowed;opacity:.65}
+.app-shell>*{min-width:0}
+.app-main,.app-right{overflow-wrap:anywhere}
+.app-main .dash-heading{margin:18px 0}
+.app-main .dash-heading h1,.lab h1{font-size:clamp(28px,3vw,40px);line-height:1.13;letter-spacing:-1.4px}
+.system-state{font-size:13px;color:#575f56;margin:6px 0}
+.app-main .chat-messages{min-height:0;max-height:none;overflow:visible;padding:16px}
+.quick-chat .chat-messages:not(:has(.user)){display:none}
+.chat-messages .chat-bubble{font-size:15px}
+.chat-card .suggestions,.filter-pills,.filter-row,.preview-actions,.quantity{display:flex;gap:7px;flex-wrap:wrap;align-items:center}
+.filter-pills{margin:20px 0 6px}
+.filter-pills button,.quantity button,.lab details,.error-note button{background:white;color:#29382e;padding:9px 13px;border-radius:22px;border:1px solid #dddcd5;font-size:13px;font-weight:600}
+.filter-pills button[aria-pressed=true]{background:#243a2a;color:white}
+.app-main .suggestions button,.app-main .dish-meta,.app-main .dish-tags span,.app-main .dish-allergens,.app-main .restaurant-link,.app-main .fit-details,.app-main .dish-warning,.app-main .tool-trace,.safety-row small,.app-right .cart-empty{font-size:12px;line-height:1.5}
+.app-main .dish-card-body{display:flex;flex-direction:column;flex:1;gap:5px;padding:14px}
+.app-main .product-card{display:flex;flex-direction:column;min-width:0}
+.app-main .add-dish{margin-top:auto;min-height:40px}
+.app-main .add-dish:disabled{background:#ede9e4;color:#594942;opacity:1}
+.dish-photo-shell:empty{display:none}
+.mini-photo{height:46px;width:46px;object-fit:cover;border-radius:10px;vertical-align:middle;margin-right:5px}
+.app-right .cart-item{gap:6px;align-items:flex-start}
+.cart-item .quantity{margin-top:6px}
+.quantity button{padding:4px 10px;font-size:17px}
+.app-right .safety-row{display:grid;grid-template-columns:16px 1fr auto;gap:6px;font-size:13px}
+.safety-row details{grid-column:2/-1;font-size:12px;line-height:1.45;color:#62695d}
+summary{cursor:pointer}
+.right-panel p,.app-right>p,.lab p{font-size:14px;line-height:1.55;margin:8px 0;color:#52594e}
+.lab details{border-radius:12px;margin:12px 0;font-size:15px;padding:18px}
+.lab pre{white-space:pre-wrap;overflow-wrap:anywhere;font-size:13px}
+.app-main .venue-list{display:flex;overflow-x:auto;padding:5px 0 14px;scroll-snap-type:x proximity}
+.venue-list .restaurant-tile{flex:0 0 260px;scroll-snap-align:start}
+.filter-row input[type=checkbox]{width:auto}
+.error-note,.success-note{margin:10px 0;font-size:14px}
+.app-main .dish-grid,.app-main .explore-dish-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,212px),1fr));gap:16px}
+@media(min-width:1101px){.workspace-page .app-shell{grid-template-columns:214px minmax(0,1fr) 320px}.app-right{padding:24px 18px}.app-sidebar{padding:22px 14px}.app-main{padding:24px 30px}}
+@media(max-width:1100px){.workspace-page .app-shell{display:flex;flex-direction:column}.app-shell>.app-sidebar{display:flex;flex-direction:row;position:static;width:100%;height:auto;overflow-x:auto;gap:4px;padding:12px;align-items:center}.app-sidebar .sidebar-section{display:none}.app-sidebar .brand,.app-sidebar .side-link{display:flex;flex:none;white-space:nowrap;margin:0}.app-sidebar .sidebar-bottom{display:flex;margin:0}.app-shell .app-right{display:block;width:100%;padding:18px}.app-right .right-panel{margin-bottom:14px}.app-shell .app-main{width:100%;padding:20px}}
+@media(max-width:600px){.app-shell .app-main{padding:16px}.app-main .app-topbar{display:flex;gap:12px;flex-wrap:wrap}.app-main .composer input{min-width:0;font-size:16px}.app-main .suggestions{overflow:visible}.filter-row>*{max-width:100%}.app-shell .app-main .explore-heading{display:block}.brand{white-space:nowrap}.app-main .context-lens{flex-wrap:wrap}.landing .food-card-bottom strong{font-size:17px}.app-main .order-timeline{flex-wrap:wrap}.app-main .tracking-progress{display:grid;grid-template-columns:1fr 1fr}.app-main .chat-messages{padding:12px}}
+.app-main .chat-status{color:#665442;font-size:12px}
+.app-main .order-list{grid-template-columns:minmax(0,1fr)}
+.order-card,.order-card-head>*{min-width:0}
+.app-main .timeline-step small{white-space:normal;font-size:11px;line-height:1.4}
+.app-main .order-card-foot{display:flex;flex-wrap:wrap;gap:10px}
+.voice-actions{display:flex;align-items:center;gap:10px;padding:10px 16px;font-size:13px;flex-wrap:wrap}
+.voice-actions button{color:#404739;background:transparent;display:inline-flex;gap:6px;align-items:center}
+.cart-shortcut{display:none}
+.app-main .chat-card .chat-messages:has(.user){max-height:64vh;overflow-y:auto}
+@media(max-width:1100px){
+ .cart-shortcut{display:block;position:fixed;bottom:14px;right:16px;background:#223c2e;color:white;border-radius:28px;z-index:10;padding:13px 19px;box-shadow:0 3px 16px #20282028}
+ .app-right#cart{padding-bottom:82px}
+ .app-right#cart:target{outline:2px solid #f56b28;outline-offset:-3px}
+ .app-main .order-timeline{grid-template-columns:1fr 1fr;gap:12px}
+ .app-main .order-card p{flex-wrap:wrap}
+ .app-main .tracking-panel{min-width:0}
+}
+@media(max-width:600px){
+ .app-main .order-timeline{grid-template-columns:1fr}
+ .app-main .order-card-head{flex-direction:column;gap:10px}
+ .app-main .chat-card .chat-messages:has(.user){max-height:none;overflow:visible}
+ .app-sidebar .brand span{display:none}
+ .app-sidebar .brand img{width:30px;height:30px}
+ .app-sidebar .side-link{font-size:13px;padding:11px 8px}
+ .landing .landing-actions .text-button{display:inline-flex}
+ .landing-nav .brand img{width:30px;height:30px}
+ .landing-nav .brand{font-size:16px}
+ .landing-actions{gap:8px}
+ .landing-actions .button{padding:10px;font-size:12px}
+}

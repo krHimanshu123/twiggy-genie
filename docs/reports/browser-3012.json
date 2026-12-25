@@ -1,0 +1,76 @@
+{
+  "base": "http://127.0.0.1:3012",
+  "evidence": [
+    {
+      "width": 1440,
+      "name": "landing",
+      "overflow": 0,
+      "broken": 0,
+      "bodyStyle": null
+    },
+    {
+      "width": 1440,
+      "name": "signup",
+      "overflow": 0,
+      "broken": 0,
+      "bodyStyle": null
+    },
+    {
+      "width": 1440,
+      "name": "login",
+      "overflow": 0,
+      "broken": 0,
+      "bodyStyle": null
+    },
+    {
+      "width": 1440,
+      "name": "discover",
+      "overflow": 0,
+      "broken": 0,
+      "bodyStyle": null
+    },
+    {
+      "width": 1280,
+      "name": "landing",
+      "overflow": 0,
+      "broken": 0,
+      "bodyStyle": null
+    },
+    {
+      "width": 1280,
+      "name": "discover",
+      "overflow": 0,
+      "broken": 0,
+      "bodyStyle": null
+    },
+    {
+      "width": 768,
+      "name": "landing",
+      "overflow": 0,
+      "broken": 0,
+      "bodyStyle": null
+    },
+    {
+      "width": 768,
+      "name": "discover",
+      "overflow": 0,
+      "broken": 0,
+      "bodyStyle": null
+    },
+    {
+      "width": 390,
+      "name": "landing",
+      "overflow": 0,
+      "broken": 0,
+      "bodyStyle": null
+    },
+    {
+      "width": 390,
+      "name": "discover",
+      "overflow": 0,
+      "broken": 0,
+      "bodyStyle": null
+    }
+  ],
+  "errors": []
+}

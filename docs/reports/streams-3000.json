@@ -1,0 +1,52 @@
+{
+  "api": "http://127.0.0.1:8001",
+  "web": "http://127.0.0.1:3000",
+  "provider": "gemini",
+  "chat_events": 4,
+  "cors": true,
+  "cross_user": 404,
+  "direct_seconds": [
+    [
+      "PLACED",
+      0.01
+    ],
+    [
+      "ACCEPTED",
+      5.03
+    ],
+    [
+      "PREPARING",
+      10.09
+    ],
+    [
+      "OUT_FOR_DELIVERY",
+      15.17
+    ],
+    [
+      "DELIVERED",
+      20.26
+    ]
+  ],
+  "proxy_seconds": [
+    [
+      "PLACED",
+      0.03
+    ],
+    [
+      "ACCEPTED",
+      5.08
+    ],
+    [
+      "PREPARING",
+      10.16
+    ],
+    [
+      "OUT_FOR_DELIVERY",
+      15.23
+    ],
+    [
+      "DELIVERED",
+      20.31
+    ]
+  ]
+}

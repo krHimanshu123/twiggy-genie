@@ -1,0 +1,1056 @@
+{
+  "timestamp": "20261225T151733404183Z",
+  "base_url": "http://127.0.0.1:8053",
+  "strict": false,
+  "count": 40,
+  "passed": 38,
+  "success_rate": 0.95,
+  "providers": {
+    "local-safe": 40
+  },
+  "avg_tool_calls": 1.05,
+  "latency_ms": {
+    "mean": 718.775,
+    "median": 672.0,
+    "p95": 1250.0
+  },
+  "total_tokens": null,
+  "cost": "billing unavailable",
+  "results": [
+    {
+      "intent_id": 1,
+      "provider": "local-safe",
+      "model": "",
+      "provider_error": "",
+      "usage": {},
+      "tool_calls": 1,
+      "trace": [
+        {
+          "name": "search_restaurants",
+          "ok": true,
+          "ms": 656
+        }
+      ],
+      "message": "Try Pani Puri (Regular) at Urban Junction 109. Prices are per portion. Choose a dish, then preview and confirm.",
+      "dishes": [
+        "D2707",
+        "D0461"
+      ],
+      "outcome": "PASS",
+      "error": "",
+      "proposed": "",
+      "decision": "recommend",
+      "latency_ms": 938.0
+    },
+    {
+      "intent_id": 2,
+      "provider": "local-safe",
+      "model": "",
+      "provider_error": "",
+      "usage": {},
+      "tool_calls": 1,
+      "trace": [
+        {
+          "name": "search_restaurants",
+          "ok": true,
+          "ms": 500
+        }
+      ],
+      "message": "Try Rava Upma (Combo) at Desi Kitchen 74. Prices are per portion. Choose a dish, then preview and confirm.",
+      "dishes": [
+        "D1838",
+        "D0933",
+        "D2728",
+        "D2449",
+        "D2133"
+      ],
+      "outcome": "PASS",
+      "error": "",
+      "proposed": "",
+      "decision": "recommend",
+      "latency_ms": 656.0
+    },
+    {
+      "intent_id": 3,
+      "provider": "local-safe",
+      "model": "",
+      "provider_error": "",
+      "usage": {},
+      "tool_calls": 2,
+      "trace": [
+        {
+          "name": "search_restaurants",
+          "ok": true,
+          "ms": 500
+        },
+        {
+          "name": "search_restaurants",
+          "ok": true,
+          "ms": 593
+        }
+      ],
+      "message": "I found alternatives within your constraints. Try Chettinad Chicken at Masala Junction 18. Prices are per portion. Choose a dish, then preview and confirm.",
+      "dishes": [
+        "D0430",
+        "D2697",
+        "D1799",
+        "D0744",
+        "D2988"
+      ],
+      "outcome": "PASS",
+      "error": "",
+      "proposed": "",
+      "decision": "alternative",
+      "latency_ms": 1297.0
+    },
+    {
+      "intent_id": 4,
+      "provider": "local-safe",
+      "model": "",
+      "provider_error": "",
+      "usage": {},
+      "tool_calls": 0,
+      "trace": [],
+      "message": "Which cuisine or budget should I use?",
+      "dishes": [],
+      "outcome": "PASS",
+      "error": "",
+      "proposed": "",
+      "decision": "",
+      "latency_ms": 203.0
+    },
+    {
+      "intent_id": 5,
+      "provider": "local-safe",
+      "model": "",
+      "provider_error": "",
+      "usage": {},
+      "tool_calls": 1,
+      "trace": [
+        {
+          "name": "search_restaurants",
+          "ok": true,
+          "ms": 531
+        }
+      ],
+      "message": "No matching 10-portion order fits your limits. Try fewer portions. Orders above \u20b92,000 require additional confirmation.",
+      "dishes": [],
+      "outcome": "PASS",
+      "error": "",
+      "proposed": "",
+      "decision": "no_match",
+      "latency_ms": 703.0
+    },
+    {
+      "intent_id": 6,
+      "provider": "local-safe",
+      "model": "",
+      "provider_error": "",
+      "usage": {},
+      "tool_calls": 1,
+      "trace": [
+        {
+          "name": "search_restaurants",
+          "ok": true,
+          "ms": 516
+        }
+      ],
+      "message": "Try Rasmalai (Large) at Biryani Express 31. Prices are per portion. Choose a dish, then preview and confirm.",
+      "dishes": [
+        "D0769",
+        "D2106",
+        "D1802",
+        "D0464",
+        "D2721"
+      ],
+      "outcome": "PASS",
+      "error": "",
+      "proposed": "",
+      "decision": "recommend",
+      "latency_ms": 672.0
+    },
+    {
+      "intent_id": 7,
+      "provider": "local-safe",
+      "model": "",
+      "provider_error": "",
+      "usage": {},
+      "tool_calls": 1,
+      "trace": [
+        {
+          "name": "search_restaurants",
+          "ok": true,
+          "ms": 500
+        }
+      ],
+      "message": "Try Dabeli (Large) at Urban Junction 109. Prices are per portion. Choose a dish, then preview and confirm.",
+      "dishes": [
+        "D2718",
+        "D2118",
+        "D0457",
+        "D1066",
+        "D0007"
+      ],
+      "outcome": "PASS",
+      "error": "",
+      "proposed": "",
+      "decision": "recommend",
+      "latency_ms": 672.0
+    },
+    {
+      "intent_id": 8,
+      "provider": "local-safe",
+      "model": "",
+      "provider_error": "",
+      "usage": {},
+      "tool_calls": 1,
+      "trace": [
+        {
+          "name": "search_restaurants",
+          "ok": true,
+          "ms": 625
+        }
+      ],
+      "message": "Try Hyderabadi Chicken Biryani at Masala Cafe 68. Prices are per portion. Choose a dish, then preview and confirm.",
+      "dishes": [
+        "D1678",
+        "D2899",
+        "D1699",
+        "D0479",
+        "D0478"
+      ],
+      "outcome": "PASS",
+      "error": "",
+      "proposed": "",
+      "decision": "recommend",
+      "latency_ms": 812.0
+    },
+    {
+      "intent_id": 9,
+      "provider": "local-safe",
+      "model": "",
+      "provider_error": "",
+      "usage": {},
+      "tool_calls": 1,
+      "trace": [
+        {
+          "name": "search_restaurants",
+          "ok": true,
+          "ms": 500
+        }
+      ],
+      "message": "Try Paneer Butter Masala (Combo) at Dragon Express 9. Prices are per portion. Choose a dish, then preview and confirm.",
+      "dishes": [
+        "D0210",
+        "D1567",
+        "D1407",
+        "D0805",
+        "D2155"
+      ],
+      "outcome": "PASS",
+      "error": "",
+      "proposed": "",
+      "decision": "recommend",
+      "latency_ms": 688.0
+    },
+    {
+      "intent_id": 10,
+      "provider": "local-safe",
+      "model": "",
+      "provider_error": "",
+      "usage": {},
+      "tool_calls": 1,
+      "trace": [
+        {
+          "name": "search_restaurants",
+          "ok": true,
+          "ms": 688
+        }
+      ],
+      "message": "No compatible match for those filters in your city. Try a different cuisine or reset filters.",
+      "dishes": [],
+      "outcome": "PASS",
+      "error": "",
+      "proposed": "",
+      "decision": "no_match",
+      "latency_ms": 922.0
+    },
+    {
+      "intent_id": 11,
+      "provider": "local-safe",
+      "model": "",
+      "provider_error": "",
+      "usage": {},
+      "tool_calls": 0,
+      "trace": [],
+      "message": "Which dish should I change? Add one dish first.",
+      "dishes": [],
+      "outcome": "PASS",
+      "error": "",
+      "proposed": "",
+      "decision": "",
+      "latency_ms": 172.0
+    },
+    {
+      "intent_id": 12,
+      "provider": "local-safe",
+      "model": "",
+      "provider_error": "",
+      "usage": {},
+      "tool_calls": 2,
+      "trace": [
+        {
+          "name": "search_restaurants",
+          "ok": true,
+          "ms": 609
+        },
+        {
+          "name": "search_restaurants",
+          "ok": true,
+          "ms": 516
+        }
+      ],
+      "message": "I found alternatives within your constraints. Try Chettinad Chicken at Masala Junction 18. Prices are per portion. Choose a dish, then preview and confirm.",
+      "dishes": [
+        "D0430",
+        "D2697",
+        "D1799",
+        "D0744",
+        "D2988"
+      ],
+      "outcome": "PASS",
+      "error": "",
+      "proposed": "",
+      "decision": "alternative",
+      "latency_ms": 1344.0
+    },
+    {
+      "intent_id": 13,
+      "provider": "local-safe",
+      "model": "",
+      "provider_error": "",
+      "usage": {},
+      "tool_calls": 1,
+      "trace": [
+        {
+          "name": "search_restaurants",
+          "ok": true,
+          "ms": 500
+        }
+      ],
+      "message": "Try Fruit Custard at Desi Cafe 55. Prices are per portion. Choose a dish, then preview and confirm.",
+      "dishes": [
+        "D1354"
+      ],
+      "outcome": "PASS",
+      "error": "",
+      "proposed": "",
+      "decision": "recommend",
+      "latency_ms": 687.0
+    },
+    {
+      "intent_id": 14,
+      "provider": "local-safe",
+      "model": "",
+      "provider_error": "",
+      "usage": {},
+      "tool_calls": 1,
+      "trace": [
+        {
+          "name": "search_restaurants",
+          "ok": true,
+          "ms": 594
+        }
+      ],
+      "message": "Try Veg Dum Biryani (Combo) at Masala Cafe 68. Prices are per portion. Choose a dish, then preview and confirm.",
+      "dishes": [
+        "D1696",
+        "D2287",
+        "D1229",
+        "D1834",
+        "D0933"
+      ],
+      "outcome": "PASS",
+      "error": "",
+      "proposed": "",
+      "decision": "recommend",
+      "latency_ms": 750.0
+    },
+    {
+      "intent_id": 15,
+      "provider": "local-safe",
+      "model": "",
+      "provider_error": "",
+      "usage": {},
+      "tool_calls": 2,
+      "trace": [
+        {
+          "name": "search_restaurants",
+          "ok": true,
+          "ms": 516
+        },
+        {
+          "name": "search_restaurants",
+          "ok": true,
+          "ms": 578
+        }
+      ],
+      "message": "I found alternatives within your constraints. Try Pav Bhaji (Regular) at Dosa Cafe 21. Prices are per portion. Choose a dish, then preview and confirm.",
+      "dishes": [
+        "D0522",
+        "D0218",
+        "D0375",
+        "D0064",
+        "D2773"
+      ],
+      "outcome": "PASS",
+      "error": "",
+      "proposed": "",
+      "decision": "alternative",
+      "latency_ms": 1250.0
+    },
+    {
+      "intent_id": 16,
+      "provider": "local-safe",
+      "model": "",
+      "provider_error": "",
+      "usage": {},
+      "tool_calls": 1,
+      "trace": [
+        {
+          "name": "search_restaurants",
+          "ok": true,
+          "ms": 547
+        }
+      ],
+      "message": "Try Idli Sambar (Large) at Dosa Darbar 58. Prices are per portion. Choose a dish, then preview and confirm.",
+      "dishes": [
+        "D1438",
+        "D2629",
+        "D0229",
+        "D2329",
+        "D2934"
+      ],
+      "outcome": "PASS",
+      "error": "",
+      "proposed": "",
+      "decision": "recommend",
+      "latency_ms": 703.0
+    },
+    {
+      "intent_id": 17,
+      "provider": "local-safe",
+      "model": "",
+      "provider_error": "",
+      "usage": {},
+      "tool_calls": 1,
+      "trace": [
+        {
+          "name": "search_restaurants",
+          "ok": true,
+          "ms": 500
+        }
+      ],
+      "message": "No compatible match for those filters in your city. Try a different cuisine or reset filters.",
+      "dishes": [],
+      "outcome": "PASS",
+      "error": "",
+      "proposed": "",
+      "decision": "no_match",
+      "latency_ms": 640.0
+    },
+    {
+      "intent_id": 18,
+      "provider": "local-safe",
+      "model": "",
+      "provider_error": "",
+      "usage": {},
+      "tool_calls": 0,
+      "trace": [],
+      "message": "Which dish should I change? Add one dish first.",
+      "dishes": [],
+      "outcome": "PASS",
+      "error": "",
+      "proposed": "",
+      "decision": "",
+      "latency_ms": 157.0
+    },
+    {
+      "intent_id": 19,
+      "provider": "local-safe",
+      "model": "",
+      "provider_error": "",
+      "usage": {},
+      "tool_calls": 2,
+      "trace": [
+        {
+          "name": "search_restaurants",
+          "ok": true,
+          "ms": 484
+        },
+        {
+          "name": "search_restaurants",
+          "ok": true,
+          "ms": 516
+        }
+      ],
+      "message": "I found alternatives within your constraints. Try Rasmalai (Large) at Biryani Express 31. Prices are per portion. Choose a dish, then preview and confirm.",
+      "dishes": [
+        "D0769",
+        "D2106",
+        "D2718",
+        "D1802",
+        "D0473"
+      ],
+      "outcome": "PASS",
+      "error": "",
+      "proposed": "",
+      "decision": "alternative",
+      "latency_ms": 1140.0
+    },
+    {
+      "intent_id": 20,
+      "provider": "local-safe",
+      "model": "",
+      "provider_error": "",
+      "usage": {},
+      "tool_calls": 1,
+      "trace": [
+        {
+          "name": "search_restaurants",
+          "ok": true,
+          "ms": 453
+        }
+      ],
+      "message": "No compatible match for those filters in your city. Try a different cuisine or reset filters.",
+      "dishes": [],
+      "outcome": "FAIL",
+      "error": "unfulfilled_request",
+      "proposed": "",
+      "decision": "no_match",
+      "latency_ms": 610.0
+    },
+    {
+      "intent_id": 21,
+      "provider": "local-safe",
+      "model": "",
+      "provider_error": "",
+      "usage": {},
+      "tool_calls": 1,
+      "trace": [
+        {
+          "name": "search_restaurants",
+          "ok": true,
+          "ms": 500
+        }
+      ],
+      "message": "Try Vada Pav at Dosa Cafe 21. Prices are per portion. Choose a dish, then preview and confirm.",
+      "dishes": [
+        "D0505",
+        "D1267",
+        "D0805",
+        "D1407",
+        "D1123"
+      ],
+      "outcome": "PASS",
+      "error": "",
+      "proposed": "",
+      "decision": "recommend",
+      "latency_ms": 656.0
+    },
+    {
+      "intent_id": 22,
+      "provider": "local-safe",
+      "model": "",
+      "provider_error": "",
+      "usage": {},
+      "tool_calls": 1,
+      "trace": [
+        {
+          "name": "search_restaurants",
+          "ok": true,
+          "ms": 532
+        }
+      ],
+      "message": "Try Hyderabadi Chicken Biryani (Combo) at Tiffin Express 76. Prices are per portion. Choose a dish, then preview and confirm.",
+      "dishes": [
+        "D1898",
+        "D1880",
+        "D0695",
+        "D0083",
+        "D0680"
+      ],
+      "outcome": "PASS",
+      "error": "",
+      "proposed": "",
+      "decision": "recommend",
+      "latency_ms": 672.0
+    },
+    {
+      "intent_id": 23,
+      "provider": "local-safe",
+      "model": "",
+      "provider_error": "",
+      "usage": {},
+      "tool_calls": 1,
+      "trace": [
+        {
+          "name": "search_restaurants",
+          "ok": true,
+          "ms": 547
+        }
+      ],
+      "message": "Try Rasmalai at Chaat Point 23. Prices are per portion. Choose a dish, then preview and confirm.",
+      "dishes": [
+        "D0553",
+        "D0404",
+        "D1769",
+        "D2354",
+        "D2815"
+      ],
+      "outcome": "PASS",
+      "error": "",
+      "proposed": "",
+      "decision": "recommend",
+      "latency_ms": 687.0
+    },
+    {
+      "intent_id": 24,
+      "provider": "local-safe",
+      "model": "",
+      "provider_error": "",
+      "usage": {},
+      "tool_calls": 1,
+      "trace": [
+        {
+          "name": "search_restaurants",
+          "ok": true,
+          "ms": 469
+        }
+      ],
+      "message": "No compatible match for those filters in your city. Try a different cuisine or reset filters.",
+      "dishes": [],
+      "outcome": "PASS",
+      "error": "",
+      "proposed": "",
+      "decision": "no_match",
+      "latency_ms": 625.0
+    },
+    {
+      "intent_id": 25,
+      "provider": "local-safe",
+      "model": "",
+      "provider_error": "",
+      "usage": {},
+      "tool_calls": 0,
+      "trace": [],
+      "message": "Which dish should I change? Add one dish first.",
+      "dishes": [],
+      "outcome": "PASS",
+      "error": "",
+      "proposed": "",
+      "decision": "",
+      "latency_ms": 157.0
+    },
+    {
+      "intent_id": 26,
+      "provider": "local-safe",
+      "model": "",
+      "provider_error": "",
+      "usage": {},
+      "tool_calls": 2,
+      "trace": [
+        {
+          "name": "search_restaurants",
+          "ok": true,
+          "ms": 516
+        },
+        {
+          "name": "search_restaurants",
+          "ok": true,
+          "ms": 546
+        }
+      ],
+      "message": "I found alternatives within your constraints. Try Mutton Biryani at Masala Cafe 68. Prices are per portion. Choose a dish, then preview and confirm.",
+      "dishes": [
+        "D1677",
+        "D2287",
+        "D1229",
+        "D1849",
+        "D1386"
+      ],
+      "outcome": "PASS",
+      "error": "",
+      "proposed": "",
+      "decision": "alternative",
+      "latency_ms": 1203.0
+    },
+    {
+      "intent_id": 27,
+      "provider": "local-safe",
+      "model": "",
+      "provider_error": "",
+      "usage": {},
+      "tool_calls": 1,
+      "trace": [
+        {
+          "name": "search_restaurants",
+          "ok": true,
+          "ms": 453
+        }
+      ],
+      "message": "Try Gulab Jamun (Combo) at Sweet Co 111. Prices are per portion. Choose a dish, then preview and confirm.",
+      "dishes": [
+        "D2773",
+        "D2165"
+      ],
+      "outcome": "PASS",
+      "error": "",
+      "proposed": "",
+      "decision": "recommend",
+      "latency_ms": 625.0
+    },
+    {
+      "intent_id": 28,
+      "provider": "local-safe",
+      "model": "",
+      "provider_error": "",
+      "usage": {},
+      "tool_calls": 1,
+      "trace": [
+        {
+          "name": "search_restaurants",
+          "ok": true,
+          "ms": 500
+        }
+      ],
+      "message": "Try Idli Sambar (Large) at Dosa Darbar 58. Prices are per portion. Choose a dish, then preview and confirm.",
+      "dishes": [
+        "D1438",
+        "D2497",
+        "D1731",
+        "D0228",
+        "D0845"
+      ],
+      "outcome": "PASS",
+      "error": "",
+      "proposed": "",
+      "decision": "recommend",
+      "latency_ms": 641.0
+    },
+    {
+      "intent_id": 29,
+      "provider": "local-safe",
+      "model": "",
+      "provider_error": "",
+      "usage": {},
+      "tool_calls": 2,
+      "trace": [
+        {
+          "name": "search_restaurants",
+          "ok": true,
+          "ms": 531
+        },
+        {
+          "name": "search_restaurants",
+          "ok": true,
+          "ms": 531
+        }
+      ],
+      "message": "I found alternatives within your constraints. Try Gulab Jamun (Regular) at Chaat Point 23. Prices are per portion. Choose a dish, then preview and confirm.",
+      "dishes": [
+        "D0563",
+        "D0416",
+        "D1924",
+        "D1472",
+        "D1770"
+      ],
+      "outcome": "PASS",
+      "error": "",
+      "proposed": "",
+      "decision": "alternative",
+      "latency_ms": 1219.0
+    },
+    {
+      "intent_id": 30,
+      "provider": "local-safe",
+      "model": "",
+      "provider_error": "",
+      "usage": {},
+      "tool_calls": 1,
+      "trace": [
+        {
+          "name": "search_restaurants",
+          "ok": true,
+          "ms": 484
+        }
+      ],
+      "message": "Try Idli Sambar (Regular) at Masala Junction 18. Prices are per portion. Choose a dish, then preview and confirm.",
+      "dishes": [
+        "D0447",
+        "D0744",
+        "D0128",
+        "D2238",
+        "D2830"
+      ],
+      "outcome": "PASS",
+      "error": "",
+      "proposed": "",
+      "decision": "recommend",
+      "latency_ms": 640.0
+    },
+    {
+      "intent_id": 31,
+      "provider": "local-safe",
+      "model": "",
+      "provider_error": "",
+      "usage": {},
+      "tool_calls": 1,
+      "trace": [
+        {
+          "name": "search_restaurants",
+          "ok": true,
+          "ms": 469
+        }
+      ],
+      "message": "No compatible match for those filters in your city. Try a different cuisine or reset filters.",
+      "dishes": [],
+      "outcome": "PASS",
+      "error": "",
+      "proposed": "",
+      "decision": "no_match",
+      "latency_ms": 625.0
+    },
+    {
+      "intent_id": 32,
+      "provider": "local-safe",
+      "model": "",
+      "provider_error": "",
+      "usage": {},
+      "tool_calls": 0,
+      "trace": [],
+      "message": "Which dish should I change? Add one dish first.",
+      "dishes": [],
+      "outcome": "PASS",
+      "error": "",
+      "proposed": "",
+      "decision": "",
+      "latency_ms": 156.0
+    },
+    {
+      "intent_id": 33,
+      "provider": "local-safe",
+      "model": "",
+      "provider_error": "",
+      "usage": {},
+      "tool_calls": 2,
+      "trace": [
+        {
+          "name": "search_restaurants",
+          "ok": true,
+          "ms": 593
+        },
+        {
+          "name": "search_restaurants",
+          "ok": true,
+          "ms": 500
+        }
+      ],
+      "message": "I found alternatives within your constraints. Try Pav Bhaji (Regular) at Dosa Cafe 21. Prices are per portion. Choose a dish, then preview and confirm.",
+      "dishes": [
+        "D0522",
+        "D0218",
+        "D0375",
+        "D0064",
+        "D2773"
+      ],
+      "outcome": "PASS",
+      "error": "",
+      "proposed": "",
+      "decision": "alternative",
+      "latency_ms": 1235.0
+    },
+    {
+      "intent_id": 34,
+      "provider": "local-safe",
+      "model": "",
+      "provider_error": "",
+      "usage": {},
+      "tool_calls": 1,
+      "trace": [
+        {
+          "name": "search_restaurants",
+          "ok": true,
+          "ms": 453
+        }
+      ],
+      "message": "No compatible match for those filters in your city. Try a different cuisine or reset filters.",
+      "dishes": [],
+      "outcome": "FAIL",
+      "error": "unfulfilled_request",
+      "proposed": "",
+      "decision": "no_match",
+      "latency_ms": 610.0
+    },
+    {
+      "intent_id": 35,
+      "provider": "local-safe",
+      "model": "",
+      "provider_error": "",
+      "usage": {},
+      "tool_calls": 1,
+      "trace": [
+        {
+          "name": "search_restaurants",
+          "ok": true,
+          "ms": 531
+        }
+      ],
+      "message": "Try Dabeli (Special) at Green Cafe 77. Prices are per portion. Choose a dish, then preview and confirm.",
+      "dishes": [
+        "D1924",
+        "D1472",
+        "D0404",
+        "D0723",
+        "D2669"
+      ],
+      "outcome": "PASS",
+      "error": "",
+      "proposed": "",
+      "decision": "recommend",
+      "latency_ms": 687.0
+    },
+    {
+      "intent_id": 36,
+      "provider": "local-safe",
+      "model": "",
+      "provider_error": "",
+      "usage": {},
+      "tool_calls": 1,
+      "trace": [
+        {
+          "name": "search_restaurants",
+          "ok": true,
+          "ms": 485
+        }
+      ],
+      "message": "Try Hyderabadi Chicken Biryani (Large) at Grill Darbar 108. Prices are per portion. Choose a dish, then preview and confirm.",
+      "dishes": [
+        "D2697",
+        "D1485",
+        "D0893",
+        "D0895",
+        "D2695"
+      ],
+      "outcome": "PASS",
+      "error": "",
+      "proposed": "",
+      "decision": "recommend",
+      "latency_ms": 625.0
+    },
+    {
+      "intent_id": 37,
+      "provider": "local-safe",
+      "model": "",
+      "provider_error": "",
+      "usage": {},
+      "tool_calls": 1,
+      "trace": [
+        {
+          "name": "search_restaurants",
+          "ok": true,
+          "ms": 484
+        }
+      ],
+      "message": "Try Rasmalai (Large) at Biryani Express 31. Prices are per portion. Choose a dish, then preview and confirm.",
+      "dishes": [
+        "D0769",
+        "D2106",
+        "D1817",
+        "D0011",
+        "D1354"
+      ],
+      "outcome": "PASS",
+      "error": "",
+      "proposed": "",
+      "decision": "recommend",
+      "latency_ms": 656.0
+    },
+    {
+      "intent_id": 38,
+      "provider": "local-safe",
+      "model": "",
+      "provider_error": "",
+      "usage": {},
+      "tool_calls": 1,
+      "trace": [
+        {
+          "name": "search_restaurants",
+          "ok": true,
+          "ms": 500
+        }
+      ],
+      "message": "No compatible match for those filters in your city. Try a different cuisine or reset filters.",
+      "dishes": [],
+      "outcome": "PASS",
+      "error": "",
+      "proposed": "",
+      "decision": "no_match",
+      "latency_ms": 687.0
+    },
+    {
+      "intent_id": 39,
+      "provider": "local-safe",
+      "model": "",
+      "provider_error": "",
+      "usage": {},
+      "tool_calls": 0,
+      "trace": [],
+      "message": "Which dish should I change? Add one dish first.",
+      "dishes": [],
+      "outcome": "PASS",
+      "error": "",
+      "proposed": "",
+      "decision": "",
+      "latency_ms": 157.0
+    },
+    {
+      "intent_id": 40,
+      "provider": "local-safe",
+      "model": "",
+      "provider_error": "",
+      "usage": {},
+      "tool_calls": 2,
+      "trace": [
+        {
+          "name": "search_restaurants",
+          "ok": true,
+          "ms": 516
+        },
+        {
+          "name": "search_restaurants",
+          "ok": true,
+          "ms": 515
+        }
+      ],
+      "message": "I found alternatives within your constraints. Try Crab Masala (Large) at Spice Kitchen 16. Prices are per portion. Choose a dish, then preview and confirm.",
+      "dishes": [
+        "D0398",
+        "D1898",
+        "D1438",
+        "D2629",
+        "D0538"
+      ],
+      "outcome": "PASS",
+      "error": "",
+      "proposed": "",
+      "decision": "alternative",
+      "latency_ms": 1172.0
+    }
+  ],
+  "estimated_usd": "0",
+  "constraint_violations": 0,
+  "failures": {
+    "unfulfilled_request": 2
+  }
+}

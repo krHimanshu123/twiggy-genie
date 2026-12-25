@@ -1,0 +1,158 @@
+[
+  {
+    "message": "Try Masala Dosa (Combo) at Chaat Hub 1. Prices are per portion. Choose a dish, then preview and confirm.",
+    "model": "gemini-3.5-flash-lite",
+    "provider": "gemini",
+    "provider_error": null,
+    "proposed": "search_restaurants",
+    "trace": [
+      {
+        "name": "search_restaurants",
+        "ok": true,
+        "ms": 593
+      }
+    ],
+    "usage": {
+      "promptTokenCount": 342,
+      "candidatesTokenCount": 31,
+      "totalTokenCount": 373,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 342
+        }
+      ],
+      "serviceTier": "standard"
+    }
+  },
+  {
+    "message": "Updated Masala Dosa (Combo). Cart total \u20b9383.0 including delivery. Preview before confirming.",
+    "model": "gemini-3.5-flash-lite",
+    "provider": "gemini",
+    "provider_error": null,
+    "proposed": "search_restaurants",
+    "trace": [
+      {
+        "name": "add_to_cart",
+        "ok": true,
+        "ms": 610
+      }
+    ],
+    "usage": {
+      "promptTokenCount": 431,
+      "candidatesTokenCount": 24,
+      "totalTokenCount": 455,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 431
+        }
+      ],
+      "serviceTier": "standard"
+    }
+  },
+  {
+    "message": "Updated Masala Dosa (Combo). Cart total \u20b9726.0 including delivery. Preview before confirming.",
+    "model": "gemini-3.5-flash-lite",
+    "provider": "gemini",
+    "provider_error": null,
+    "proposed": "add_to_cart",
+    "trace": [
+      {
+        "name": "add_to_cart",
+        "ok": true,
+        "ms": 609
+      }
+    ],
+    "usage": {
+      "promptTokenCount": 477,
+      "candidatesTokenCount": 12,
+      "totalTokenCount": 489,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 477
+        }
+      ],
+      "serviceTier": "standard"
+    }
+  },
+  {
+    "message": "Review \u20b9726.0 including delivery. Confirm this preview to place the order.",
+    "model": "gemini-3.5-flash-lite",
+    "provider": "gemini",
+    "provider_error": null,
+    "proposed": "preview_order",
+    "trace": [
+      {
+        "name": "preview_order",
+        "ok": true,
+        "ms": 594
+      }
+    ],
+    "usage": {
+      "promptTokenCount": 505,
+      "candidatesTokenCount": 10,
+      "totalTokenCount": 515,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 505
+        }
+      ],
+      "serviceTier": "standard"
+    }
+  },
+  {
+    "message": "Order ORD-25BF1E8FCC3C placed for \u20b9726.0. Tracking is simulated.",
+    "model": "gemini-3.5-flash-lite",
+    "provider": "gemini",
+    "provider_error": null,
+    "proposed": "place_order",
+    "trace": [
+      {
+        "name": "place_order",
+        "ok": true,
+        "ms": 609
+      }
+    ],
+    "usage": {
+      "promptTokenCount": 487,
+      "candidatesTokenCount": 10,
+      "totalTokenCount": 497,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 487
+        }
+      ],
+      "serviceTier": "standard"
+    }
+  },
+  {
+    "message": "Simulated order ORD-25BF1E8FCC3C \u00b7 PLACED",
+    "model": "gemini-3.5-flash-lite",
+    "provider": "gemini",
+    "provider_error": null,
+    "proposed": "track_order",
+    "trace": [
+      {
+        "name": "track_order",
+        "ok": true,
+        "ms": 640
+      }
+    ],
+    "usage": {
+      "promptTokenCount": 418,
+      "candidatesTokenCount": 10,
+      "totalTokenCount": 428,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 418
+        }
+      ],
+      "serviceTier": "standard"
+    }
+  }
+]

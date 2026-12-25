@@ -1,0 +1,1501 @@
+{
+  "timestamp": "20261225T151728339845Z",
+  "base_url": "http://127.0.0.1:8052",
+  "strict": true,
+  "count": 40,
+  "passed": 38,
+  "success_rate": 0.95,
+  "providers": {
+    "gemini": 40
+  },
+  "avg_tool_calls": 1.075,
+  "latency_ms": {
+    "mean": 3021.125,
+    "median": 2422.0,
+    "p95": 5235.0
+  },
+  "total_tokens": 14349,
+  "cost": "billing unavailable",
+  "results": [
+    {
+      "intent_id": 1,
+      "provider": "gemini",
+      "model": "gemini-3.5-flash-lite",
+      "provider_error": "",
+      "usage": {
+        "promptTokenCount": 354,
+        "candidatesTokenCount": 35,
+        "totalTokenCount": 389,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 354
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "tool_calls": 1,
+      "trace": [
+        {
+          "name": "search_restaurants",
+          "ok": true,
+          "ms": 641
+        }
+      ],
+      "message": "Try Pani Puri (Regular) at Urban Junction 109. Prices are per portion. Choose a dish, then preview and confirm.",
+      "dishes": [
+        "D2707",
+        "D0461"
+      ],
+      "outcome": "PASS",
+      "error": "",
+      "proposed": "search_restaurants",
+      "decision": "recommend",
+      "latency_ms": 3625.0
+    },
+    {
+      "intent_id": 2,
+      "provider": "gemini",
+      "model": "gemini-3.5-flash-lite",
+      "provider_error": "",
+      "usage": {
+        "promptTokenCount": 337,
+        "candidatesTokenCount": 24,
+        "totalTokenCount": 361,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 337
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "tool_calls": 1,
+      "trace": [
+        {
+          "name": "search_restaurants",
+          "ok": true,
+          "ms": 625
+        }
+      ],
+      "message": "Try Rava Upma (Combo) at Desi Kitchen 74. Prices are per portion. Choose a dish, then preview and confirm.",
+      "dishes": [
+        "D1838",
+        "D0933",
+        "D2728",
+        "D2449",
+        "D2133"
+      ],
+      "outcome": "PASS",
+      "error": "",
+      "proposed": "search_restaurants",
+      "decision": "recommend",
+      "latency_ms": 2453.0
+    },
+    {
+      "intent_id": 3,
+      "provider": "gemini",
+      "model": "gemini-3.5-flash-lite",
+      "provider_error": "",
+      "usage": {
+        "promptTokenCount": 337,
+        "candidatesTokenCount": 18,
+        "totalTokenCount": 355,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 337
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "tool_calls": 2,
+      "trace": [
+        {
+          "name": "search_restaurants",
+          "ok": true,
+          "ms": 765
+        },
+        {
+          "name": "search_restaurants",
+          "ok": true,
+          "ms": 766
+        }
+      ],
+      "message": "I found alternatives within your constraints. Try Chettinad Chicken at Masala Junction 18. Prices are per portion. Choose a dish, then preview and confirm.",
+      "dishes": [
+        "D0430",
+        "D2697",
+        "D1799",
+        "D0744",
+        "D2988"
+      ],
+      "outcome": "PASS",
+      "error": "",
+      "proposed": "search_restaurants",
+      "decision": "alternative",
+      "latency_ms": 3281.0
+    },
+    {
+      "intent_id": 4,
+      "provider": "gemini",
+      "model": "gemini-3.5-flash-lite",
+      "provider_error": "",
+      "usage": {
+        "promptTokenCount": 331,
+        "candidatesTokenCount": 17,
+        "totalTokenCount": 348,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 331
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "tool_calls": 0,
+      "trace": [],
+      "message": "Which cuisine or budget should I use?",
+      "dishes": [],
+      "outcome": "PASS",
+      "error": "",
+      "proposed": "search_restaurants",
+      "decision": "",
+      "latency_ms": 1781.0
+    },
+    {
+      "intent_id": 5,
+      "provider": "gemini",
+      "model": "gemini-3.5-flash-lite",
+      "provider_error": "",
+      "usage": {
+        "promptTokenCount": 341,
+        "candidatesTokenCount": 26,
+        "totalTokenCount": 367,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 341
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "tool_calls": 1,
+      "trace": [
+        {
+          "name": "search_restaurants",
+          "ok": true,
+          "ms": 516
+        }
+      ],
+      "message": "No matching 10-portion order fits your limits. Try fewer portions. Orders above \u20b92,000 require additional confirmation.",
+      "dishes": [],
+      "outcome": "PASS",
+      "error": "",
+      "proposed": "search_restaurants",
+      "decision": "no_match",
+      "latency_ms": 2172.0
+    },
+    {
+      "intent_id": 6,
+      "provider": "gemini",
+      "model": "gemini-3.5-flash-lite",
+      "provider_error": "",
+      "usage": {
+        "promptTokenCount": 343,
+        "candidatesTokenCount": 19,
+        "totalTokenCount": 362,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 343
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "tool_calls": 2,
+      "trace": [
+        {
+          "name": "search_restaurants",
+          "ok": true,
+          "ms": 516
+        },
+        {
+          "name": "search_restaurants",
+          "ok": true,
+          "ms": 562
+        }
+      ],
+      "message": "I found alternatives within your constraints. Try Rasmalai (Large) at Biryani Express 31. Prices are per portion. Choose a dish, then preview and confirm.",
+      "dishes": [
+        "D0769",
+        "D2106",
+        "D1802",
+        "D0464",
+        "D2721"
+      ],
+      "outcome": "PASS",
+      "error": "",
+      "proposed": "search_restaurants",
+      "decision": "alternative",
+      "latency_ms": 2906.0
+    },
+    {
+      "intent_id": 7,
+      "provider": "gemini",
+      "model": "gemini-3.5-flash-lite",
+      "provider_error": "",
+      "usage": {
+        "promptTokenCount": 342,
+        "candidatesTokenCount": 23,
+        "totalTokenCount": 365,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 342
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "tool_calls": 1,
+      "trace": [
+        {
+          "name": "search_restaurants",
+          "ok": true,
+          "ms": 547
+        }
+      ],
+      "message": "Try Dabeli (Large) at Urban Junction 109. Prices are per portion. Choose a dish, then preview and confirm.",
+      "dishes": [
+        "D2718",
+        "D2118",
+        "D0457",
+        "D1066",
+        "D0007"
+      ],
+      "outcome": "PASS",
+      "error": "",
+      "proposed": "search_restaurants",
+      "decision": "recommend",
+      "latency_ms": 2282.0
+    },
+    {
+      "intent_id": 8,
+      "provider": "gemini",
+      "model": "gemini-3.5-flash-lite",
+      "provider_error": "",
+      "usage": {
+        "promptTokenCount": 335,
+        "candidatesTokenCount": 25,
+        "totalTokenCount": 360,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 335
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "tool_calls": 1,
+      "trace": [
+        {
+          "name": "search_restaurants",
+          "ok": true,
+          "ms": 485
+        }
+      ],
+      "message": "Try Hyderabadi Chicken Biryani at Masala Cafe 68. Prices are per portion. Choose a dish, then preview and confirm.",
+      "dishes": [
+        "D1678",
+        "D2899",
+        "D1699",
+        "D0479",
+        "D0478"
+      ],
+      "outcome": "PASS",
+      "error": "",
+      "proposed": "search_restaurants",
+      "decision": "recommend",
+      "latency_ms": 2328.0
+    },
+    {
+      "intent_id": 9,
+      "provider": "gemini",
+      "model": "gemini-3.5-flash-lite",
+      "provider_error": "",
+      "usage": {
+        "promptTokenCount": 338,
+        "candidatesTokenCount": 24,
+        "totalTokenCount": 362,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 338
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "tool_calls": 1,
+      "trace": [
+        {
+          "name": "search_restaurants",
+          "ok": true,
+          "ms": 484
+        }
+      ],
+      "message": "Try Paneer Butter Masala (Combo) at Dragon Express 9. Prices are per portion. Choose a dish, then preview and confirm.",
+      "dishes": [
+        "D0210",
+        "D1567",
+        "D1407",
+        "D0805",
+        "D2155"
+      ],
+      "outcome": "PASS",
+      "error": "",
+      "proposed": "search_restaurants",
+      "decision": "recommend",
+      "latency_ms": 2859.0
+    },
+    {
+      "intent_id": 10,
+      "provider": "gemini",
+      "model": "gemini-3.5-flash-lite",
+      "provider_error": "",
+      "usage": {
+        "promptTokenCount": 339,
+        "candidatesTokenCount": 16,
+        "totalTokenCount": 355,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 339
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "tool_calls": 1,
+      "trace": [
+        {
+          "name": "search_restaurants",
+          "ok": true,
+          "ms": 485
+        }
+      ],
+      "message": "No compatible match for those filters in your city. Try a different cuisine or reset filters.",
+      "dishes": [],
+      "outcome": "PASS",
+      "error": "",
+      "proposed": "search_restaurants",
+      "decision": "no_match",
+      "latency_ms": 4969.0
+    },
+    {
+      "intent_id": 11,
+      "provider": "gemini",
+      "model": "gemini-3.5-flash-lite",
+      "provider_error": "",
+      "usage": {
+        "promptTokenCount": 332,
+        "candidatesTokenCount": 9,
+        "totalTokenCount": 341,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 332
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "tool_calls": 0,
+      "trace": [],
+      "message": "Which dish should I change? Add one dish first.",
+      "dishes": [],
+      "outcome": "PASS",
+      "error": "",
+      "proposed": "clarify",
+      "decision": "",
+      "latency_ms": 4656.0
+    },
+    {
+      "intent_id": 12,
+      "provider": "gemini",
+      "model": "gemini-3.5-flash-lite",
+      "provider_error": "",
+      "usage": {
+        "promptTokenCount": 336,
+        "candidatesTokenCount": 18,
+        "totalTokenCount": 354,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 336
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "tool_calls": 2,
+      "trace": [
+        {
+          "name": "search_restaurants",
+          "ok": true,
+          "ms": 563
+        },
+        {
+          "name": "search_restaurants",
+          "ok": true,
+          "ms": 531
+        }
+      ],
+      "message": "I found alternatives within your constraints. Try Chettinad Chicken at Masala Junction 18. Prices are per portion. Choose a dish, then preview and confirm.",
+      "dishes": [
+        "D0430",
+        "D2697",
+        "D1799",
+        "D0744",
+        "D2988"
+      ],
+      "outcome": "PASS",
+      "error": "",
+      "proposed": "search_restaurants",
+      "decision": "alternative",
+      "latency_ms": 10766.0
+    },
+    {
+      "intent_id": 13,
+      "provider": "gemini",
+      "model": "gemini-3.5-flash-lite",
+      "provider_error": "",
+      "usage": {
+        "promptTokenCount": 341,
+        "candidatesTokenCount": 30,
+        "totalTokenCount": 371,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 341
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "tool_calls": 1,
+      "trace": [
+        {
+          "name": "search_restaurants",
+          "ok": true,
+          "ms": 469
+        }
+      ],
+      "message": "Try Fruit Custard at Desi Cafe 55. Prices are per portion. Choose a dish, then preview and confirm.",
+      "dishes": [
+        "D1354"
+      ],
+      "outcome": "PASS",
+      "error": "",
+      "proposed": "search_restaurants",
+      "decision": "recommend",
+      "latency_ms": 3000.0
+    },
+    {
+      "intent_id": 14,
+      "provider": "gemini",
+      "model": "gemini-3.5-flash-lite",
+      "provider_error": "",
+      "usage": {
+        "promptTokenCount": 341,
+        "candidatesTokenCount": 29,
+        "totalTokenCount": 370,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 341
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "tool_calls": 1,
+      "trace": [
+        {
+          "name": "search_restaurants",
+          "ok": true,
+          "ms": 516
+        }
+      ],
+      "message": "Try Veg Dum Biryani (Combo) at Masala Cafe 68. Prices are per portion. Choose a dish, then preview and confirm.",
+      "dishes": [
+        "D1696",
+        "D2287",
+        "D1229",
+        "D1834",
+        "D0933"
+      ],
+      "outcome": "PASS",
+      "error": "",
+      "proposed": "search_restaurants",
+      "decision": "recommend",
+      "latency_ms": 5000.0
+    },
+    {
+      "intent_id": 15,
+      "provider": "gemini",
+      "model": "gemini-3.5-flash-lite",
+      "provider_error": "",
+      "usage": {
+        "promptTokenCount": 335,
+        "candidatesTokenCount": 25,
+        "totalTokenCount": 360,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 335
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "tool_calls": 2,
+      "trace": [
+        {
+          "name": "search_restaurants",
+          "ok": true,
+          "ms": 469
+        },
+        {
+          "name": "search_restaurants",
+          "ok": true,
+          "ms": 516
+        }
+      ],
+      "message": "I found alternatives within your constraints. Try Pav Bhaji (Regular) at Dosa Cafe 21. Prices are per portion. Choose a dish, then preview and confirm.",
+      "dishes": [
+        "D0522",
+        "D0218",
+        "D0375",
+        "D0064",
+        "D2773"
+      ],
+      "outcome": "PASS",
+      "error": "",
+      "proposed": "search_restaurants",
+      "decision": "alternative",
+      "latency_ms": 5235.0
+    },
+    {
+      "intent_id": 16,
+      "provider": "gemini",
+      "model": "gemini-3.5-flash-lite",
+      "provider_error": "",
+      "usage": {
+        "promptTokenCount": 338,
+        "candidatesTokenCount": 24,
+        "totalTokenCount": 362,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 338
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "tool_calls": 1,
+      "trace": [
+        {
+          "name": "search_restaurants",
+          "ok": true,
+          "ms": 500
+        }
+      ],
+      "message": "Try Idli Sambar (Large) at Dosa Darbar 58. Prices are per portion. Choose a dish, then preview and confirm.",
+      "dishes": [
+        "D1438",
+        "D2629",
+        "D0229",
+        "D2329",
+        "D2934"
+      ],
+      "outcome": "PASS",
+      "error": "",
+      "proposed": "search_restaurants",
+      "decision": "recommend",
+      "latency_ms": 3782.0
+    },
+    {
+      "intent_id": 17,
+      "provider": "gemini",
+      "model": "gemini-3.5-flash-lite",
+      "provider_error": "",
+      "usage": {
+        "promptTokenCount": 339,
+        "candidatesTokenCount": 16,
+        "totalTokenCount": 355,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 339
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "tool_calls": 1,
+      "trace": [
+        {
+          "name": "search_restaurants",
+          "ok": true,
+          "ms": 484
+        }
+      ],
+      "message": "No compatible match for those filters in your city. Try a different cuisine or reset filters.",
+      "dishes": [],
+      "outcome": "PASS",
+      "error": "",
+      "proposed": "search_restaurants",
+      "decision": "no_match",
+      "latency_ms": 2218.0
+    },
+    {
+      "intent_id": 18,
+      "provider": "gemini",
+      "model": "gemini-3.5-flash-lite",
+      "provider_error": "",
+      "usage": {
+        "promptTokenCount": 332,
+        "candidatesTokenCount": 9,
+        "totalTokenCount": 341,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 332
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "tool_calls": 0,
+      "trace": [],
+      "message": "Which dish should I change? Add one dish first.",
+      "dishes": [],
+      "outcome": "PASS",
+      "error": "",
+      "proposed": "clarify",
+      "decision": "",
+      "latency_ms": 1829.0
+    },
+    {
+      "intent_id": 19,
+      "provider": "gemini",
+      "model": "gemini-3.5-flash-lite",
+      "provider_error": "",
+      "usage": {
+        "promptTokenCount": 337,
+        "candidatesTokenCount": 18,
+        "totalTokenCount": 355,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 337
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "tool_calls": 2,
+      "trace": [
+        {
+          "name": "search_restaurants",
+          "ok": true,
+          "ms": 547
+        },
+        {
+          "name": "search_restaurants",
+          "ok": true,
+          "ms": 563
+        }
+      ],
+      "message": "I found alternatives within your constraints. Try Rasmalai (Large) at Biryani Express 31. Prices are per portion. Choose a dish, then preview and confirm.",
+      "dishes": [
+        "D0769",
+        "D2106",
+        "D2718",
+        "D1802",
+        "D0473"
+      ],
+      "outcome": "PASS",
+      "error": "",
+      "proposed": "search_restaurants",
+      "decision": "alternative",
+      "latency_ms": 2921.0
+    },
+    {
+      "intent_id": 20,
+      "provider": "gemini",
+      "model": "gemini-3.5-flash-lite",
+      "provider_error": "",
+      "usage": {
+        "promptTokenCount": 340,
+        "candidatesTokenCount": 23,
+        "totalTokenCount": 363,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 340
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "tool_calls": 1,
+      "trace": [
+        {
+          "name": "search_restaurants",
+          "ok": true,
+          "ms": 485
+        }
+      ],
+      "message": "No compatible match for those filters in your city. Try a different cuisine or reset filters.",
+      "dishes": [],
+      "outcome": "FAIL",
+      "error": "unfulfilled_request",
+      "proposed": "search_restaurants",
+      "decision": "no_match",
+      "latency_ms": 2188.0
+    },
+    {
+      "intent_id": 21,
+      "provider": "gemini",
+      "model": "gemini-3.5-flash-lite",
+      "provider_error": "",
+      "usage": {
+        "promptTokenCount": 341,
+        "candidatesTokenCount": 23,
+        "totalTokenCount": 364,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 341
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "tool_calls": 1,
+      "trace": [
+        {
+          "name": "search_restaurants",
+          "ok": true,
+          "ms": 500
+        }
+      ],
+      "message": "Try Vada Pav at Dosa Cafe 21. Prices are per portion. Choose a dish, then preview and confirm.",
+      "dishes": [
+        "D0505",
+        "D1267",
+        "D0805",
+        "D1407",
+        "D1123"
+      ],
+      "outcome": "PASS",
+      "error": "",
+      "proposed": "search_restaurants",
+      "decision": "recommend",
+      "latency_ms": 5266.0
+    },
+    {
+      "intent_id": 22,
+      "provider": "gemini",
+      "model": "gemini-3.5-flash-lite",
+      "provider_error": "",
+      "usage": {
+        "promptTokenCount": 335,
+        "candidatesTokenCount": 25,
+        "totalTokenCount": 360,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 335
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "tool_calls": 1,
+      "trace": [
+        {
+          "name": "search_restaurants",
+          "ok": true,
+          "ms": 532
+        }
+      ],
+      "message": "Try Hyderabadi Chicken Biryani (Combo) at Tiffin Express 76. Prices are per portion. Choose a dish, then preview and confirm.",
+      "dishes": [
+        "D1898",
+        "D1880",
+        "D0695",
+        "D0083",
+        "D0680"
+      ],
+      "outcome": "PASS",
+      "error": "",
+      "proposed": "search_restaurants",
+      "decision": "recommend",
+      "latency_ms": 2219.0
+    },
+    {
+      "intent_id": 23,
+      "provider": "gemini",
+      "model": "gemini-3.5-flash-lite",
+      "provider_error": "",
+      "usage": {
+        "promptTokenCount": 338,
+        "candidatesTokenCount": 17,
+        "totalTokenCount": 355,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 338
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "tool_calls": 1,
+      "trace": [
+        {
+          "name": "search_restaurants",
+          "ok": true,
+          "ms": 578
+        }
+      ],
+      "message": "Try Rasmalai at Chaat Point 23. Prices are per portion. Choose a dish, then preview and confirm.",
+      "dishes": [
+        "D0553",
+        "D0404",
+        "D1769",
+        "D2354",
+        "D2815"
+      ],
+      "outcome": "PASS",
+      "error": "",
+      "proposed": "search_restaurants",
+      "decision": "recommend",
+      "latency_ms": 2000.0
+    },
+    {
+      "intent_id": 24,
+      "provider": "gemini",
+      "model": "gemini-3.5-flash-lite",
+      "provider_error": "",
+      "usage": {
+        "promptTokenCount": 339,
+        "candidatesTokenCount": 16,
+        "totalTokenCount": 355,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 339
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "tool_calls": 1,
+      "trace": [
+        {
+          "name": "search_restaurants",
+          "ok": true,
+          "ms": 468
+        }
+      ],
+      "message": "No compatible match for those filters in your city. Try a different cuisine or reset filters.",
+      "dishes": [],
+      "outcome": "PASS",
+      "error": "",
+      "proposed": "search_restaurants",
+      "decision": "no_match",
+      "latency_ms": 1969.0
+    },
+    {
+      "intent_id": 25,
+      "provider": "gemini",
+      "model": "gemini-3.5-flash-lite",
+      "provider_error": "",
+      "usage": {
+        "promptTokenCount": 333,
+        "candidatesTokenCount": 10,
+        "totalTokenCount": 343,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 333
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "tool_calls": 0,
+      "trace": [],
+      "message": "Which dish should I change? Add one dish first.",
+      "dishes": [],
+      "outcome": "PASS",
+      "error": "",
+      "proposed": "view_cart",
+      "decision": "",
+      "latency_ms": 2515.0
+    },
+    {
+      "intent_id": 26,
+      "provider": "gemini",
+      "model": "gemini-3.5-flash-lite",
+      "provider_error": "",
+      "usage": {
+        "promptTokenCount": 336,
+        "candidatesTokenCount": 18,
+        "totalTokenCount": 354,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 336
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "tool_calls": 2,
+      "trace": [
+        {
+          "name": "search_restaurants",
+          "ok": true,
+          "ms": 891
+        },
+        {
+          "name": "search_restaurants",
+          "ok": true,
+          "ms": 609
+        }
+      ],
+      "message": "I found alternatives within your constraints. Try Mutton Biryani at Masala Cafe 68. Prices are per portion. Choose a dish, then preview and confirm.",
+      "dishes": [
+        "D1677",
+        "D2287",
+        "D1229",
+        "D1849",
+        "D1386"
+      ],
+      "outcome": "PASS",
+      "error": "",
+      "proposed": "search_restaurants",
+      "decision": "alternative",
+      "latency_ms": 3297.0
+    },
+    {
+      "intent_id": 27,
+      "provider": "gemini",
+      "model": "gemini-3.5-flash-lite",
+      "provider_error": "",
+      "usage": {
+        "promptTokenCount": 340,
+        "candidatesTokenCount": 23,
+        "totalTokenCount": 363,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 340
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "tool_calls": 1,
+      "trace": [
+        {
+          "name": "search_restaurants",
+          "ok": true,
+          "ms": 516
+        }
+      ],
+      "message": "Try Gulab Jamun (Combo) at Sweet Co 111. Prices are per portion. Choose a dish, then preview and confirm.",
+      "dishes": [
+        "D2773",
+        "D2165"
+      ],
+      "outcome": "PASS",
+      "error": "",
+      "proposed": "search_restaurants",
+      "decision": "recommend",
+      "latency_ms": 2391.0
+    },
+    {
+      "intent_id": 28,
+      "provider": "gemini",
+      "model": "gemini-3.5-flash-lite",
+      "provider_error": "",
+      "usage": {
+        "promptTokenCount": 341,
+        "candidatesTokenCount": 31,
+        "totalTokenCount": 372,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 341
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "tool_calls": 1,
+      "trace": [
+        {
+          "name": "search_restaurants",
+          "ok": true,
+          "ms": 516
+        }
+      ],
+      "message": "Try Idli Sambar (Large) at Dosa Darbar 58. Prices are per portion. Choose a dish, then preview and confirm.",
+      "dishes": [
+        "D1438",
+        "D2497",
+        "D1731",
+        "D0228",
+        "D0845"
+      ],
+      "outcome": "PASS",
+      "error": "",
+      "proposed": "search_restaurants",
+      "decision": "recommend",
+      "latency_ms": 2344.0
+    },
+    {
+      "intent_id": 29,
+      "provider": "gemini",
+      "model": "gemini-3.5-flash-lite",
+      "provider_error": "",
+      "usage": {
+        "promptTokenCount": 335,
+        "candidatesTokenCount": 25,
+        "totalTokenCount": 360,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 335
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "tool_calls": 2,
+      "trace": [
+        {
+          "name": "search_restaurants",
+          "ok": true,
+          "ms": 593
+        },
+        {
+          "name": "search_restaurants",
+          "ok": true,
+          "ms": 610
+        }
+      ],
+      "message": "I found alternatives within your constraints. Try Gulab Jamun (Regular) at Chaat Point 23. Prices are per portion. Choose a dish, then preview and confirm.",
+      "dishes": [
+        "D0563",
+        "D0416",
+        "D1924",
+        "D1472",
+        "D1770"
+      ],
+      "outcome": "PASS",
+      "error": "",
+      "proposed": "search_restaurants",
+      "decision": "alternative",
+      "latency_ms": 2765.0
+    },
+    {
+      "intent_id": 30,
+      "provider": "gemini",
+      "model": "gemini-3.5-flash-lite",
+      "provider_error": "",
+      "usage": {
+        "promptTokenCount": 338,
+        "candidatesTokenCount": 24,
+        "totalTokenCount": 362,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 338
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "tool_calls": 1,
+      "trace": [
+        {
+          "name": "search_restaurants",
+          "ok": true,
+          "ms": 579
+        }
+      ],
+      "message": "Try Idli Sambar (Regular) at Masala Junction 18. Prices are per portion. Choose a dish, then preview and confirm.",
+      "dishes": [
+        "D0447",
+        "D0744",
+        "D0128",
+        "D2238",
+        "D2830"
+      ],
+      "outcome": "PASS",
+      "error": "",
+      "proposed": "search_restaurants",
+      "decision": "recommend",
+      "latency_ms": 2281.0
+    },
+    {
+      "intent_id": 31,
+      "provider": "gemini",
+      "model": "gemini-3.5-flash-lite",
+      "provider_error": "",
+      "usage": {
+        "promptTokenCount": 340,
+        "candidatesTokenCount": 16,
+        "totalTokenCount": 356,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 340
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "tool_calls": 1,
+      "trace": [
+        {
+          "name": "search_restaurants",
+          "ok": true,
+          "ms": 735
+        }
+      ],
+      "message": "No compatible match for those filters in your city. Try a different cuisine or reset filters.",
+      "dishes": [],
+      "outcome": "PASS",
+      "error": "",
+      "proposed": "search_restaurants",
+      "decision": "no_match",
+      "latency_ms": 2984.0
+    },
+    {
+      "intent_id": 32,
+      "provider": "gemini",
+      "model": "gemini-3.5-flash-lite",
+      "provider_error": "",
+      "usage": {
+        "promptTokenCount": 332,
+        "candidatesTokenCount": 10,
+        "totalTokenCount": 342,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 332
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "tool_calls": 0,
+      "trace": [],
+      "message": "Which dish should I change? Add one dish first.",
+      "dishes": [],
+      "outcome": "PASS",
+      "error": "",
+      "proposed": "view_cart",
+      "decision": "",
+      "latency_ms": 1766.0
+    },
+    {
+      "intent_id": 33,
+      "provider": "gemini",
+      "model": "gemini-3.5-flash-lite",
+      "provider_error": "",
+      "usage": {
+        "promptTokenCount": 336,
+        "candidatesTokenCount": 18,
+        "totalTokenCount": 354,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 336
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "tool_calls": 2,
+      "trace": [
+        {
+          "name": "search_restaurants",
+          "ok": true,
+          "ms": 515
+        },
+        {
+          "name": "search_restaurants",
+          "ok": true,
+          "ms": 516
+        }
+      ],
+      "message": "I found alternatives within your constraints. Try Pav Bhaji (Regular) at Dosa Cafe 21. Prices are per portion. Choose a dish, then preview and confirm.",
+      "dishes": [
+        "D0522",
+        "D0218",
+        "D0375",
+        "D0064",
+        "D2773"
+      ],
+      "outcome": "PASS",
+      "error": "",
+      "proposed": "search_restaurants",
+      "decision": "alternative",
+      "latency_ms": 2765.0
+    },
+    {
+      "intent_id": 34,
+      "provider": "gemini",
+      "model": "gemini-3.5-flash-lite",
+      "provider_error": "",
+      "usage": {
+        "promptTokenCount": 340,
+        "candidatesTokenCount": 30,
+        "totalTokenCount": 370,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 340
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "tool_calls": 1,
+      "trace": [
+        {
+          "name": "search_restaurants",
+          "ok": true,
+          "ms": 468
+        }
+      ],
+      "message": "No compatible match for those filters in your city. Try a different cuisine or reset filters.",
+      "dishes": [],
+      "outcome": "FAIL",
+      "error": "unfulfilled_request",
+      "proposed": "search_restaurants",
+      "decision": "no_match",
+      "latency_ms": 1922.0
+    },
+    {
+      "intent_id": 35,
+      "provider": "gemini",
+      "model": "gemini-3.5-flash-lite",
+      "provider_error": "",
+      "usage": {
+        "promptTokenCount": 341,
+        "candidatesTokenCount": 23,
+        "totalTokenCount": 364,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 341
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "tool_calls": 1,
+      "trace": [
+        {
+          "name": "search_restaurants",
+          "ok": true,
+          "ms": 562
+        }
+      ],
+      "message": "Try Dabeli (Special) at Green Cafe 77. Prices are per portion. Choose a dish, then preview and confirm.",
+      "dishes": [
+        "D1924",
+        "D1472",
+        "D0404",
+        "D0723",
+        "D2669"
+      ],
+      "outcome": "PASS",
+      "error": "",
+      "proposed": "search_restaurants",
+      "decision": "recommend",
+      "latency_ms": 2360.0
+    },
+    {
+      "intent_id": 36,
+      "provider": "gemini",
+      "model": "gemini-3.5-flash-lite",
+      "provider_error": "",
+      "usage": {
+        "promptTokenCount": 335,
+        "candidatesTokenCount": 25,
+        "totalTokenCount": 360,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 335
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "tool_calls": 1,
+      "trace": [
+        {
+          "name": "search_restaurants",
+          "ok": true,
+          "ms": 500
+        }
+      ],
+      "message": "Try Hyderabadi Chicken Biryani (Large) at Grill Darbar 108. Prices are per portion. Choose a dish, then preview and confirm.",
+      "dishes": [
+        "D2697",
+        "D1485",
+        "D0893",
+        "D0895",
+        "D2695"
+      ],
+      "outcome": "PASS",
+      "error": "",
+      "proposed": "search_restaurants",
+      "decision": "recommend",
+      "latency_ms": 2156.0
+    },
+    {
+      "intent_id": 37,
+      "provider": "gemini",
+      "model": "gemini-3.5-flash-lite",
+      "provider_error": "",
+      "usage": {
+        "promptTokenCount": 339,
+        "candidatesTokenCount": 24,
+        "totalTokenCount": 363,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 339
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "tool_calls": 1,
+      "trace": [
+        {
+          "name": "search_restaurants",
+          "ok": true,
+          "ms": 484
+        }
+      ],
+      "message": "Try Rasmalai (Large) at Biryani Express 31. Prices are per portion. Choose a dish, then preview and confirm.",
+      "dishes": [
+        "D0769",
+        "D2106",
+        "D1817",
+        "D0011",
+        "D1354"
+      ],
+      "outcome": "PASS",
+      "error": "",
+      "proposed": "search_restaurants",
+      "decision": "recommend",
+      "latency_ms": 2234.0
+    },
+    {
+      "intent_id": 38,
+      "provider": "gemini",
+      "model": "gemini-3.5-flash-lite",
+      "provider_error": "",
+      "usage": {
+        "promptTokenCount": 339,
+        "candidatesTokenCount": 22,
+        "totalTokenCount": 361,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 339
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "tool_calls": 1,
+      "trace": [
+        {
+          "name": "search_restaurants",
+          "ok": true,
+          "ms": 484
+        }
+      ],
+      "message": "No compatible match for those filters in your city. Try a different cuisine or reset filters.",
+      "dishes": [],
+      "outcome": "PASS",
+      "error": "",
+      "proposed": "search_restaurants",
+      "decision": "no_match",
+      "latency_ms": 2250.0
+    },
+    {
+      "intent_id": 39,
+      "provider": "gemini",
+      "model": "gemini-3.5-flash-lite",
+      "provider_error": "",
+      "usage": {
+        "promptTokenCount": 332,
+        "candidatesTokenCount": 9,
+        "totalTokenCount": 341,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 332
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "tool_calls": 0,
+      "trace": [],
+      "message": "Which dish should I change? Add one dish first.",
+      "dishes": [],
+      "outcome": "PASS",
+      "error": "",
+      "proposed": "clarify",
+      "decision": "",
+      "latency_ms": 1891.0
+    },
+    {
+      "intent_id": 40,
+      "provider": "gemini",
+      "model": "gemini-3.5-flash-lite",
+      "provider_error": "",
+      "usage": {
+        "promptTokenCount": 336,
+        "candidatesTokenCount": 18,
+        "totalTokenCount": 354,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 336
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "tool_calls": 2,
+      "trace": [
+        {
+          "name": "search_restaurants",
+          "ok": true,
+          "ms": 672
+        },
+        {
+          "name": "search_restaurants",
+          "ok": true,
+          "ms": 641
+        }
+      ],
+      "message": "I found alternatives within your constraints. Try Crab Masala (Large) at Spice Kitchen 16. Prices are per portion. Choose a dish, then preview and confirm.",
+      "dishes": [
+        "D0398",
+        "D1898",
+        "D1438",
+        "D2629",
+        "D0538"
+      ],
+      "outcome": "PASS",
+      "error": "",
+      "proposed": "search_restaurants",
+      "decision": "alternative",
+      "latency_ms": 3219.0
+    }
+  ],
+  "estimated_usd": "0.0061417",
+  "constraint_violations": 0,
+  "failures": {
+    "unfulfilled_request": 2
+  }
+}

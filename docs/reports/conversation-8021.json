@@ -1,0 +1,92 @@
+[
+  {
+    "message": "Try Masala Dosa (Combo) at Chaat Hub 1. Prices are per portion. Choose a dish, then preview and confirm.",
+    "model": null,
+    "provider": "local-safe",
+    "provider_error": null,
+    "proposed": null,
+    "trace": [
+      {
+        "name": "search_restaurants",
+        "ok": true,
+        "ms": 844
+      }
+    ],
+    "usage": null
+  },
+  {
+    "message": "Updated Masala Dosa (Combo). Cart total \u20b9383.0 including delivery. Preview before confirming.",
+    "model": null,
+    "provider": "local-safe",
+    "provider_error": null,
+    "proposed": null,
+    "trace": [
+      {
+        "name": "add_to_cart",
+        "ok": true,
+        "ms": 860
+      }
+    ],
+    "usage": null
+  },
+  {
+    "message": "Updated Masala Dosa (Combo). Cart total \u20b9726.0 including delivery. Preview before confirming.",
+    "model": null,
+    "provider": "local-safe",
+    "provider_error": null,
+    "proposed": null,
+    "trace": [
+      {
+        "name": "add_to_cart",
+        "ok": true,
+        "ms": 750
+      }
+    ],
+    "usage": null
+  },
+  {
+    "message": "Review \u20b9726.0 including delivery. Confirm this preview to place the order.",
+    "model": null,
+    "provider": "local-safe",
+    "provider_error": null,
+    "proposed": null,
+    "trace": [
+      {
+        "name": "preview_order",
+        "ok": true,
+        "ms": 860
+      }
+    ],
+    "usage": null
+  },
+  {
+    "message": "Order ORD-6D35092884B7 placed for \u20b9726.0. Tracking is simulated.",
+    "model": null,
+    "provider": "local-safe",
+    "provider_error": null,
+    "proposed": null,
+    "trace": [
+      {
+        "name": "place_order",
+        "ok": true,
+        "ms": 828
+      }
+    ],
+    "usage": null
+  },
+  {
+    "message": "Simulated order ORD-6D35092884B7 \u00b7 PLACED",
+    "model": null,
+    "provider": "local-safe",
+    "provider_error": null,
+    "proposed": null,
+    "trace": [
+      {
+        "name": "track_order",
+        "ok": true,
+        "ms": 750
+      }
+    ],
+    "usage": null
+  }
+]

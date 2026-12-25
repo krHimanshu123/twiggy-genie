@@ -1,0 +1,9 @@
+**
+!backend/
+!backend/**
+!twiggy_genie_v1/
+!twiggy_genie_v1/**
+**/__pycache__
+**/*.db
+**/.env*
+**/*.log
