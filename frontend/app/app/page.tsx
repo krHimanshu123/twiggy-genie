@@ -120,7 +120,7 @@ export default function WorkspacePage() {
 
   const add = async (dishId: string) => {
     if(busy)return;setNotice("");
-    try { setBusy(true);setError("");setPreview(null); await api("/api/cart/items", token, { method: "POST", body: JSON.stringify({ dish_id: dishId, quantity: 1 }) }); await refresh(token); setNotice("Added to your cart. Genie re-checked the active rules."); }
+    try { setBusy(true);setError("");setPreview(null); await api("/api/cart/items", token, { method: "POST", body: JSON.stringify({ dish_id: dishId, quantity: 1 }) }); await refresh(token); setNotice("Added to cart."); }
     catch (e: any) { setError(e.message); } finally { setBusy(false); }
   };
 

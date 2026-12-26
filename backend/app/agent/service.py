@@ -195,7 +195,7 @@ def respond(db: Session,user: User,text: str,history: list,token: str,confirmati
             if code in result["error"]: return finish(message,tool_error=code)
         return finish("I couldn't verify that action. Check the cart and order history before retrying.",tool_error="unverified")
 
-    approval = value in {"yes, confirm","yes confirm","confirm","confirm order","yes, confirm order","confirm high value"}
+    approval = text.strip().casefold() == "yes" or value in {"yes, confirm","yes confirm","confirm","confirm order","yes, confirm order","confirm high value"}
     if approval:
         if not pending or not confirmation_id or pending["id"]!=confirmation_id:
             return finish("Please preview your cart first and confirm the displayed summary.")
@@ -249,7 +249,8 @@ def respond(db: Session,user: User,text: str,history: list,token: str,confirmati
         if "error" in cart: return failure(cart)
         state["selected"]=next(i["name"] for i in cart["items"] if i["dish_id"]==dish)
         save()
-        return finish(f"Updated {state['selected']}. Cart total ₹{cart['total']} including delivery. Preview before confirming.")
+        action = "Updated" if edit else "Added to cart ·"
+        return finish(f"{action} {state['selected']}. Cart total ₹{cart['total']} including delivery. Preview before confirming.")
     if not swap and ("cart" in value or call.get("name")=="view_cart"):
         cart=tool("view_cart")
         if "error" in cart: return failure(cart)

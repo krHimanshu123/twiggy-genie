@@ -5,6 +5,15 @@ export interface Reply {
   additional?: boolean; trace?: AnyObject[]; provider_error?: string; preview?: AnyObject; order?: AnyObject; context: AnyObject; safety: AnyObject;
 }
 
+export class SessionExpired extends Error {
+  constructor() { super("Session expired. Sign in again or sign out for a new demo."); }
+}
+
+export function saveAccountToken(token: string) {
+  localStorage.setItem("twiggy_account", "1");
+  localStorage.setItem("twiggy_token", token);
+}
+
 export async function api<T = AnyObject>(path: string, token: string, init: RequestInit = {}): Promise<T> {
   let response: Response;
   try {
@@ -15,7 +24,7 @@ export async function api<T = AnyObject>(path: string, token: string, init: Requ
   }
   const body = await response.json().catch(()=>null);
   if (!response.ok) {
-    if (response.status === 401 && token) throw new Error("Session expired. Sign in again or sign out for a new demo.");
+    if (response.status === 401 && token) throw new SessionExpired();
     if (response.status === 429) throw new Error("Too many requests. Please wait before trying again.");
     if (response.status >= 500) throw new Error(body?.detail?.message || "Service unavailable. Refresh to check the latest state.");
     throw new Error(body?.detail?.message || body?.detail?.[0]?.msg || body?.error?.message || "Check your input ("+response.status+")");
@@ -29,7 +38,15 @@ export async function getSessionToken(): Promise<string> {
   const saved = localStorage.getItem("twiggy_token");
   if (saved) return saved;
   return opening ??= api<{token:string}>("/api/eval/token", "", { method:"POST", body:JSON.stringify({ diet:"veg", allergens:[], city:"Bengaluru", budget:500 }) })
-    .then(({token})=>{if (!token) throw new Error("Session could not be started."); localStorage.setItem("twiggy_token",token); return token})
+    .then(({token}) => {
+      if (!token) throw new Error("Session could not be started.");
+      const current = localStorage.getItem("twiggy_token");
+      if (current) return current;
+      localStorage.removeItem("twiggy_account");
+      sessionStorage.removeItem("twiggy_trace");
+      localStorage.setItem("twiggy_token", token);
+      return token;
+    })
     .finally(()=>{opening=undefined});
 }
 

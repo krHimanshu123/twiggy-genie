@@ -36,7 +36,7 @@ export default function RestaurantPage() {
       } catch (e: any) { setError(e.message); }
     })();
   }, [params.restaurantId]);
-  const add = async (id: string) => { try { await api("/api/cart/items", token, { method: "POST", body: JSON.stringify({ dish_id: id, quantity: 1 }) }); setNotice("Added to cart. Restaurant and profile rules remain active."); } catch (e: any) { setError(e.message); } };
+  const add = async (id: string) => { try { await api("/api/cart/items", token, { method: "POST", body: JSON.stringify({ dish_id: id, quantity: 1 }) }); setNotice("Added to cart."); } catch (e: any) { setError(e.message); } };
   if (error) return <main className="workspace-page"><div className="app-shell"><WorkspaceNav active="restaurants" /><div className="app-main"><div className="error-note">{error}</div></div></div></main>;
   if (!data) return <main className="workspace-page"><div className="app-shell"><WorkspaceNav active="restaurants" /><div className="app-main"><div className="loading-state">Loading menu…</div></div></div></main>;
   const r = data.restaurant;

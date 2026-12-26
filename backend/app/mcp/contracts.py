@@ -108,6 +108,7 @@ class Event(TypedDict):
 class OrderResult(Totals):
     order_id: str
     restaurant_id: str
+    restaurant_name: str
     status: Status
     eta_minutes: int
     created_at: str

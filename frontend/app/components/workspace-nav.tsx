@@ -13,21 +13,23 @@ const links = [
 
 function logout() {
   sessionStorage.removeItem("twiggy_trace");
+  localStorage.removeItem("twiggy_account");
   localStorage.removeItem("twiggy_token");
   location.href = "/";
 }
 
-export function HomeHeader({ city, quantity }: { city?: string; quantity: number }) {
+export function HomeHeader({ city, quantity, onCity }: { city?: string; quantity: number; onCity?: () => void }) {
   return <header className="store-bar store-width home-bar">
     <StoreBrand />
-    <a href="/preferences" className="home-city"><MapPin size={17} />{city || "Your city"}</a>
+    {onCity ? <button className="home-city" onClick={onCity} aria-label="Change delivery city"><MapPin size={17}/>{city || "Your city"} ▾</button>
+      : <a href="/preferences" className="home-city"><MapPin size={17} />{city || "Your city"}</a>}
     <nav aria-label="Main">
-      {links.map(([key, href, label, Icon]) => <a key={key} href={href} aria-current={key === "discover" ? "page" : undefined}>
+      {links.map(([key, href, label, Icon]) => <a key={key} href={href} aria-current={key === (onCity ? "restaurants" : "discover") ? "page" : undefined}>
         <Icon size={16}/>{label}
       </a>)}
     </nav>
     <div className="store-actions">
-      <a href="#cart" className="store-button"><ShoppingBag size={17}/> Cart ({quantity})</a>
+      <a href={onCity ? "/app#cart" : "#cart"} className="store-button"><ShoppingBag size={17}/> Cart ({quantity})</a>
       <button aria-label="Sign out" title="Sign out" onClick={logout}><LogOut size={19}/></button>
     </div>
   </header>;

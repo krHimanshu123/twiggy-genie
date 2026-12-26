@@ -17,7 +17,7 @@ if (!(Test-Path .env)) { Copy-Item .env.example .env }
 powershell.exe -NoProfile -ExecutionPolicy Bypass -File scripts/dev.ps1
 ```
 
-Open [home](http://127.0.0.1:3000), [Discover](http://127.0.0.1:3000/app), [restaurants](http://127.0.0.1:3000/explore), [API docs](http://127.0.0.1:8001/docs) or [readiness](http://127.0.0.1:8001/ready). The launcher migrates and seeds the configured database, sets the API and MCP ports, then starts and checks both services. Logs and managed process IDs stay under ignored `artifacts/`. Use `-Model` to override the launcher default of `gemini-3.5-flash-lite`. A missing or example signing key gives a fresh development key on each process start. Sign in again after a restart or set a private stable `JWT_SECRET` of at least 32 characters.
+Open [home](http://127.0.0.1:3000), [Discover](http://127.0.0.1:3000/app), [restaurants](http://127.0.0.1:3000/explore), [API docs](http://127.0.0.1:8001/docs) or [readiness](http://127.0.0.1:8001/ready). The launcher migrates and seeds the configured database, sets the API and MCP ports, then starts and checks both services. Logs and managed process IDs stay under ignored `artifacts/`. Use `-Model` to override the launcher default of `gemini-3.5-flash-lite`. Local SQLite development uses a private key in ignored `artifacts/local-session.key` when a strong `JWT_SECRET` is absent. Keep that file private and in place to preserve unexpired sessions across restarts. Production requires its own stable `JWT_SECRET` of at least 32 characters.
 
 ```powershell
 powershell.exe -NoProfile -ExecutionPolicy Bypass -File scripts/stop.ps1
@@ -45,6 +45,21 @@ Keep these local overrides out of hosting. For the HTTPS build use a clean shell
 
 Set a vegetarian profile in Bengaluru and a ₹1,200 budget. Ask “Find a vegetarian dosa under 1200”, “Add the first one”, “Make it two” and “Preview my order”. Review delivery and total before saying “Yes, confirm”. Track the order. Check MCP Observatory and run the isolated Trust Lab probes. A new browser can also use a temporary evaluator session.
 
+## Evaluator and MCP access
+
+Use the backend origin for both endpoints. Set `$api` to the deployed HTTPS origin when available. The local example creates a fresh user. Keep the returned token private.
+
+```powershell
+$api = "http://127.0.0.1:8001"
+$body = '{"diet":"veg","allergens":["peanut"],"city":"Bengaluru","budget":500}'
+$session = Invoke-RestMethod -Method Post -Uri "$api/api/eval/token" -ContentType "application/json" -Body $body
+$headers = @{ Authorization = "Bearer " + $session.token }
+```
+
+`POST /api/eval/token` returns only `{"token":"..."}`. The four diets are `veg`, `jain`, `eggetarian` and `nonveg`. Connect a Streamable HTTP client to `$api/mcp` with the Authorization header above. See [client setup](docs/MCP_SETUP.md). Keep the same bearer for every call in a scenario.
+
+The eight tools are `search_restaurants`, `get_menu`, `add_to_cart`, `view_cart`, `preview_order`, `place_order`, `track_order` and `cancel_order`. Review the current preview with the user before sending its single-use confirmation ID. The default lifetime is five minutes. A cart change requires another preview. Above ₹2,000, obtain additional explicit approval before setting `high_value_confirmed`.
+
 ## Verify
 
 Keep the services running. The scripts create test users and simulated orders. Install Chromium once. Gemini runs consume provider quota.
@@ -68,7 +83,18 @@ node scripts/catalogue-check.mjs http://127.0.0.1:3000
 Pop-Location
 ```
 
-For the fallback evaluation restart with `-Offline` and omit `--require-gemini`. A missed task returns a nonzero exit code. On 25 December both runs scored 38/40 with no measured constraint violations. Two requests had no eligible dessert in budget. See [failure analysis](docs/EVAL_FAILURES.md). Local PostgreSQL and SDK checks passed. Public hosting and Docker execution are still open.
+For the fallback evaluation restart with `-Offline` and omit `--require-gemini`. A missed task returns a nonzero exit code.
+
+## M6 evaluation results
+
+Each sample runs as a fresh user through HTTP chat. The harness checks responses against the catalogue, user constraints and cart/order state. These are first-turn tasks. The [separate checkout](docs/reports/conversation-8052.json) exercises edits, preview, confirmation and tracking.
+
+| Saved run, 25 Dec 2026 | Success | Measured constraint violations | Mean calls | Latency ms, mean / median / p95 | Model cost |
+|---|---:|---:|---:|---|---|
+| [Strict Gemini 3.5 Flash Lite](evals/results/eval_20261225T151728339845Z.json) | 38/40 | 0 | 1.075 | 3021.125 / 2422 / 5235 | $0.0061417 estimated |
+| [Local fallback](evals/results/eval_20261225T151733404183Z.json) | 38/40 | 0 | 1.05 | 718.775 / 672 / 1250 | $0 model calls |
+
+All 40 strict rows recorded Gemini function proposals and usage, with 14,349 tokens and 43 executed tool calls. The script estimates cost using token counts and configured rates. Actual billing was unavailable. The deterministic rules validate tool actions. Cases 20 and 34 missed the dessert request in Mumbai and Hyderabad. After ₹40 delivery, the ₹150 cap left ₹110 for food. Both count as failures. See [failure analysis](docs/EVAL_FAILURES.md) and [current local verification and deployment gaps](BUILD_STATUS.md).
 
 ## Further reading
 

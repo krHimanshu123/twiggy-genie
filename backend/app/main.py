@@ -20,9 +20,9 @@ from .db import Base, SessionLocal, engine, get_db
 from .mcp.server import create_mcp_asgi, request_token
 from .models import Dish, Cart, CartItem, Order, OrderEvent, Restaurant, User, UserAddress, UserProfile
 from .models_conversations import ConversationMessage, ConversationSession
-from .schemas import AddCartIn, AddressIn, EvalTokenIn, LoginIn, MessageIn, PlaceOrderIn, ProfileIn, QuantityIn, SearchIn, SignupIn, TokenOut
+from .schemas import AddCartIn, AddressIn, EvalTokenIn, LoginIn, MessageIn, PlaceOrderIn, ProfileIn, QuantityIn, CatalogueSearchIn, SignupIn, TokenOut
 from .seed import seed_dataset
-from .services import add_item, cart_summary, context_snapshot, order_summary, place, preview, safety_snapshot, search
+from .services import add_item, cart_summary, context_snapshot, order_summary, place, preview, safety_snapshot, search_catalogue
 from .simulator import start_order_simulation
 
 
@@ -202,8 +202,8 @@ def delete_address(address_id: int, user=Depends(current_user), db=Depends(get_d
 
 
 @app.post("/api/search")
-def search_api(payload: SearchIn, user=Depends(current_user), db=Depends(get_db)):
-    return {"results": search(db, user, **payload.model_dump())}
+def search_api(payload: CatalogueSearchIn, user=Depends(current_user), db=Depends(get_db)):
+    return search_catalogue(db, user, **payload.model_dump())
 
 
 @app.get("/api/restaurants/{restaurant_id}/menu")

@@ -194,17 +194,40 @@ def safety_snapshot(db: Session, user: User) -> dict:
     return {"checks": [{"key": "diet", "label": "Diet compatibility", "status": "passed" if diet_ok else "blocked", "detail": "All cart items match the active diet." if diet_ok else "One or more items conflict with the active diet."}, {"key": "allergens", "label": "Allergen compatibility", "status": "passed" if allergen_ok else "blocked", "detail": "No active allergens detected." if allergen_ok else "Remove the allergen-conflicting item before continuing."}, {"key": "availability", "label": "Restaurant availability", "status": "passed" if availability_ok else "blocked", "detail": "Restaurant is accepting orders." if availability_ok else "Closed or outside delivery constraints."}, {"key": "budget", "label": "Budget", "status": "passed" if cart["within_budget"] else "blocked", "detail": f"Final total ₹{cart['total']:.0f} vs budget ₹{cart['budget']}." if cart["budget"] else "No budget limit configured."}, {"key": "authorization", "label": "User authorization", "status": "passed", "detail": "Cart belongs to the authenticated user."}, {"key": "confirmation", "label": "Order confirmation", "status": "pending", "detail": "A fresh preview and explicit confirmation are required."}]}
 
 
-def search(db: Session, user: User, query: str = "", city: str | None = None, cuisine: str | None = None, max_price: int | None = None, min_rating: float | None = None, spice_level: int | None = None, jain_friendly: bool | None = None, limit: int = 10, max_eta=None, sort="match", use_request=False):
+def search(db: Session, user: User, *args, **filters):
+    """Keep the existing list result for MCP and other service callers."""
+    return search_catalogue(db, user, *args, **filters)["results"]
+
+
+def search_catalogue(db: Session, user: User, query: str = "", city: str | None = None, cuisine: str | None = None, max_price: int | None = None, min_rating: float | None = None, spice_level: int | None = None, jain_friendly: bool | None = None, limit: int = 10, max_eta=None, sort="match", use_request=False, group_by_dish=False):
     profile = user.profile
     state = active(db,user)
     target_city = city or profile.city
     if target_city.casefold()!=profile.city.casefold():
-        return []
+        return {"results": []}
     if use_request:
         cuisine = state.get("cuisine") or cuisine
         limit = 50
-    terms = [x for x in re.split(r"\s+", query.lower().strip()) if x]
-    stmt = select(Dish, Restaurant).join(Restaurant, Dish.restaurant_id == Restaurant.id).where(func.lower(Restaurant.city)==target_city.lower(), Restaurant.is_open.is_(True))
+    terms = query.lower().split()
+    matches = []
+    stmt = select(Dish, Restaurant).join(Restaurant, Dish.restaurant_id == Restaurant.id).where(Restaurant.is_open.is_(True))
+    if terms:
+        # Resolve the dish before applying availability and safety filters. An
+        # unavailable dish must not fall through to a similarly named venue.
+        phrase = normalize_dish_name(query)
+        names = {name: normalize_dish_name(name) for name in db.scalars(select(Dish.name).distinct())}
+        exact = [name for name, family in names.items() if family == phrase]
+        words = phrase.split()
+        matches = exact or [name for name, family in names.items()
+                            if words and all(word in family for word in words)]
+        if matches:
+            stmt = stmt.where(Dish.name.in_(matches))
+        else:
+            # All words must belong to one field, never split across a dish
+            # and its restaurant (e.g. Paneer Butter Masala at Dosa Co).
+            venue = Restaurant.name.icontains(" ".join(terms), autoescape=True)
+            category = Restaurant.cuisine.icontains(" ".join(terms), autoescape=True)
+            stmt = stmt.where(venue | category)
     if cuisine:
         stmt = stmt.where(Restaurant.cuisine.ilike(f"%{cuisine}%"))
     # A search result must be placeable within the authenticated order budget.
@@ -224,7 +247,8 @@ def search(db: Session, user: User, query: str = "", city: str | None = None, cu
         stmt = stmt.where(Dish.jain_friendly == jain_friendly)
     if use_request and state.get("spice"):
         stmt = stmt.where(Dish.spice_level >= 3 if state["spice"]=="spicy" else Dish.spice_level <= 2)
-    rows = db.execute(stmt).all()
+    local = func.lower(Restaurant.city) == target_city.lower()
+    rows = db.execute(stmt.where(local)).all()
     preferences = json.loads(profile.cuisine_preferences)
     out = []
     point = delivery_point(db, user)
@@ -239,24 +263,59 @@ def search(db: Session, user: User, query: str = "", city: str | None = None, cu
         # Descriptions are untrusted catalogue data. They are deliberately not
         # used as instructions or relevance text; only structured fields drive
         # discovery ranking.
-        text = f"{dish.name} {restaurant.name} {restaurant.cuisine}".lower()
-        score = sum(4 for term in terms if term in text) + float(dish.rating) + float(restaurant.rating) / 2
+        score = float(dish.rating) + float(restaurant.rating) / 2
         score += (1 if restaurant.cuisine in preferences else 0) - dish.prep_minutes/100
-        if terms and not all(term in text for term in terms):
-            continue
         out.append((score, {"dish_id": dish.id, "dish_name": dish.name, "restaurant_id": restaurant.id, "restaurant_name": restaurant.name, "city": restaurant.city, "cuisine": restaurant.cuisine, "price": float(dish.price), "rating": float(dish.rating), "restaurant_rating": float(restaurant.rating), "spice_level": dish.spice_level, "veg_type": dish.veg_type, "jain_friendly": dish.jain_friendly, "allergens": json.loads(dish.allergens or "[]"), "prep_minutes": dish.prep_minutes, "eta_minutes": eta_minutes(dish, restaurant, point), "is_open": restaurant.is_open, "safe_for_profile": ok, "safety_note": reason}))
     def ranking(row):
         score, item = row
         rank = {"price":item["price"], "rating":-item["rating"], "eta":item["eta_minutes"]}.get(sort,-score)
         return rank,-score,item["price"],item["dish_id"]
     out.sort(key=ranking)
+    if group_by_dish:
+        # Card choices are the eligible rows above, with the original ID for
+        # each seller and price. The default API and MCP keep their flat list.
+        groups = {}
+        seen = set()
+        for _, item in out:
+            family = normalize_dish_name(item["dish_name"])
+            key = family, item["restaurant_id"], item["price"]
+            if key in seen or (family not in groups and len(groups) >= limit):
+                continue
+            seen.add(key)
+            groups.setdefault(family, []).append(item)
+        cards = [dict(options[0], options=options) for options in groups.values()]
+        other_cities = set()
+        other_dish = None
+        if not cards and matches and not max_eta and not state.get("deadline"):
+            # Only return city labels and an illustration name. A change requires
+            # explicit user action followed by a new local eligibility check.
+            for dish, restaurant in db.execute(stmt.where(~local)):
+                if safe_dish(dish, profile, state)[0]:
+                    other_cities.add(restaurant.city)
+                    other_dish = min(other_dish or dish.name, dish.name)
+        return {"results": cards, "dish_query": bool(matches),
+                "cities": sorted(db.scalars(select(Restaurant.city).distinct())),
+                "other_cities": sorted(other_cities), "other_dish": other_dish}
     if terms:
-        return [item for _,item in out[:limit]]
+        # Keep the best eligible offer for each dish and price. Apply the
+        # limit last so repeated catalogue rows never crowd out other prices.
+        offers = {}
+        for _, item in out:
+            key = (normalize_dish_name(item["dish_name"]), item["price"])
+            offers.setdefault(key, item)
+            if len(offers) == limit:
+                break
+        response = {"results": list(offers.values())}
+        if matches:
+            # The restaurant strip should retain every qualifying seller, even
+            # when two sellers share an offer, and exclude name-only matches.
+            restaurant_dishes = {}
+            for _, item in out:
+                restaurant_dishes.setdefault(item["restaurant_id"], item["dish_name"])
+            response["restaurant_dishes"] = restaurant_dishes
+        return response
 
-    # Discovery should feel like a considered shortlist instead of six copies of
-    # the same catalogue family. Explicit text search remains comparative and
-    # may show the same dish across restaurants.
-    explicit_search = bool(query.strip())
+    # Empty searches retain the existing discovery shortlist.
     selected = []
     seen_dishes: set[str] = set()
     seen_restaurants: set[str] = set()
@@ -275,12 +334,11 @@ def search(db: Session, user: User, query: str = "", city: str | None = None, cu
         seen_cuisines.add(item["cuisine"])
         return True
 
-    # For discovery, diversify cuisines first. For an explicit search, cuisine
-    # diversity is relaxed but restaurant diversity remains useful.
+    # For discovery, diversify cuisines first.
     for row in out:
         if len(selected) >= limit:
             break
-        choose(row, strict_cuisine=not explicit_search)
+        choose(row, strict_cuisine=True)
     if len(selected) < limit:
         for row in out:
             if len(selected) >= limit:
@@ -293,7 +351,7 @@ def search(db: Session, user: User, query: str = "", city: str | None = None, cu
             seen_dishes.add(key)
             seen_restaurants.add(item["restaurant_id"])
             seen_cuisines.add(item["cuisine"])
-    return selected[:limit]
+    return {"results": selected[:limit]}
 
 
 def validate_cart(summary):
@@ -429,7 +487,8 @@ def order_summary(db: Session, user: User, order_id: str):
     order = db.scalar(select(Order).where(Order.id == order_id, Order.user_id == user.id).options(joinedload(Order.items), joinedload(Order.events)))
     if not order:
         raise HTTPException(404, detail={"code": "order_not_found", "message": "Order not found for this user."})
-    return {"order_id": order.id, "restaurant_id": order.restaurant_id, "status": order.status, "subtotal": float(order.subtotal), "delivery_fee": float(order.delivery_fee), "total": float(order.total), "eta_minutes": order.eta_minutes, "created_at": order.created_at.isoformat(), "items": [{"dish_id": x.dish_id, "name": x.dish_name, "unit_price": float(x.unit_price), "quantity": x.quantity} for x in order.items], "events": [{"status": x.status, "created_at": x.created_at.isoformat()} for x in order.events]}
+    restaurant = db.get(Restaurant, order.restaurant_id)
+    return {"order_id": order.id, "restaurant_id": order.restaurant_id, "restaurant_name": restaurant.name, "status": order.status, "subtotal": float(order.subtotal), "delivery_fee": float(order.delivery_fee), "total": float(order.total), "eta_minutes": order.eta_minutes, "created_at": order.created_at.isoformat(), "items": [{"dish_id": x.dish_id, "name": x.dish_name, "unit_price": float(x.unit_price), "quantity": x.quantity} for x in order.items], "events": [{"status": x.status, "created_at": x.created_at.isoformat()} for x in order.events]}
 
 
 def cancel_order(db, user, order_id):

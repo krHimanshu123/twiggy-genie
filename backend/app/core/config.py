@@ -1,5 +1,6 @@
 import os
 import secrets
+from pathlib import Path
 from urllib.parse import urlsplit
 from dataclasses import dataclass
 
@@ -27,7 +28,22 @@ def signing_key():
         return value
     if os.getenv("APP_ENV") == "production":
         raise RuntimeError("Set a private JWT_SECRET with at least 32 characters")
-    # Never issue credentials under a shared example key, even for local demos.
+    # Local SQLite survives a restart. Keep its signing key in ignored local
+    # storage so the same browser can still use its unexpired session.
+    if os.getenv("APP_ENV", "development") == "development" and database_url().startswith("sqlite:"):
+        key_file = Path(__file__).resolve().parents[3] / "artifacts" / "local-session.key"
+        key_file.parent.mkdir(parents=True, exist_ok=True)
+        try:
+            fd = os.open(key_file, os.O_WRONLY | os.O_CREAT | os.O_EXCL, 0o600)
+        except FileExistsError:
+            key = key_file.read_text(encoding="ascii").strip()
+            if len(key) < 32:
+                raise RuntimeError("Invalid local session key. Configure JWT_SECRET.")
+            return key
+        key = secrets.token_urlsafe(48)
+        with os.fdopen(fd, "w", encoding="ascii") as output:
+            output.write(key)
+        return key
     return secrets.token_urlsafe(48)
 
 

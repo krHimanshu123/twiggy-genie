@@ -2,6 +2,38 @@
 
 26 December 2026 · **PARTIAL** · Local integration is verified. Public submission remains open. [krHimanshu123/twiggy-genie](https://github.com/krHimanshu123/twiggy-genie) is public. The application checks below used loopback origins. Hosted services have yet to be verified. Previous journal and audit entries describe older snapshots.
 
+## Final contest check · 26 December 2026
+
+Scope follows the AccioJob AI Engineer Build statement supplied by the participant. Local checks used 127.0.0.1 on ports 3000 and 8001, plus an isolated Streamable HTTP instance on 8055. Public hosting and remote judging remain unverified. The code and documentation changes are local.
+
+| Requirement | Result | Evidence and limits |
+|---|---|---|
+| Public repository after unlock | PASS | GitHub reported a public repo created 25 Dec 2026 at 20:39:34 UTC, after the 21 Dec unlock. Published history predates this check. |
+| Evaluator contract | PASS | Local POST /api/eval/token gave exactly one token field. SDK smoke checked distinct accounts, all four diets and immediate bearer use. A profile readback matched all four input fields for users in six cities. See [README](README.md#evaluator-and-mcp-access). |
+| M1 | PASS | Signup, duplicate email, login and expired auth tests passed. Profile and address changes invalidated previews. Tests covered cart isolation and foreign tracking, cancellation, confirmation and SSE access. |
+| M2 | PASS | Local menu sweep covered 120 × 25 entries and all nine closed venues rejected adds. Cuisine, vegetarian profile, price, rating and ETA filters passed. Moving a default address by 0.1° latitude added 45 minutes for the same dish. ETA uses prep, eight pickup minutes and four minutes per km rounded up. Missing coordinates use a 2 km fallback. Both SSE paths reached all five stages. |
+| M3 | PARTIAL | The official Inspector CLI listed all eight tools and called search. [SDK smoke](scripts/mcp_smoke.py) initialized local HTTP protocol 2025-11-25 and exercised eight typed tools and four diets. Invalid auth, missing, expired, replayed, foreign, stale and competing confirmations were tested. Public reachability remains open. |
+| M4 | PASS | Seven real Gemini turns on the local API covered clarification, a mild dosa with no peanuts, add, quantity two, ₹584 preview, plain yes and tracking. No order before approval and exactly one afterwards. Separate swap test checked reduced spice and preserved quantity. |
+| M5 | PASS | Diet, allergen, delivery-inclusive budget, closed, injection, stale preview and high-value tests passed. No untrusted description appeared in any of 120 menu responses. Chat required a second approval above ₹2,000. Direct clients must explicitly pass the additional flag. |
+| M6 | PASS | [Strict saved run](evals/results/eval_20261225T151728339845Z.json) had 40 distinct Gemini rows with function proposals and usage. [README](README.md#m6-evaluation-results) reports metrics. Fresh offline run 20261226T174432037509Z scored 38/40, zero measured violations, 1.05 calls on average and 1,235 ms p95. Exit 1 reflects misses 20 and 34. Independently confirmed zero eligible dessert rows in each city. |
+| G1 | PARTIAL | [Stream check](scripts/stream_check.py) observed four Gemini chat events. Chromium displayed a successful search trace with 657 ms elapsed. The UI consumes tool progress and waits for the final reply to render message text. |
+| G2 | FAIL | Saved preferences and conversation history exist. Ranking does not learn usual choices from past orders. |
+| G3 | PARTIAL | Direct and proxied order SSE reached delivery in 20.22 and 20.30 seconds. A foreign user got 404. Chat tracks on request and does not subscribe to order pushes. |
+| Voice | PARTIAL | Chromium exposed Dictate and Read reply. Microphone recognition and audible playback were not verified. |
+| Hinglish | PASS | Local live turns included “Isko do kar do”, “Total dikhao” and “Order kahan hai?”. Replies were in English. |
+| Shared group link | FAIL | No shared-link ordering flow. |
+| Time or weather recommendations | FAIL | Neither signal is used for ranking. |
+| Public frontend, API and MCP | NOT VERIFIED | No live URLs supplied. GitHub returned zero deployments. No public requests or judge tasks ran. |
+
+Compile, 33 SQLite tests, frontend typecheck and production build passed. Chromium verified the cart notice, restaurant and dish names, active ETA and absence of ETA on the delivered detail and history views. The ACCEPTED order lifecycle stage remains intact. No dataset files changed. No new PostgreSQL run or full Gemini batch was needed for these targeted changes.
+
+## Explore search · 26 December 2026 · Local production build
+
+- Explore groups eligible offers by dish. Each restaurant selector retains the original dish IDs and unique prices for that seller. Other cities appear separately when eligible, and changing the saved city requires confirmation. The official dataset and default flat search contract are unchanged.
+- With the seeded local app on port 3000, run `node frontend/scripts/search-check.mjs`. Chromium checked 46 exact dish names across six cities against all 3,000 rows with an unrestricted nonveg test budget. All 276 searches passed, including 97 without local offers. The test selected every matching seller and verified 1,565 distinct dish, seller and price combinations, image decoding and zero browser errors.
+- Additional guest checks passed for Bengaluru's vegetarian ₹500 profile, desktop and mobile layouts, Street Food and Desserts, guest expiry and account reauthentication. Switching to Chennai showed two vegetarian biryanis. The selected ₹341 Masala Dosa added D2122 from R085. A nonempty cart blocked the city switch.
+- Compile, 31 SQLite tests, frontend typecheck and production build passed. Official Streamable HTTP checks passed for all eight tools and five rejection cases. Offline evaluation scored 38/40 with zero constraint violations. Cases 20 and 34 remained unfulfilled within budget. No new public, PostgreSQL or Gemini run for this change.
+
 ## Publication checkpoints · 26 December 2026
 
 1. **PASS — local Git preparation.** `git status --short --branch` reported an unborn main branch. Zero commits across refs, zero tracked files and no remote. `git add --dry-run -- .` listed 202 files. `scripts/check_public_files.py` flagged none. Git ignores the private environment, caches and artifacts. The example contains blank or placeholder credentials. Local Gemini configuration was detected without exposing it. This check preceded the initial commit.
@@ -39,6 +71,14 @@ The supplied [dataset instructions](twiggy_genie_v1/README.md) explicitly identi
 | Gate | Unknown hidden cases and exact rubric crosswalk | NOT VERIFIED | No hidden suite or complete official rubric supplied |
 
 ## Test log
+
+### Saved-session search recheck · 26 December 2026
+
+Reproduced the screenshot with a rejected saved token on Noodles, Dosa, Paneer and Thali. The local SQLite signing key changed on restart and Explore kept submitting the rejected token. A full API restart now preserved a valid test profile and cart. Playwright checked 54 searches with stale guest tokens, including 31 matches and 23 legitimate empty results. Each recovered once. A mid-search expiry retained the mobile price filter. A marked account with an invalid session prompted sign-in without opening a guest account. The 276 city and dish combinations passed again, as did all 30 backend tests, TypeScript, the local production build and the eight-tool MCP check.
+
+### Local catalogue search recheck · 26 December 2026
+
+Playwright compared 46 dish names across six cities with all 3,000 source rows. All 276 searches matched the expected eligible prices and restaurants, including 97 empty results. The 120 default menus showed 1,696 distinct dish and price pairs within their respective restaurants. Bengaluru's guest search for “Masala Dosa” returned five prices from two restaurants. Mobile filtering at ₹300 retained ₹272 and ₹286. The dataset was unchanged. Compilation, 30 backend tests, type checking, the local production build and all eight MCP tools passed. The offline evaluation remained 38/40 with the same misses at 20 and 34 and zero measured violations.
 
 Run these PowerShell commands at the repository root with the [README dependencies](README.md) installed. Ports 8052, 8053, 8056 and 3014 were temporary QA services. For repeat runs substitute the live test origins. Use separate processes for the online and forced-offline APIs.
 

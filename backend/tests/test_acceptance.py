@@ -113,6 +113,62 @@ def test_restart_progression(client):
         assert not advance_order_if_due(db,order)
 
 
+def test_chat_yes_is_bound_to_preview_and_extra_approval(client):
+    headers = auth(client, diet="veg", city="Bengaluru", budget=10000)
+
+    def chat(text, confirmation_id=None):
+        response = client.post("/api/chat", headers=headers, json={
+            "text": text, "confirmation_id": confirmation_id})
+        assert response.is_success
+        return response.json()
+
+    assert not chat("yes").get("order")
+    dish = chat("Find dosa")["results"][0]
+    assert "Added to cart" in chat("Add the first one")["message"]
+    key = chat("Preview")["preview"]["confirmation_id"]
+    assert not chat("yes, what else?", key).get("order")
+    assert not chat("yes", key).get("order")
+    key = chat("Preview")["preview"]["confirmation_id"]
+    order = chat("yes", key)["order"]
+    assert order["restaurant_name"] == dish["restaurant_name"]
+    assert order["items"][0]["name"] == dish["dish_name"]
+    assert not chat("yes", key).get("order")
+
+    assert client.post("/api/cart/items", headers=headers, json={
+        "dish_id": dish["dish_id"], "quantity": 10}).is_success
+    key = chat("preview")["preview"]["confirmation_id"]
+    assert chat("yes", key)["additional"]
+    assert len(client.get("/api/orders", headers=headers).json()) == 1
+    assert chat("confirm high value", key)["order"]["total"] > 2000
+
+
+def test_search_uses_default_address_distance_and_filters(client):
+    headers = auth(client, city="Bengaluru", diet="veg", budget=500)
+    menu = client.get("/api/restaurants/R001/menu", headers=headers).json()
+    with SessionLocal() as db:
+        from app.models import Restaurant
+        venue = db.get(Restaurant, "R001")
+        lat, lng, cuisine = venue.lat, venue.lng, venue.cuisine
+
+    def search(offset, **extra):
+        assert client.post("/api/addresses", headers=headers, json={
+            "line1": "Test address", "city": "Bengaluru", "postal_code": "560001",
+            "is_default": True, "lat": float(lat) + offset, "lng": float(lng)}).is_success
+        return client.post("/api/search", headers=headers, json={
+            "query": "Masala Dosa", "cuisine": cuisine, "max_price": 350,
+            "min_rating": 4, **extra}).json()["results"]
+
+    near = search(0)
+    assert near and all(r["cuisine"] == cuisine and r["rating"] >= 4 and
+                        r["price"] <= 350 and r["veg_type"] == "veg" for r in near)
+    dish = next(r for r in near if r["restaurant_id"] == "R001")
+    assert dish["eta_minutes"] == dish["prep_minutes"] + 8
+    far = next(r for r in search(.1) if r["dish_id"] == dish["dish_id"])
+    assert far["eta_minutes"] == dish["eta_minutes"] + 45
+    assert dish["dish_id"] not in {r["dish_id"] for r in search(.1, max_eta=dish["eta_minutes"])}
+    assert any(item["dish_id"] == dish["dish_id"] for item in menu["items"])
+
+
 def test_budget_quantity_and_menu(client):
     h,d,key=setup(client)
     menu=client.get("/api/restaurants/"+d["restaurant_id"]+"/menu",headers=h).json()

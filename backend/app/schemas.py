@@ -55,6 +55,10 @@ class SearchIn(BaseModel):
     limit: int = Field(default=10, ge=1, le=50)
 
 
+class CatalogueSearchIn(SearchIn):
+    group_by_dish: bool = False
+
+
 class AddCartIn(BaseModel):
     dish_id: str
     quantity: int = Field(strict=True, ge=1, le=20)
