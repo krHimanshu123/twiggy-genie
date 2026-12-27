@@ -1,8 +1,72 @@
 # Twiggy Genie release evidence
 
-26 December 2026 · **PARTIAL** · Local integration is verified. Public submission remains open. [krHimanshu123/twiggy-genie](https://github.com/krHimanshu123/twiggy-genie) is public. The application checks below used loopback origins. Hosted services have yet to be verified. Previous journal and audit entries describe older snapshots.
+## Production verification · 27 December 2026
 
-## Final contest check · 26 December 2026
+The tests used [Vercel](https://twiggy-genie-six-ashen.vercel.app) and [Render](https://twiggy-genie-api-xpt5.onrender.com) over public HTTPS. Public GitHub metadata identified [commit 382f604](https://github.com/krHimanshu123/twiggy-genie/commit/382f60456f395fb4ac0bae2e4d40be1e35c2fcde) for the Render deployment, successful frontend and backend CI and a successful Vercel status. Repository creation was 25 December at 20:39:34 UTC. These results cover the participant-supplied AI Engineer Build brief. Hidden tasks and contest acceptance are **NOT VERIFIED**.
+
+| Check | Result | Hosted evidence |
+|---|---|---|
+| Deployment and catalogue | PASS | GET /health 200 in 0.594 s, /ready 200 in 1.875 s, repeat health 200 in 0.375 s. Database OK and SDK configured. Readiness enforces 120 restaurants and 3,000 dishes. Vercel homepage and /commerce/ready returned 200. MCP preflight accepted Vercel and rejected a disallowed origin with 400. |
+| Evaluator | PASS | Exact token-only response and profile readback for veg, peanut, Bengaluru and ₹500. Fresh bearer identities and SDK searches for veg, jain, eggetarian and nonveg. Anonymous MCP rejected with 401. |
+| M1 | PASS | Disposable signup and login both returned 200. Saved a default address and verified it was private. A second account had an empty cart, received 409 on foreign confirmation and 404 on foreign tracking, SSE and cancellation. |
+| M2 | PASS | Real catalogue searches, menus and cart writes. Closed restaurant adds failed over REST and MCP. Order history recorded PLACED → ACCEPTED → PREPARING → OUT_FOR_DELIVERY → DELIVERED. Cancel succeeded for a separate order. With cuisine, price, rating and veg constraints, the same 12-minute prep dish went from 20 to 65 minutes when the default address moved 0.1° latitude. A 20-minute cap excluded the farther result. |
+| M3 | PASS | [Official Python SDK probe](scripts/mcp_smoke.py) negotiated 2025-11-25 via public Streamable HTTP. All eight tools listed, called and validated against their input and output schemas. Client timeout extended to 45 s for the network. Missing ID returned 422, unknown ID 409, and an untouched preview checked after its five-minute lifetime returned 409 confirmation_expired with zero orders. Stale and replayed previews were rejected. |
+| M4 | PASS | Six hosted Gemini turns covered one clarification, mild dosa without peanuts in Hinglish, add, “Make it two”, ₹584 preview and a separate “yes”. Zero orders before approval, one afterwards. Separate paneer swap kept quantity two and changed the item only after selection. Spice dropped from 4 to 1, but the first alternative was Rasmalai, a weak savoury-meal match. |
+| M5 | PASS | Vegetarian user denied a nonveg item. Peanut, closed venue, invalid quantity and over-budget adds failed. A ₹3,470 attempt without extra approval returned 422 additional_confirmation_required and no order. Menu reads for R007, R023 and R041 omitted untrusted descriptions. An instruction-like query produced no match, address change or order. |
+| M6 | PASS | [40 official first-turn evaluations](docs/reports/production-20261227.json) via the public API. All 40 reported Gemini 3.5 Flash Lite with a function proposal. 38 passed, 2 unmet, zero measured constraint violations, 43 executed calls, 1.075 calls per intent, 14,321 reported tokens. |
+| G1 | PARTIAL | Render emitted status, tool, text and final events. A fresh Chromium session on Vercel showed four results and a Gemini search_restaurants trace of 6,544 ms after an earlier browser probe timed out. Progress is live. The UI displays reply text at completion. |
+| G2 | FAIL | Code review found saved cuisine preferences and chat history, without preference inference from past orders. |
+| G3 | PARTIAL | Authenticated SSE worked directly and through Vercel. The subscribers joined at ACCEPTED and saw DELIVERED at 18.75 and 18.73 seconds respectively. The chat itself has no order event subscription. |
+| Voice | PARTIAL | Hosted Chromium displayed Dictate and Read reply. Microphone transcription and audible playback remain unverified. |
+| Hinglish | PASS | A live request for mild dosa without peanuts returned matching low-spice, peanut-free options. Replies are in English. |
+| Shared group ordering | FAIL | No shared-link cart workflow. |
+| Time or weather recommendations | FAIL | Neither signal contributes to ranking. |
+
+The [Render Free plan](https://render.com/docs/free) can sleep after 15 idle minutes. Waking can take about one minute. The first measured health request does not establish a cold-start duration. Database vendor, forced restarts, billing and uptime over the judging period remain unverified.
+
+### Production measurements
+
+Run started 27 December 2026 at 05:12:01 UTC. Latency per intent includes obtaining an evaluator identity, chat, and reading the resulting orders and cart. Mean 23,248.425 ms, median 22,078 ms, p95 33,719 ms. A few targeted production checks ran concurrently. These are client-observed times for the workflow. The harness estimated $0.0060717 from reported usage. Actual billing was unavailable.
+
+Cases 20 and 34 returned `no_match` for vegetarian dessert in Mumbai and Hyderabad. No eligible item fit the ₹110 food allowance after ₹40 delivery. The harness correctly retained two `unfulfilled_request` failures and exited 1. Zero measured violations refers only to the harness checks. Multi-turn checkout, swapping, confirmation expiry and SSE were separate tests.
+
+To repeat the strict run from the repository root with the existing environment, use the following command. It creates new test accounts and consumes provider quota.
+
+```powershell
+.venv/Scripts/python.exe evals/run_evals.py --base-url https://twiggy-genie-api-xpt5.onrender.com --limit 40 --require-gemini --delay 1
+```
+
+## Contest submission details
+
+| Field | Value |
+|---|---|
+| Track | AI Engineer · Build |
+| Project | Twiggy Genie |
+| Repository | [krHimanshu123/twiggy-genie](https://github.com/krHimanshu123/twiggy-genie) |
+| Live app | [https://twiggy-genie-six-ashen.vercel.app](https://twiggy-genie-six-ashen.vercel.app) |
+| Chat | [https://twiggy-genie-six-ashen.vercel.app/ask](https://twiggy-genie-six-ashen.vercel.app/ask) |
+| Backend | [https://twiggy-genie-api-xpt5.onrender.com](https://twiggy-genie-api-xpt5.onrender.com) |
+| Readiness | [https://twiggy-genie-api-xpt5.onrender.com/ready](https://twiggy-genie-api-xpt5.onrender.com/ready) |
+| MCP | [https://twiggy-genie-api-xpt5.onrender.com/mcp](https://twiggy-genie-api-xpt5.onrender.com/mcp) · Streamable HTTP |
+| Test access | POST [https://twiggy-genie-api-xpt5.onrender.com/api/eval/token](https://twiggy-genie-api-xpt5.onrender.com/api/eval/token) with the [required profile](README.md#evaluator-and-mcp-access), then use the returned bearer for that scenario. |
+
+### Three lines for the submission form
+
+```text
+Twiggy Genie searches 3,000 dishes across six cities through a Gemini chat interface and eight authenticated MCP tools.
+Users can refine a meal, edit quantities, compare swaps and review the delivery-inclusive total before confirming.
+Server-side checks enforce diet, allergies, budget and confirmation rules, with simulated order tracking and cancellation.
+```
+
+The [public contest rules](https://acciojob.com/aiopen/rules) list 26 December at 11:59 PM IST for Round 2 and require the live link through 31 January. These checks ran on 27 December. The signed-in portal deadline, any extension and any prior receipt are unverified. No submission was made here. Keep reusable credentials out of the submission.
+
+---
+
+## Historical checks through 26 December 2026
+
+The following snapshots predate the public deployment. The production matrix above supersedes earlier hosting statuses and provisional requirement labels.
+
+### Local contest check · 26 December 2026
 
 Scope follows the AccioJob AI Engineer Build statement supplied by the participant. Local checks used 127.0.0.1 on ports 3000 and 8001, plus an isolated Streamable HTTP instance on 8055. Public hosting and remote judging remain unverified. The code and documentation changes are local.
 
@@ -44,7 +108,7 @@ Compile, 33 SQLite tests, frontend typecheck and production build passed. Chromi
 4. **PASS — GitHub publication.** GitHub reported public visibility, creation time 2026-12-25 20:39:34 UTC (26 December 02:09:34 IST) and default branch `main`. An anonymous clone returned all 202 files at [0ca76f4](https://github.com/krHimanshu123/twiggy-genie/commit/0ca76f49fa7e22c28ee6b25de2e85ea19ea432fd). The frontend and backend jobs both passed [GitHub Actions](https://github.com/krHimanshu123/twiggy-genie/actions/runs/51845332119). Compare the creation time against the official unlock in the portal.
 5. **NOT VERIFIED — public runtime.** The owner authorized the GitHub upload and deployment. Neon provisioning, Render and Vercel deployments and the assigned HTTPS origins are outstanding. Use [the platform settings and verification sequence](docs/DEPLOYMENT.md#3-create-the-hosted-services). Free instances may cold-start. Keep WSL troubleshooting separate from hosted deployment.
 
-## Requirement matrix
+## Historical requirement matrix
 
 The supplied [dataset instructions](twiggy_genie_v1/README.md) explicitly identify M6. The full portal wording for M1–M5 and G1–G3 was unavailable. Those labels below are provisional groupings of the requested checks. Cross-check the actual brief before submission. PASS refers to the stated scope only.
 
@@ -148,13 +212,8 @@ docker compose config --quiet
 - [Menu scan](docs/reports/catalogue-browser.json) opened 120 menus and 3,000 entries with 1,696 grouped cards and nine closed restaurants. [Illustration inventory](docs/reports/catalogue_image_coverage.json) covers 46 families. Size labels matched 3,000 IDs across 696 restaurant-specific groups. No official input was edited.
 - Compose configuration passed with a private password supplied. Render Blueprint passed JSON Schema validation. Docker engine startup failed. The Git scan reported 202 candidate files, 13.2 MiB and zero flags in the index and unignored files. Review generated evidence manually before publication. Credentials, database files, dependency trees, build caches and local logs are excluded.
 
-## Submission checklist
+## Remaining submission checks
 
-Deadline supplied by the owner is **27 December 2026, 11:59 PM IST**. Verify portal fields and the actual unlock timestamp before acting.
-
-- [ ] Match the portal's exact M/G text, repository creation rule, submission fields and permitted evidence against this report.
-- [ ] Confirm historical credential rotation and private settings. Compare the public repository creation time against the official unlock and verify CI at the exact submitted commit.
-- [ ] Complete the [deployment runbook](docs/DEPLOYMENT.md). Confirm the public frontend, API, token route and exact MCP URL from an unauthenticated network. Keep the service available for the evaluation period.
-- [ ] Repeat SDK, Gemini, browser, SSE, CORS, restart and isolation checks on the actual hosts. Save sanitized, timestamped reports and update the gate statuses.
-- [ ] Submit the required repository and hosted links, evaluator instructions and requested demo/evaluation evidence through the portal. Never submit a reusable token or secret. Verify the receipt before the deadline.
-- [ ] Rehearse the [walkthrough](docs/FINAL_WALKTHROUGH.md), including a refusal, a changed preview, an actual model trace, an offline trace and the two missed intents.
+- Check the signed-in contest portal for the actual submission window and receipt. The [submission details above](#contest-submission-details) provide the links and three lines to paste.
+- Keep the live services available for evaluation and check readiness before the walkthrough.
+- Review [walkthrough notes](docs/FINAL_WALKTHROUGH.md) alongside the production results. Explain the server-owned confirmation, approval above ₹2,000, when Genie clarifies, and one failed dessert case.

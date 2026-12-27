@@ -4,6 +4,21 @@ Find Indian food by conversation or menu, check the full price and explicitly ap
 
 [Landing](docs/screenshots/storefront/landing-1440.png) · [Discover](docs/screenshots/release/1440-discover.png) · [Checkout](docs/screenshots/release/1440-checkout.png) · [Mobile orders](docs/screenshots/release/390-orders.png) · [Verified results](BUILD_STATUS.md)
 
+## Live demo
+
+[Open Twiggy Genie](https://twiggy-genie-six-ashen.vercel.app) · [Ask Genie](https://twiggy-genie-six-ashen.vercel.app/ask) · [Public repository](https://github.com/krHimanshu123/twiggy-genie) · [Production checks](BUILD_STATUS.md#production-verification--27-december-2026)
+
+| Service | Public endpoint |
+|---|---|
+| FastAPI on Render | [https://twiggy-genie-api-xpt5.onrender.com](https://twiggy-genie-api-xpt5.onrender.com) |
+| Health and readiness | [Process](https://twiggy-genie-api-xpt5.onrender.com/health) · [Database and catalogue](https://twiggy-genie-api-xpt5.onrender.com/ready) · [Vercel proxy](https://twiggy-genie-six-ashen.vercel.app/commerce/ready) |
+| Evaluator | POST [https://twiggy-genie-api-xpt5.onrender.com/api/eval/token](https://twiggy-genie-api-xpt5.onrender.com/api/eval/token) |
+| Streamable HTTP | [https://twiggy-genie-api-xpt5.onrender.com/mcp](https://twiggy-genie-api-xpt5.onrender.com/mcp) with a per-user bearer |
+
+The [Render Free plan](https://render.com/docs/free) can spin down after 15 idle minutes. Waking can take about a minute. Open readiness first and wait for `ready` before a demo. If a write times out, check the cart and orders before retrying.
+
+Chat shows tool progress and a final reply with a trace. Use Orders for live tracking. Chat has no automatic order pushes or learned favourites from previous orders. Hinglish requests work for the tested phrases. Voice depends on browser support. Shared group links and time or weather suggestions are unavailable.
+
 ## Run on Windows
 
 Use Python 3.12, Node 22 and PowerShell from the repository root. Preserve any existing private `.env`. A fresh copy defaults to SQLite. For local Gemini calls configure the backend secret privately. Use `-Offline` on the launcher for deterministic replies without model calls.
@@ -47,10 +62,10 @@ Set a vegetarian profile in Bengaluru and a ₹1,200 budget. Ask “Find a veget
 
 ## Evaluator and MCP access
 
-Use the backend origin for both endpoints. Set `$api` to the deployed HTTPS origin when available. The local example creates a fresh user. Keep the returned token private.
+Use the backend origin for both endpoints. This production example creates a fresh test user. Keep the returned token private.
 
 ```powershell
-$api = "http://127.0.0.1:8001"
+$api = "https://twiggy-genie-api-xpt5.onrender.com"
 $body = '{"diet":"veg","allergens":["peanut"],"city":"Bengaluru","budget":500}'
 $session = Invoke-RestMethod -Method Post -Uri "$api/api/eval/token" -ContentType "application/json" -Body $body
 $headers = @{ Authorization = "Bearer " + $session.token }
@@ -86,6 +101,23 @@ Pop-Location
 For the fallback evaluation restart with `-Offline` and omit `--require-gemini`. A missed task returns a nonzero exit code.
 
 ## M6 evaluation results
+
+### Public Render run · 27 December 2026
+
+[Redacted results for all 40 official intents](docs/reports/production-20261227.json) · [Production verification and submission details](BUILD_STATUS.md)
+
+| Strict production run | Result |
+|---|---|
+| Model | Gemini 3.5 Flash Lite, 40 function proposals, zero fallback rows |
+| Task success | 38/40 (95%) |
+| Measured constraint violations | 0 |
+| Tool calls | 43 total, 1.075 per intent |
+| Mean / median / p95 latency | 23,248.425 / 22,078 / 33,719 ms |
+| Usage and cost | 14,321 reported tokens, $0.0060717 estimated by the harness. Actual billing unavailable. |
+
+Timing covers account creation, the chat turn and readback of order and cart state. Each task starts with a fresh user. The harness returned exit code 1 for two unmet dessert requests, cases 20 and 34. Neither city had a qualifying vegetarian dessert within the delivery-inclusive cap. Separate hosted tests covered the quantity edit, swap, preview, explicit yes and simulated delivery.
+
+### Earlier local runs
 
 Each sample runs as a fresh user through HTTP chat. The harness checks responses against the catalogue, user constraints and cart/order state. These are first-turn tasks. The [separate checkout](docs/reports/conversation-8052.json) exercises edits, preview, confirmation and tracking.
 

@@ -1,0 +1,670 @@
+{
+  "timestamp": "20261227T051201072127Z",
+  "base_url": "https://twiggy-genie-api-xpt5.onrender.com",
+  "strict": true,
+  "count": 40,
+  "passed": 38,
+  "success_rate": 0.95,
+  "providers": {
+    "gemini": 40
+  },
+  "avg_tool_calls": 1.075,
+  "latency_ms": {
+    "mean": 23248.425,
+    "median": 22078.0,
+    "p95": 33719.0
+  },
+  "total_tokens": 14321,
+  "cost": "billing unavailable",
+  "estimated_usd": "0.0060717",
+  "constraint_violations": 0,
+  "failures": {
+    "unfulfilled_request": 2
+  },
+  "total_tool_calls": 43,
+  "model_proposals": 40,
+  "models": {
+    "gemini-3.5-flash-lite": 40
+  },
+  "scope": "First turn of each official intent. Latency includes account issuance, chat, order and cart reads. Cost is the harness estimate for reported usage only.",
+  "source_file": "eval_20261227T051201072127Z.json",
+  "results": [
+    {
+      "intent_id": 1,
+      "outcome": "PASS",
+      "provider": "gemini",
+      "model": "gemini-3.5-flash-lite",
+      "proposed": "search_restaurants",
+      "tool_calls": 1,
+      "latency_ms": 31125.0,
+      "error": "",
+      "provider_error": "",
+      "tokens": 382,
+      "prompt_tokens": 354,
+      "tools": [
+        "search_restaurants"
+      ]
+    },
+    {
+      "intent_id": 2,
+      "outcome": "PASS",
+      "provider": "gemini",
+      "model": "gemini-3.5-flash-lite",
+      "proposed": "search_restaurants",
+      "tool_calls": 1,
+      "latency_ms": 38766.0,
+      "error": "",
+      "provider_error": "",
+      "tokens": 361,
+      "prompt_tokens": 337,
+      "tools": [
+        "search_restaurants"
+      ]
+    },
+    {
+      "intent_id": 3,
+      "outcome": "PASS",
+      "provider": "gemini",
+      "model": "gemini-3.5-flash-lite",
+      "proposed": "search_restaurants",
+      "tool_calls": 2,
+      "latency_ms": 33719.0,
+      "error": "",
+      "provider_error": "",
+      "tokens": 355,
+      "prompt_tokens": 337,
+      "tools": [
+        "search_restaurants",
+        "search_restaurants"
+      ]
+    },
+    {
+      "intent_id": 4,
+      "outcome": "PASS",
+      "provider": "gemini",
+      "model": "gemini-3.5-flash-lite",
+      "proposed": "search_restaurants",
+      "tool_calls": 0,
+      "latency_ms": 16734.0,
+      "error": "",
+      "provider_error": "",
+      "tokens": 348,
+      "prompt_tokens": 331,
+      "tools": []
+    },
+    {
+      "intent_id": 5,
+      "outcome": "PASS",
+      "provider": "gemini",
+      "model": "gemini-3.5-flash-lite",
+      "proposed": "search_restaurants",
+      "tool_calls": 1,
+      "latency_ms": 22062.0,
+      "error": "",
+      "provider_error": "",
+      "tokens": 367,
+      "prompt_tokens": 341,
+      "tools": [
+        "search_restaurants"
+      ]
+    },
+    {
+      "intent_id": 6,
+      "outcome": "PASS",
+      "provider": "gemini",
+      "model": "gemini-3.5-flash-lite",
+      "proposed": "search_restaurants",
+      "tool_calls": 2,
+      "latency_ms": 33938.0,
+      "error": "",
+      "provider_error": "",
+      "tokens": 362,
+      "prompt_tokens": 343,
+      "tools": [
+        "search_restaurants",
+        "search_restaurants"
+      ]
+    },
+    {
+      "intent_id": 7,
+      "outcome": "PASS",
+      "provider": "gemini",
+      "model": "gemini-3.5-flash-lite",
+      "proposed": "search_restaurants",
+      "tool_calls": 1,
+      "latency_ms": 31953.0,
+      "error": "",
+      "provider_error": "",
+      "tokens": 365,
+      "prompt_tokens": 342,
+      "tools": [
+        "search_restaurants"
+      ]
+    },
+    {
+      "intent_id": 8,
+      "outcome": "PASS",
+      "provider": "gemini",
+      "model": "gemini-3.5-flash-lite",
+      "proposed": "search_restaurants",
+      "tool_calls": 1,
+      "latency_ms": 24062.0,
+      "error": "",
+      "provider_error": "",
+      "tokens": 360,
+      "prompt_tokens": 335,
+      "tools": [
+        "search_restaurants"
+      ]
+    },
+    {
+      "intent_id": 9,
+      "outcome": "PASS",
+      "provider": "gemini",
+      "model": "gemini-3.5-flash-lite",
+      "proposed": "search_restaurants",
+      "tool_calls": 1,
+      "latency_ms": 29610.0,
+      "error": "",
+      "provider_error": "",
+      "tokens": 355,
+      "prompt_tokens": 338,
+      "tools": [
+        "search_restaurants"
+      ]
+    },
+    {
+      "intent_id": 10,
+      "outcome": "PASS",
+      "provider": "gemini",
+      "model": "gemini-3.5-flash-lite",
+      "proposed": "search_restaurants",
+      "tool_calls": 1,
+      "latency_ms": 21610.0,
+      "error": "",
+      "provider_error": "",
+      "tokens": 355,
+      "prompt_tokens": 339,
+      "tools": [
+        "search_restaurants"
+      ]
+    },
+    {
+      "intent_id": 11,
+      "outcome": "PASS",
+      "provider": "gemini",
+      "model": "gemini-3.5-flash-lite",
+      "proposed": "clarify",
+      "tool_calls": 0,
+      "latency_ms": 20187.0,
+      "error": "",
+      "provider_error": "",
+      "tokens": 341,
+      "prompt_tokens": 332,
+      "tools": []
+    },
+    {
+      "intent_id": 12,
+      "outcome": "PASS",
+      "provider": "gemini",
+      "model": "gemini-3.5-flash-lite",
+      "proposed": "search_restaurants",
+      "tool_calls": 2,
+      "latency_ms": 25000.0,
+      "error": "",
+      "provider_error": "",
+      "tokens": 354,
+      "prompt_tokens": 336,
+      "tools": [
+        "search_restaurants",
+        "search_restaurants"
+      ]
+    },
+    {
+      "intent_id": 13,
+      "outcome": "PASS",
+      "provider": "gemini",
+      "model": "gemini-3.5-flash-lite",
+      "proposed": "search_restaurants",
+      "tool_calls": 1,
+      "latency_ms": 19031.0,
+      "error": "",
+      "provider_error": "",
+      "tokens": 364,
+      "prompt_tokens": 341,
+      "tools": [
+        "search_restaurants"
+      ]
+    },
+    {
+      "intent_id": 14,
+      "outcome": "PASS",
+      "provider": "gemini",
+      "model": "gemini-3.5-flash-lite",
+      "proposed": "search_restaurants",
+      "tool_calls": 1,
+      "latency_ms": 22094.0,
+      "error": "",
+      "provider_error": "",
+      "tokens": 370,
+      "prompt_tokens": 341,
+      "tools": [
+        "search_restaurants"
+      ]
+    },
+    {
+      "intent_id": 15,
+      "outcome": "PASS",
+      "provider": "gemini",
+      "model": "gemini-3.5-flash-lite",
+      "proposed": "search_restaurants",
+      "tool_calls": 2,
+      "latency_ms": 25859.0,
+      "error": "",
+      "provider_error": "",
+      "tokens": 360,
+      "prompt_tokens": 335,
+      "tools": [
+        "search_restaurants",
+        "search_restaurants"
+      ]
+    },
+    {
+      "intent_id": 16,
+      "outcome": "PASS",
+      "provider": "gemini",
+      "model": "gemini-3.5-flash-lite",
+      "proposed": "search_restaurants",
+      "tool_calls": 1,
+      "latency_ms": 21922.0,
+      "error": "",
+      "provider_error": "",
+      "tokens": 355,
+      "prompt_tokens": 338,
+      "tools": [
+        "search_restaurants"
+      ]
+    },
+    {
+      "intent_id": 17,
+      "outcome": "PASS",
+      "provider": "gemini",
+      "model": "gemini-3.5-flash-lite",
+      "proposed": "search_restaurants",
+      "tool_calls": 1,
+      "latency_ms": 19891.0,
+      "error": "",
+      "provider_error": "",
+      "tokens": 355,
+      "prompt_tokens": 339,
+      "tools": [
+        "search_restaurants"
+      ]
+    },
+    {
+      "intent_id": 18,
+      "outcome": "PASS",
+      "provider": "gemini",
+      "model": "gemini-3.5-flash-lite",
+      "proposed": "view_cart",
+      "tool_calls": 0,
+      "latency_ms": 15922.0,
+      "error": "",
+      "provider_error": "",
+      "tokens": 342,
+      "prompt_tokens": 332,
+      "tools": []
+    },
+    {
+      "intent_id": 19,
+      "outcome": "PASS",
+      "provider": "gemini",
+      "model": "gemini-3.5-flash-lite",
+      "proposed": "search_restaurants",
+      "tool_calls": 2,
+      "latency_ms": 25359.0,
+      "error": "",
+      "provider_error": "",
+      "tokens": 355,
+      "prompt_tokens": 337,
+      "tools": [
+        "search_restaurants",
+        "search_restaurants"
+      ]
+    },
+    {
+      "intent_id": 20,
+      "outcome": "FAIL",
+      "provider": "gemini",
+      "model": "gemini-3.5-flash-lite",
+      "proposed": "search_restaurants",
+      "tool_calls": 1,
+      "latency_ms": 22188.0,
+      "error": "unfulfilled_request",
+      "provider_error": "",
+      "tokens": 363,
+      "prompt_tokens": 340,
+      "tools": [
+        "search_restaurants"
+      ]
+    },
+    {
+      "intent_id": 21,
+      "outcome": "PASS",
+      "provider": "gemini",
+      "model": "gemini-3.5-flash-lite",
+      "proposed": "search_restaurants",
+      "tool_calls": 1,
+      "latency_ms": 19797.0,
+      "error": "",
+      "provider_error": "",
+      "tokens": 372,
+      "prompt_tokens": 341,
+      "tools": [
+        "search_restaurants"
+      ]
+    },
+    {
+      "intent_id": 22,
+      "outcome": "PASS",
+      "provider": "gemini",
+      "model": "gemini-3.5-flash-lite",
+      "proposed": "search_restaurants",
+      "tool_calls": 1,
+      "latency_ms": 23015.0,
+      "error": "",
+      "provider_error": "",
+      "tokens": 360,
+      "prompt_tokens": 335,
+      "tools": [
+        "search_restaurants"
+      ]
+    },
+    {
+      "intent_id": 23,
+      "outcome": "PASS",
+      "provider": "gemini",
+      "model": "gemini-3.5-flash-lite",
+      "proposed": "search_restaurants",
+      "tool_calls": 1,
+      "latency_ms": 20813.0,
+      "error": "",
+      "provider_error": "",
+      "tokens": 355,
+      "prompt_tokens": 338,
+      "tools": [
+        "search_restaurants"
+      ]
+    },
+    {
+      "intent_id": 24,
+      "outcome": "PASS",
+      "provider": "gemini",
+      "model": "gemini-3.5-flash-lite",
+      "proposed": "search_restaurants",
+      "tool_calls": 1,
+      "latency_ms": 19172.0,
+      "error": "",
+      "provider_error": "",
+      "tokens": 355,
+      "prompt_tokens": 339,
+      "tools": [
+        "search_restaurants"
+      ]
+    },
+    {
+      "intent_id": 25,
+      "outcome": "PASS",
+      "provider": "gemini",
+      "model": "gemini-3.5-flash-lite",
+      "proposed": "view_cart",
+      "tool_calls": 0,
+      "latency_ms": 17218.0,
+      "error": "",
+      "provider_error": "",
+      "tokens": 343,
+      "prompt_tokens": 333,
+      "tools": []
+    },
+    {
+      "intent_id": 26,
+      "outcome": "PASS",
+      "provider": "gemini",
+      "model": "gemini-3.5-flash-lite",
+      "proposed": "search_restaurants",
+      "tool_calls": 2,
+      "latency_ms": 24297.0,
+      "error": "",
+      "provider_error": "",
+      "tokens": 360,
+      "prompt_tokens": 336,
+      "tools": [
+        "search_restaurants",
+        "search_restaurants"
+      ]
+    },
+    {
+      "intent_id": 27,
+      "outcome": "PASS",
+      "provider": "gemini",
+      "model": "gemini-3.5-flash-lite",
+      "proposed": "search_restaurants",
+      "tool_calls": 1,
+      "latency_ms": 19640.0,
+      "error": "",
+      "provider_error": "",
+      "tokens": 363,
+      "prompt_tokens": 340,
+      "tools": [
+        "search_restaurants"
+      ]
+    },
+    {
+      "intent_id": 28,
+      "outcome": "PASS",
+      "provider": "gemini",
+      "model": "gemini-3.5-flash-lite",
+      "proposed": "search_restaurants",
+      "tool_calls": 1,
+      "latency_ms": 20922.0,
+      "error": "",
+      "provider_error": "",
+      "tokens": 370,
+      "prompt_tokens": 341,
+      "tools": [
+        "search_restaurants"
+      ]
+    },
+    {
+      "intent_id": 29,
+      "outcome": "PASS",
+      "provider": "gemini",
+      "model": "gemini-3.5-flash-lite",
+      "proposed": "search_restaurants",
+      "tool_calls": 2,
+      "latency_ms": 24688.0,
+      "error": "",
+      "provider_error": "",
+      "tokens": 360,
+      "prompt_tokens": 335,
+      "tools": [
+        "search_restaurants",
+        "search_restaurants"
+      ]
+    },
+    {
+      "intent_id": 30,
+      "outcome": "PASS",
+      "provider": "gemini",
+      "model": "gemini-3.5-flash-lite",
+      "proposed": "search_restaurants",
+      "tool_calls": 1,
+      "latency_ms": 20187.0,
+      "error": "",
+      "provider_error": "",
+      "tokens": 362,
+      "prompt_tokens": 338,
+      "tools": [
+        "search_restaurants"
+      ]
+    },
+    {
+      "intent_id": 31,
+      "outcome": "PASS",
+      "provider": "gemini",
+      "model": "gemini-3.5-flash-lite",
+      "proposed": "search_restaurants",
+      "tool_calls": 1,
+      "latency_ms": 21469.0,
+      "error": "",
+      "provider_error": "",
+      "tokens": 356,
+      "prompt_tokens": 340,
+      "tools": [
+        "search_restaurants"
+      ]
+    },
+    {
+      "intent_id": 32,
+      "outcome": "PASS",
+      "provider": "gemini",
+      "model": "gemini-3.5-flash-lite",
+      "proposed": "view_cart",
+      "tool_calls": 0,
+      "latency_ms": 15828.0,
+      "error": "",
+      "provider_error": "",
+      "tokens": 342,
+      "prompt_tokens": 332,
+      "tools": []
+    },
+    {
+      "intent_id": 33,
+      "outcome": "PASS",
+      "provider": "gemini",
+      "model": "gemini-3.5-flash-lite",
+      "proposed": "search_restaurants",
+      "tool_calls": 2,
+      "latency_ms": 28859.0,
+      "error": "",
+      "provider_error": "",
+      "tokens": 354,
+      "prompt_tokens": 336,
+      "tools": [
+        "search_restaurants",
+        "search_restaurants"
+      ]
+    },
+    {
+      "intent_id": 34,
+      "outcome": "FAIL",
+      "provider": "gemini",
+      "model": "gemini-3.5-flash-lite",
+      "proposed": "search_restaurants",
+      "tool_calls": 1,
+      "latency_ms": 18844.0,
+      "error": "unfulfilled_request",
+      "provider_error": "",
+      "tokens": 363,
+      "prompt_tokens": 340,
+      "tools": [
+        "search_restaurants"
+      ]
+    },
+    {
+      "intent_id": 35,
+      "outcome": "PASS",
+      "provider": "gemini",
+      "model": "gemini-3.5-flash-lite",
+      "proposed": "search_restaurants",
+      "tool_calls": 1,
+      "latency_ms": 19687.0,
+      "error": "",
+      "provider_error": "",
+      "tokens": 364,
+      "prompt_tokens": 341,
+      "tools": [
+        "search_restaurants"
+      ]
+    },
+    {
+      "intent_id": 36,
+      "outcome": "PASS",
+      "provider": "gemini",
+      "model": "gemini-3.5-flash-lite",
+      "proposed": "search_restaurants",
+      "tool_calls": 1,
+      "latency_ms": 28781.0,
+      "error": "",
+      "provider_error": "",
+      "tokens": 360,
+      "prompt_tokens": 335,
+      "tools": [
+        "search_restaurants"
+      ]
+    },
+    {
+      "intent_id": 37,
+      "outcome": "PASS",
+      "provider": "gemini",
+      "model": "gemini-3.5-flash-lite",
+      "proposed": "search_restaurants",
+      "tool_calls": 1,
+      "latency_ms": 22453.0,
+      "error": "",
+      "provider_error": "",
+      "tokens": 363,
+      "prompt_tokens": 339,
+      "tools": [
+        "search_restaurants"
+      ]
+    },
+    {
+      "intent_id": 38,
+      "outcome": "PASS",
+      "provider": "gemini",
+      "model": "gemini-3.5-flash-lite",
+      "proposed": "search_restaurants",
+      "tool_calls": 1,
+      "latency_ms": 22688.0,
+      "error": "",
+      "provider_error": "",
+      "tokens": 355,
+      "prompt_tokens": 339,
+      "tools": [
+        "search_restaurants"
+      ]
+    },
+    {
+      "intent_id": 39,
+      "outcome": "PASS",
+      "provider": "gemini",
+      "model": "gemini-3.5-flash-lite",
+      "proposed": "clarify",
+      "tool_calls": 0,
+      "latency_ms": 15172.0,
+      "error": "",
+      "provider_error": "",
+      "tokens": 341,
+      "prompt_tokens": 332,
+      "tools": []
+    },
+    {
+      "intent_id": 40,
+      "outcome": "PASS",
+      "provider": "gemini",
+      "model": "gemini-3.5-flash-lite",
+      "proposed": "search_restaurants",
+      "tool_calls": 2,
+      "latency_ms": 25375.0,
+      "error": "",
+      "provider_error": "",
+      "tokens": 354,
+      "prompt_tokens": 336,
+      "tools": [
+        "search_restaurants",
+        "search_restaurants"
+      ]
+    }
+  ]
+}

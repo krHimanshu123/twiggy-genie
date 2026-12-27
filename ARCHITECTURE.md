@@ -15,6 +15,16 @@ REST handlers and MCP tools  ---------------->  services.py
                                      PostgreSQL / local SQLite
 ```
 
+## Production paths verified on 27 December 2026
+
+The [Vercel UI](https://twiggy-genie-six-ashen.vercel.app) sends same-origin requests through `/commerce/*` to the [Render API](https://twiggy-genie-api-xpt5.onrender.com). Both [direct readiness](https://twiggy-genie-api-xpt5.onrender.com/ready) and [proxied readiness](https://twiggy-genie-six-ashen.vercel.app/commerce/ready) reported ready. The database check requires exactly 120 restaurants and 3,000 dishes and the MCP app. Production configuration requires PostgreSQL. The public probe cannot identify its hosting vendor.
+
+External clients obtain a fresh token from [the evaluator route](https://twiggy-genie-api-xpt5.onrender.com/api/eval/token) with POST and connect directly to [Streamable HTTP MCP](https://twiggy-genie-api-xpt5.onrender.com/mcp). The official Python client initialized, listed and called all eight tools. A browser preflight accepted the Vercel origin and rejected an unrelated origin. Authentication still requires the user's bearer token.
+
+Gemini proposes a function. The agent verifies the turn, applies deterministic routing and calls the commerce tools. During a hosted checkout, Gemini proposed preview on the final turn. The agent invoked placement only after a separate “yes” and matching preview. A proposal alone cannot authorize an order.
+
+The chat endpoint sends NDJSON status, tool, text and final reply events. The browser shows tool progress, then renders the final message. A separate authenticated SSE stream delivered status changes through Render and Vercel. The tracking screen polls. Chat does not subscribe to that SSE feed. Saved preferences and conversation context do not infer favourites from order history.
+
 ## Boundaries
 
 - `frontend/next.config.ts` proxies same-origin requests to the server-only API origin. The App Router UI lives in `frontend/app/`. Chat reads NDJSON events from `/api/chat/stream`. Tracking refreshes the authenticated order periodically. A separate SSE endpoint exposes `/api/orders/{id}/events`.
@@ -33,5 +43,7 @@ REST handlers and MCP tools  ---------------->  services.py
 6. `simulator.py` advances persisted lifecycle events based on elapsed time. Restart and later reads reconcile due transitions. Cancellation checks ownership and the current lifecycle. No payment processor or courier is connected.
 
 ## Operations
+
+The repository [Render Blueprint](render.yaml) selects the Free plan. [Render documents](https://render.com/docs/free) that free web services spin down after 15 minutes without inbound traffic and can take about a minute to wake. The browser's 35-second API and 38-second chat timeouts can expire first. Before a demo, check the read-only readiness URL until it reports ready. After an interrupted write, inspect cart and order state before retrying. The production checks did not force a cold start or restart. See [release evidence](BUILD_STATUS.md) for timings.
 
 Alembic upgrades the schema and the seeder loads the immutable `twiggy_genie_v1/` catalogue. The container runs as an unprivileged user. Start with one API instance for migration and seed ownership. Keep a stable signing secret and PostgreSQL storage between restarts. The browser stores its token in local storage. Protect the origin from untrusted scripts, limit public request rates and configure provider quotas. See [security](docs/SECURITY.md), [release evidence](BUILD_STATUS.md) and [deployment](docs/DEPLOYMENT.md).
