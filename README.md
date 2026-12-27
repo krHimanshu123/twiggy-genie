@@ -128,6 +128,21 @@ Each sample runs as a fresh user through HTTP chat. The harness checks responses
 
 All 40 strict rows recorded Gemini function proposals and usage, with 14,349 tokens and 43 executed tool calls. The script estimates cost using token counts and configured rates. Actual billing was unavailable. The deterministic rules validate tool actions. Cases 20 and 34 missed the dessert request in Mumbai and Hyderabad. After ₹40 delivery, the ₹150 cap left ₹110 for food. Both count as failures. See [failure analysis](docs/EVAL_FAILURES.md) and [current local verification and deployment gaps](BUILD_STATUS.md).
 
+## AI Usage Log
+
+OpenAI Codex assisted with development and wrote code, tests and documentation in this repository. Gemini serves a separate role at runtime by proposing tool calls for Genie.
+
+| Area | Codex contribution |
+|---|---|
+| Implementation and debugging | Edited the FastAPI catalogue search and session handling, fixed duplicate results and added support for a plain “yes” tied to a pending preview. Checked stale, expired and reused confirmations. |
+| Web UI | Built the grouped dish cards and restaurant and size selectors. Updated cart feedback, order names and delivered-order ETA display. Used Playwright to inspect desktop and mobile results. |
+| Testing | Added regression tests, checked dish and city combinations against the original catalogue, exercised the official MCP client and ran the production Gemini evaluation. Reconciled the [redacted results](docs/reports/production-20261227.json) with the run output. |
+| Deployment and documentation | Helped prepare Render configuration and setup instructions. Verified the public Render API, MCP endpoint and Vercel proxy, checked CI, and wrote the release evidence, architecture notes and evaluator instructions. |
+
+The project owner supplied the AccioJob brief, reported search and session problems with screenshots, reviewed the revised search experience, provided the deployed backend URL and approved publication. The [verification log](BUILD_STATUS.md) distinguishes automated checks from observations. It does not establish independent human review of every line or manual execution of every test.
+
+**Known limits.** Two of the 40 production tasks returned no eligible dessert. A tested milder swap suggested Rasmalai for paneer. Chat shows tool progress but renders the completed reply and has no automatic tracking updates. Past-order learning, group links and time or weather recommendations are absent. Voice controls appeared in the browser, but microphone input and audible playback remain unverified.
+
 ## Further reading
 
 - [Architecture](ARCHITECTURE.md) and [walkthrough](docs/FINAL_WALKTHROUGH.md) explain the request path, confirmation checks and demo.
